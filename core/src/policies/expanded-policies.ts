@@ -1,0 +1,26 @@
+import type {CityContributionPolicy,ContributionRule,PolicySource} from './contribution-policies'
+const source=(title:string,url:string,note?:string):PolicySource=>({title,url,note})
+const social=(id:string,label:string,min:number,max:number,employeeRate:number,employerRate:number,note='',effective='2026-01-01'):ContributionRule=>({id,label,min,max,employeeRate,employerRate,effective,until:'2026-12-31',note})
+const housing=(min:number,max:number,rounding?:'yuan'):ContributionRule=>({...social('housing','住房公积金',min,max,12,12,'比例5%–12%；12%仅为可编辑试算起点','2026-07-01'),until:'2027-06-30',rounding})
+const jsBase=source('江苏人社：2026年度社保基数正式标准（替代年初暂行标准）','https://jshrss.jiangsu.gov.cn/art/2026/10/8/art_78497_11838875.html')
+const jsRates=source('苏州2026职工分险种费率参考','https://m.suzhou.bendibao.com/live/120535.shtm?src=amap','失业0.5%/0.5%通过现行转载核对；工伤按一类基准，实际随行业和单位浮动')
+export const EXPANDED_POLICIES:Record<string,CityContributionPolicy>={
+ nanjing:{name:'南京',housing:housing(2660,42400),
+ social:[social('pension','养老保险',5025,25127,8,16),{...social('medical','医疗（含生育）',5025,25127,2,7.8,'单位基本医保7%＋生育0.8%；个人大病医疗救助10元/月'),employeeFixed:10},social('unemployment','失业保险',5025,25127,.5,.5,'现行转载参考，按实缴可修改'),social('injury','工伤保险',5025,25127,0,.2,'一类行业基准，非所有单位实际费率')],
+ note:'全部险种基数采用2026年10月公布的正式标准5025–25127元，替代年初4952–24762元暂行值；本页不回算补差。公积金默认12%可改。',
+ sources:[jsBase,source('南京市政府：2026年度公积金缴存基数','https://www.nanjing.gov.cn/msxx/202607/t20260719_5879428.html'),source('南京医保局：2025起基本医保单位7%长期执行','https://ybj.nanjing.gov.cn/ztzl/cxjmyb/202601/t20260116_5770806.html'),source('南京市政府：大病医疗10元/月及生育0.8%说明','https://www.nanjing.gov.cn/hdjl/xwfbh/xwfbhjdgyjdzgjbylbxdwjfldtz/mtbd/202304/t20230411_3885287.html'),jsRates]},
+ suzhou:{name:'苏州',housing:housing(5025,40600),
+ social:[social('pension','养老保险',5025,25127,8,16),{...social('medical','医疗（不含生育）',5025,25127,2,7,'园区单位医保为6%，请选择园区；个人共济基金5元/月'),employeeFixed:5},social('maternity','生育保险',5025,25127,0,.8),social('unemployment','失业保险',5025,25127,.5,.5,'现行转载参考，按实缴可修改'),social('injury','工伤保险',5025,25127,0,.2,'一类行业基准，非所有单位实际费率')],
+ regions:[{id:'main',label:'苏州市区及县市（非工业园区）',housingMin:5025},{id:'approved',label:'经公积金中心核准的低工资职工',housingMin:2660},{id:'park',label:'苏州工业园区企业职工',housingMin:5025}],
+ note:'一般职工公积金下限随本市社保最低缴费基数；确实低于下限者须经中心核准，且不得低于最低工资2660元。园区普通职工方案，不含甲类历史综合保障。',
+ sources:[jsBase,source('苏州市政府：2026公积金年度调整及低工资核准规则','https://www.suzhou.gov.cn/szsrmzf/zwgg/202607/501539493f89439aa33768e34a069914.shtml'),source('苏州市医保局：医疗、生育费率和5元共济基金','https://ybj.suzhou.gov.cn/szybj/zgylbx/202401/9c566a5376914921b85ed2ac9a5eb8eb.shtml'),source('园区社保公积金中心：分年职工医保费率（2026.4至2027.3）','https://www.sipspf.org.cn/publish/main/210/2022/20220111112007000004791/20220111112007000004791_.html'),jsRates]},
+ wuhan:{name:'武汉',housing:{...housing(2400,36072.25),effective:'2026-01-01',until:'2026-12-31'},
+ social:[social('pension','养老保险',4552,22761,8,16,'2026社保年度标准','2026-07-01'),{...social('medical','医疗（含生育）',4552,22761,2,8.7,'基本医保单位8%＋生育0.7%，个人大额医疗7元/月；按工资单核对','2026-10-01'),employeeFixed:7,until:'2027-09-30'},social('unemployment','失业保险',4552,22761,.3,.7,'2026年人社部门答复确认拆分','2026-07-01'),social('injury','工伤保险',4552,22761,0,.2,'一类行业基准试算，实际浮动','2026-07-01')],
+ note:'公积金按自然年调整；社保与医保公布、执行时间不同。当前属期年化估算，不回算历史补差。',
+ sources:[source('湖北人社：2026社保年度基数4552–22761元','https://rst.hubei.gov.cn/zfxxgk/zc/qtzdgkwj/202610/t20261008_6027858.shtml'),source('武汉公积金中心：2026年基数及执行时间答复','https://gjj.wuhan.gov.cn/hdjl/zcwd/zwzx_content_2024.html?metadataid=69282'),source('武汉医保局：职工基本医保及生育合并8.7%','https://ybj.wuhan.gov.cn/zwgk_52/ybdt/mtdt/202202/t20220214_1922074.shtml'),source('武汉市政府：大额医疗7元/月','https://3g.wuhan.gov.cn/sy/whyw/202411/t20241112_2483189.shtml'),source('武汉人社：2026失业单位0.7%／个人0.3%','https://rsj.wuhan.gov.cn/zwgk_17/fdzdgknr/qtzdgknr_71165/jytabl_71167/202608/t20260828_2839949.html'),source('武汉市政府：工伤八档及浮动规则','https://www.wuhan.gov.cn/zwgk/xxgk/zcjd/bmjd/202109/t20210923_1782821.shtml')]},
+ xian:{name:'西安',housing:housing(2376,32726,'yuan'),
+ social:[social('pension','养老保险',4737,23685,8,16),{...social('medical','医疗（含生育）',5132,25660,2,7,'单位基本医保6%减征＋生育1%，减征2026-11-30到期；到期需复核，不自动沿用。大额补充另列。','2026-10-01'),until:'2026-11-30'},social('unemployment','失业保险',4737,23685,.3,.7,'现行缴费表转载参考'),social('injury','工伤保险',4737,23685,0,.2,'一类行业基准试算'),{...social('largeMedical','大额医疗补充',0,0,0,0,'每人月8元，个人20%／单位80%；不随工资变化'),employeeFixed:1.6,employerFixed:6.4}],
+ regions:[{id:'main',label:'主城区及西咸等分中心',housingMin:2376},{id:'county',label:'鄠邑 / 蓝田 / 周至',housingMin:2250}],
+ note:'养老、失业、工伤4737–23685元；医保5132–25660元，不能共用一套上下限。西安公积金基数及双方月缴存额四舍五入到元。',
+ sources:[source('汉台区政府转载陕西税务：2026三险基数及调基补差','https://www.htq.gov.cn/hzshtqzf/zwgk/sbxx/202609/99284856dec040c4b8ea1be3ad99d672.shtml'),source('西安公积金中心：2026基数、区域下限及舍入规则','https://zfgjj.xa.gov.cn/gzdt/tzgg/2070405479618592769.html'),source('西安高新区：职工医保单位减征实施12个月','https://xdz.xa.gov.cn/zwgk/jbmsbz/shbz/1995686261241171969.html'),source('西北农林科技大学：2026医保基数与个人大额医疗1.6元','https://rsc.nwsuaf.edu.cn/tzgg2/253fc534e03d406fbbc6e77c552e54de.htm'),source('西安市政府：生育1%口径','https://www.xa.gov.cn/gk/zcfg/zcjd/zcwd/shbx/636a1abef8fd1c4c212759a3.html'),source('西安2026分险种费率、大额补充拆分参考','https://xa.bendibao.com/live/2024717/131012.shtm','失业费率及大额单位6.4元通过转载核对；医保8%旧常规值已被本页减征通知7%含生育替代')]}
+}

@@ -1,0 +1,1488 @@
+{
+  "source": {
+    "id": "cq-2024-report",
+    "label": "重庆市人力资源市场工资价位(2024)",
+    "publisher": "重庆市人力资源和社会保障局",
+    "url": "http://rlsbj.cq.gov.cn/zwxx_182/tzgg/202508/t20250801_14865923.html",
+    "published": "2025-08-01",
+    "period": "2024",
+    "caliber": "official-payroll",
+    "unit": "CNY/year",
+    "sample": "18 个行业门类、5731 户企业、60.37 万名职工(2024 年度调查)。",
+    "limits": "2024 年工资。企业口径含加班工资;人工成本表未导入;单元格样本量未披露。经 zai web-reader 渲染存档(直链对当前网络不可达)。"
+  },
+  "records": [
+    {
+      "id": "cq-occ-1",
+      "dims": [
+        {
+          "type": "city",
+          "value": "重庆"
+        },
+        {
+          "type": "occupation",
+          "value": "企业单位负责人"
+        }
+      ],
+      "quantiles": {
+        "p10": 52000.0,
+        "p25": 67117.0,
+        "p50": 93793.0,
+        "p75": 140000.0,
+        "p90": 228249.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "cq-2024-report"
+    },
+    {
+      "id": "cq-occ-2",
+      "dims": [
+        {
+          "type": "city",
+          "value": "重庆"
+        },
+        {
+          "type": "occupation",
+          "value": "科学研究人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 39300.0,
+        "p25": 53250.0,
+        "p50": 83588.0,
+        "p75": 121834.0,
+        "p90": 186000.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "cq-2024-report"
+    },
+    {
+      "id": "cq-occ-3",
+      "dims": [
+        {
+          "type": "city",
+          "value": "重庆"
+        },
+        {
+          "type": "occupation",
+          "value": "工程技术人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 43747.0,
+        "p25": 52497.0,
+        "p50": 69647.0,
+        "p75": 97320.0,
+        "p90": 142547.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "cq-2024-report"
+    },
+    {
+      "id": "cq-occ-4",
+      "dims": [
+        {
+          "type": "city",
+          "value": "重庆"
+        },
+        {
+          "type": "occupation",
+          "value": "农业技术人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 38316.0,
+        "p25": 44000.0,
+        "p50": 50753.0,
+        "p75": 70089.0,
+        "p90": 96000.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "cq-2024-report"
+    },
+    {
+      "id": "cq-occ-5",
+      "dims": [
+        {
+          "type": "city",
+          "value": "重庆"
+        },
+        {
+          "type": "occupation",
+          "value": "飞机和船舶技术人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 42054.0,
+        "p25": 60246.0,
+        "p50": 97181.0,
+        "p75": 155511.0,
+        "p90": 305726.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "cq-2024-report"
+    },
+    {
+      "id": "cq-occ-6",
+      "dims": [
+        {
+          "type": "city",
+          "value": "重庆"
+        },
+        {
+          "type": "occupation",
+          "value": "卫生专业技术人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 41617.0,
+        "p25": 49150.0,
+        "p50": 62653.0,
+        "p75": 88805.0,
+        "p90": 125864.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "cq-2024-report"
+    },
+    {
+      "id": "cq-occ-7",
+      "dims": [
+        {
+          "type": "city",
+          "value": "重庆"
+        },
+        {
+          "type": "occupation",
+          "value": "经济和金融专业人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 43800.0,
+        "p25": 52116.0,
+        "p50": 66000.0,
+        "p75": 92274.0,
+        "p90": 140980.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "cq-2024-report"
+    },
+    {
+      "id": "cq-occ-8",
+      "dims": [
+        {
+          "type": "city",
+          "value": "重庆"
+        },
+        {
+          "type": "occupation",
+          "value": "法律、社会和宗教专业人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 47344.0,
+        "p25": 65301.0,
+        "p50": 98725.0,
+        "p75": 121889.0,
+        "p90": 157000.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "cq-2024-report"
+    },
+    {
+      "id": "cq-occ-9",
+      "dims": [
+        {
+          "type": "city",
+          "value": "重庆"
+        },
+        {
+          "type": "occupation",
+          "value": "教学人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 38000.0,
+        "p25": 44496.0,
+        "p50": 54217.0,
+        "p75": 83896.0,
+        "p90": 140816.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "cq-2024-report"
+    },
+    {
+      "id": "cq-occ-10",
+      "dims": [
+        {
+          "type": "city",
+          "value": "重庆"
+        },
+        {
+          "type": "occupation",
+          "value": "文学艺术、体育专业人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 41000.0,
+        "p25": 48573.0,
+        "p50": 60785.0,
+        "p75": 74270.0,
+        "p90": 96145.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "cq-2024-report"
+    },
+    {
+      "id": "cq-occ-11",
+      "dims": [
+        {
+          "type": "city",
+          "value": "重庆"
+        },
+        {
+          "type": "occupation",
+          "value": "新闻出版、文化专业人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 45297.0,
+        "p25": 53000.0,
+        "p50": 63100.0,
+        "p75": 80721.0,
+        "p90": 108122.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "cq-2024-report"
+    },
+    {
+      "id": "cq-occ-12",
+      "dims": [
+        {
+          "type": "city",
+          "value": "重庆"
+        },
+        {
+          "type": "occupation",
+          "value": "其他专业技术人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 46136.0,
+        "p25": 59020.0,
+        "p50": 76742.0,
+        "p75": 104700.0,
+        "p90": 141024.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "cq-2024-report"
+    },
+    {
+      "id": "cq-occ-13",
+      "dims": [
+        {
+          "type": "city",
+          "value": "重庆"
+        },
+        {
+          "type": "occupation",
+          "value": "行政办事及辅助人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 40275.0,
+        "p25": 46868.0,
+        "p50": 57600.0,
+        "p75": 78129.0,
+        "p90": 109200.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "cq-2024-report"
+    },
+    {
+      "id": "cq-occ-14",
+      "dims": [
+        {
+          "type": "city",
+          "value": "重庆"
+        },
+        {
+          "type": "occupation",
+          "value": "安全和消防及辅助人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 37255.0,
+        "p25": 49411.0,
+        "p50": 61785.0,
+        "p75": 79728.0,
+        "p90": 100205.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "cq-2024-report"
+    },
+    {
+      "id": "cq-occ-15",
+      "dims": [
+        {
+          "type": "city",
+          "value": "重庆"
+        },
+        {
+          "type": "occupation",
+          "value": "其他办事人员和有关人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 40262.0,
+        "p25": 46954.0,
+        "p50": 58320.0,
+        "p75": 78057.0,
+        "p90": 109324.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "cq-2024-report"
+    },
+    {
+      "id": "cq-occ-16",
+      "dims": [
+        {
+          "type": "city",
+          "value": "重庆"
+        },
+        {
+          "type": "occupation",
+          "value": "批发与零售服务人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 38658.0,
+        "p25": 45238.0,
+        "p50": 56164.0,
+        "p75": 72000.0,
+        "p90": 100038.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "cq-2024-report"
+    },
+    {
+      "id": "cq-occ-17",
+      "dims": [
+        {
+          "type": "city",
+          "value": "重庆"
+        },
+        {
+          "type": "occupation",
+          "value": "交通运输、仓储物流和邮政业服务人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 40840.0,
+        "p25": 48000.0,
+        "p50": 59599.0,
+        "p75": 78012.0,
+        "p90": 102654.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "cq-2024-report"
+    },
+    {
+      "id": "cq-occ-18",
+      "dims": [
+        {
+          "type": "city",
+          "value": "重庆"
+        },
+        {
+          "type": "occupation",
+          "value": "住宿和餐饮服务人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 33421.0,
+        "p25": 40497.0,
+        "p50": 48600.0,
+        "p75": 59610.0,
+        "p90": 74567.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "cq-2024-report"
+    },
+    {
+      "id": "cq-occ-19",
+      "dims": [
+        {
+          "type": "city",
+          "value": "重庆"
+        },
+        {
+          "type": "occupation",
+          "value": "信息传输、软件和信息技术服务人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 45458.0,
+        "p25": 53232.0,
+        "p50": 65580.0,
+        "p75": 83253.0,
+        "p90": 112800.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "cq-2024-report"
+    },
+    {
+      "id": "cq-occ-20",
+      "dims": [
+        {
+          "type": "city",
+          "value": "重庆"
+        },
+        {
+          "type": "occupation",
+          "value": "金融服务人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 65027.0,
+        "p25": 90861.0,
+        "p50": 130052.0,
+        "p75": 176795.0,
+        "p90": 227201.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "cq-2024-report"
+    },
+    {
+      "id": "cq-occ-21",
+      "dims": [
+        {
+          "type": "city",
+          "value": "重庆"
+        },
+        {
+          "type": "occupation",
+          "value": "房地产服务人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 35663.0,
+        "p25": 42941.0,
+        "p50": 54238.0,
+        "p75": 65284.0,
+        "p90": 94410.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "cq-2024-report"
+    },
+    {
+      "id": "cq-occ-22",
+      "dims": [
+        {
+          "type": "city",
+          "value": "重庆"
+        },
+        {
+          "type": "occupation",
+          "value": "租赁和商务服务人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 33263.0,
+        "p25": 40806.0,
+        "p50": 50137.0,
+        "p75": 61820.0,
+        "p90": 80040.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "cq-2024-report"
+    },
+    {
+      "id": "cq-occ-23",
+      "dims": [
+        {
+          "type": "city",
+          "value": "重庆"
+        },
+        {
+          "type": "occupation",
+          "value": "技术辅助服务人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 41978.0,
+        "p25": 48689.0,
+        "p50": 57948.0,
+        "p75": 72500.0,
+        "p90": 96000.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "cq-2024-report"
+    },
+    {
+      "id": "cq-occ-24",
+      "dims": [
+        {
+          "type": "city",
+          "value": "重庆"
+        },
+        {
+          "type": "occupation",
+          "value": "水利、环境和公共设施管理服务人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 33198.0,
+        "p25": 39264.0,
+        "p50": 45566.0,
+        "p75": 58028.0,
+        "p90": 75000.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "cq-2024-report"
+    },
+    {
+      "id": "cq-occ-25",
+      "dims": [
+        {
+          "type": "city",
+          "value": "重庆"
+        },
+        {
+          "type": "occupation",
+          "value": "居民服务人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 33918.0,
+        "p25": 41001.0,
+        "p50": 50410.0,
+        "p75": 61015.0,
+        "p90": 75654.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "cq-2024-report"
+    },
+    {
+      "id": "cq-occ-26",
+      "dims": [
+        {
+          "type": "city",
+          "value": "重庆"
+        },
+        {
+          "type": "occupation",
+          "value": "电力、燃气及水供应服务人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 41900.0,
+        "p25": 50400.0,
+        "p50": 75633.0,
+        "p75": 105320.0,
+        "p90": 132367.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "cq-2024-report"
+    },
+    {
+      "id": "cq-occ-27",
+      "dims": [
+        {
+          "type": "city",
+          "value": "重庆"
+        },
+        {
+          "type": "occupation",
+          "value": "修理及制作服务人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 40100.0,
+        "p25": 47990.0,
+        "p50": 58603.0,
+        "p75": 74080.0,
+        "p90": 95780.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "cq-2024-report"
+    },
+    {
+      "id": "cq-occ-28",
+      "dims": [
+        {
+          "type": "city",
+          "value": "重庆"
+        },
+        {
+          "type": "occupation",
+          "value": "文化和教育服务人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 39764.0,
+        "p25": 43908.0,
+        "p50": 54692.0,
+        "p75": 63950.0,
+        "p90": 79700.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "cq-2024-report"
+    },
+    {
+      "id": "cq-occ-29",
+      "dims": [
+        {
+          "type": "city",
+          "value": "重庆"
+        },
+        {
+          "type": "occupation",
+          "value": "健康、体育和休闲服务人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 36519.0,
+        "p25": 42643.0,
+        "p50": 51457.0,
+        "p75": 64000.0,
+        "p90": 79672.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "cq-2024-report"
+    },
+    {
+      "id": "cq-occ-30",
+      "dims": [
+        {
+          "type": "city",
+          "value": "重庆"
+        },
+        {
+          "type": "occupation",
+          "value": "其他社会生产服务和生活服务人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 35121.0,
+        "p25": 39412.0,
+        "p50": 43200.0,
+        "p75": 67377.0,
+        "p90": 92469.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "cq-2024-report"
+    },
+    {
+      "id": "cq-occ-31",
+      "dims": [
+        {
+          "type": "city",
+          "value": "重庆"
+        },
+        {
+          "type": "occupation",
+          "value": "农业生产人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 35294.0,
+        "p25": 38632.0,
+        "p50": 44204.0,
+        "p75": 48681.0,
+        "p90": 59500.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "cq-2024-report"
+    },
+    {
+      "id": "cq-occ-32",
+      "dims": [
+        {
+          "type": "city",
+          "value": "重庆"
+        },
+        {
+          "type": "occupation",
+          "value": "林业生产人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 42503.0,
+        "p25": 44774.0,
+        "p50": 47388.0,
+        "p75": 72369.0,
+        "p90": 85893.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "cq-2024-report"
+    },
+    {
+      "id": "cq-occ-33",
+      "dims": [
+        {
+          "type": "city",
+          "value": "重庆"
+        },
+        {
+          "type": "occupation",
+          "value": "畜牧业生产人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 37299.0,
+        "p25": 46432.0,
+        "p50": 48902.0,
+        "p75": 56600.0,
+        "p90": 87416.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "cq-2024-report"
+    },
+    {
+      "id": "cq-occ-34",
+      "dims": [
+        {
+          "type": "city",
+          "value": "重庆"
+        },
+        {
+          "type": "occupation",
+          "value": "渔业生产人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 38653.0,
+        "p25": 41104.0,
+        "p50": 47308.0,
+        "p75": 52753.0,
+        "p90": 60500.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "cq-2024-report"
+    },
+    {
+      "id": "cq-occ-35",
+      "dims": [
+        {
+          "type": "city",
+          "value": "重庆"
+        },
+        {
+          "type": "occupation",
+          "value": "农、林、牧、渔业生产辅助人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 37627.0,
+        "p25": 41751.0,
+        "p50": 51205.0,
+        "p75": 60080.0,
+        "p90": 75968.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "cq-2024-report"
+    },
+    {
+      "id": "cq-occ-36",
+      "dims": [
+        {
+          "type": "city",
+          "value": "重庆"
+        },
+        {
+          "type": "occupation",
+          "value": "其他农、林、牧、渔业生产及辅助人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 46600.0,
+        "p25": 52674.0,
+        "p50": 58576.0,
+        "p75": 64847.0,
+        "p90": 72070.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "cq-2024-report"
+    },
+    {
+      "id": "cq-occ-37",
+      "dims": [
+        {
+          "type": "city",
+          "value": "重庆"
+        },
+        {
+          "type": "occupation",
+          "value": "农副产品加工人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 36000.0,
+        "p25": 38435.0,
+        "p50": 45188.0,
+        "p75": 56000.0,
+        "p90": 67850.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "cq-2024-report"
+    },
+    {
+      "id": "cq-occ-38",
+      "dims": [
+        {
+          "type": "city",
+          "value": "重庆"
+        },
+        {
+          "type": "occupation",
+          "value": "食品、饮料生产加工人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 34766.0,
+        "p25": 41724.0,
+        "p50": 52206.0,
+        "p75": 59254.0,
+        "p90": 82434.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "cq-2024-report"
+    },
+    {
+      "id": "cq-occ-39",
+      "dims": [
+        {
+          "type": "city",
+          "value": "重庆"
+        },
+        {
+          "type": "occupation",
+          "value": "纺织品、服装和皮革、毛皮制品加工制作人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 33053.0,
+        "p25": 37647.0,
+        "p50": 43699.0,
+        "p75": 52614.0,
+        "p90": 56567.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "cq-2024-report"
+    },
+    {
+      "id": "cq-occ-40",
+      "dims": [
+        {
+          "type": "city",
+          "value": "重庆"
+        },
+        {
+          "type": "occupation",
+          "value": "木材加工、家具与木制品制作人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 35454.0,
+        "p25": 38490.0,
+        "p50": 49628.0,
+        "p75": 56592.0,
+        "p90": 68574.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "cq-2024-report"
+    },
+    {
+      "id": "cq-occ-41",
+      "dims": [
+        {
+          "type": "city",
+          "value": "重庆"
+        },
+        {
+          "type": "occupation",
+          "value": "纸及纸制品生产加工人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 37744.0,
+        "p25": 42900.0,
+        "p50": 54190.0,
+        "p75": 62900.0,
+        "p90": 70191.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "cq-2024-report"
+    },
+    {
+      "id": "cq-occ-42",
+      "dims": [
+        {
+          "type": "city",
+          "value": "重庆"
+        },
+        {
+          "type": "occupation",
+          "value": "印刷和记录媒介复制人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 38344.0,
+        "p25": 41443.0,
+        "p50": 52715.0,
+        "p75": 65309.0,
+        "p90": 74254.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "cq-2024-report"
+    },
+    {
+      "id": "cq-occ-43",
+      "dims": [
+        {
+          "type": "city",
+          "value": "重庆"
+        },
+        {
+          "type": "occupation",
+          "value": "文教、工美、体育和娱乐用品制造人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 38667.0,
+        "p25": 47012.0,
+        "p50": 52022.0,
+        "p75": 90000.0,
+        "p90": 97536.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "cq-2024-report"
+    },
+    {
+      "id": "cq-occ-44",
+      "dims": [
+        {
+          "type": "city",
+          "value": "重庆"
+        },
+        {
+          "type": "occupation",
+          "value": "石油加工和炼焦、煤化工生产人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 74176.0,
+        "p25": 85373.0,
+        "p50": 102096.0,
+        "p75": 121932.0,
+        "p90": 135474.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "cq-2024-report"
+    },
+    {
+      "id": "cq-occ-45",
+      "dims": [
+        {
+          "type": "city",
+          "value": "重庆"
+        },
+        {
+          "type": "occupation",
+          "value": "化学原料和化学制品制造人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 42250.0,
+        "p25": 56719.0,
+        "p50": 69639.0,
+        "p75": 94098.0,
+        "p90": 136122.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "cq-2024-report"
+    },
+    {
+      "id": "cq-occ-46",
+      "dims": [
+        {
+          "type": "city",
+          "value": "重庆"
+        },
+        {
+          "type": "occupation",
+          "value": "医药制造人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 41986.0,
+        "p25": 50586.0,
+        "p50": 65325.0,
+        "p75": 87301.0,
+        "p90": 124974.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "cq-2024-report"
+    },
+    {
+      "id": "cq-occ-47",
+      "dims": [
+        {
+          "type": "city",
+          "value": "重庆"
+        },
+        {
+          "type": "occupation",
+          "value": "橡胶和塑料制品制造人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 38252.0,
+        "p25": 46855.0,
+        "p50": 52939.0,
+        "p75": 66000.0,
+        "p90": 77488.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "cq-2024-report"
+    },
+    {
+      "id": "cq-occ-48",
+      "dims": [
+        {
+          "type": "city",
+          "value": "重庆"
+        },
+        {
+          "type": "occupation",
+          "value": "非金属矿物制品制造人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 39430.0,
+        "p25": 43668.0,
+        "p50": 52650.0,
+        "p75": 66234.0,
+        "p90": 94300.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "cq-2024-report"
+    },
+    {
+      "id": "cq-occ-49",
+      "dims": [
+        {
+          "type": "city",
+          "value": "重庆"
+        },
+        {
+          "type": "occupation",
+          "value": "采矿人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 42000.0,
+        "p25": 50542.0,
+        "p50": 71285.0,
+        "p75": 97698.0,
+        "p90": 128734.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "cq-2024-report"
+    },
+    {
+      "id": "cq-occ-50",
+      "dims": [
+        {
+          "type": "city",
+          "value": "重庆"
+        },
+        {
+          "type": "occupation",
+          "value": "金属冶炼和压延加工人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 43052.0,
+        "p25": 50856.0,
+        "p50": 66055.0,
+        "p75": 87113.0,
+        "p90": 103326.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "cq-2024-report"
+    },
+    {
+      "id": "cq-occ-51",
+      "dims": [
+        {
+          "type": "city",
+          "value": "重庆"
+        },
+        {
+          "type": "occupation",
+          "value": "机械制造基础加工人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 41300.0,
+        "p25": 48972.0,
+        "p50": 62316.0,
+        "p75": 80452.0,
+        "p90": 97287.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "cq-2024-report"
+    },
+    {
+      "id": "cq-occ-52",
+      "dims": [
+        {
+          "type": "city",
+          "value": "重庆"
+        },
+        {
+          "type": "occupation",
+          "value": "金属制品制造人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 35573.0,
+        "p25": 49769.0,
+        "p50": 64850.0,
+        "p75": 81330.0,
+        "p90": 89726.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "cq-2024-report"
+    },
+    {
+      "id": "cq-occ-53",
+      "dims": [
+        {
+          "type": "city",
+          "value": "重庆"
+        },
+        {
+          "type": "occupation",
+          "value": "通用设备制造人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 38583.0,
+        "p25": 44830.0,
+        "p50": 54829.0,
+        "p75": 76379.0,
+        "p90": 100932.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "cq-2024-report"
+    },
+    {
+      "id": "cq-occ-54",
+      "dims": [
+        {
+          "type": "city",
+          "value": "重庆"
+        },
+        {
+          "type": "occupation",
+          "value": "专用设备制造人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 41669.0,
+        "p25": 49020.0,
+        "p50": 59347.0,
+        "p75": 84700.0,
+        "p90": 98300.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "cq-2024-report"
+    },
+    {
+      "id": "cq-occ-55",
+      "dims": [
+        {
+          "type": "city",
+          "value": "重庆"
+        },
+        {
+          "type": "occupation",
+          "value": "汽车制造人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 38929.0,
+        "p25": 47950.0,
+        "p50": 61073.0,
+        "p75": 77567.0,
+        "p90": 92587.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "cq-2024-report"
+    },
+    {
+      "id": "cq-occ-56",
+      "dims": [
+        {
+          "type": "city",
+          "value": "重庆"
+        },
+        {
+          "type": "occupation",
+          "value": "铁路、船舶、航空设备制造人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 36863.0,
+        "p25": 38706.0,
+        "p50": 49000.0,
+        "p75": 62706.0,
+        "p90": 88812.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "cq-2024-report"
+    },
+    {
+      "id": "cq-occ-57",
+      "dims": [
+        {
+          "type": "city",
+          "value": "重庆"
+        },
+        {
+          "type": "occupation",
+          "value": "电气机械和器材制造人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 37058.0,
+        "p25": 48246.0,
+        "p50": 60500.0,
+        "p75": 73700.0,
+        "p90": 92587.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "cq-2024-report"
+    },
+    {
+      "id": "cq-occ-58",
+      "dims": [
+        {
+          "type": "city",
+          "value": "重庆"
+        },
+        {
+          "type": "occupation",
+          "value": "计算机、通信和其他电子设备制造人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 43930.0,
+        "p25": 49546.0,
+        "p50": 57600.0,
+        "p75": 66975.0,
+        "p90": 84380.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "cq-2024-report"
+    },
+    {
+      "id": "cq-occ-59",
+      "dims": [
+        {
+          "type": "city",
+          "value": "重庆"
+        },
+        {
+          "type": "occupation",
+          "value": "仪器仪表制造人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 37225.0,
+        "p25": 49785.0,
+        "p50": 57559.0,
+        "p75": 77941.0,
+        "p90": 153453.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "cq-2024-report"
+    },
+    {
+      "id": "cq-occ-60",
+      "dims": [
+        {
+          "type": "city",
+          "value": "重庆"
+        },
+        {
+          "type": "occupation",
+          "value": "电力、热力、气体、水生产和输配人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 45564.0,
+        "p25": 56661.0,
+        "p50": 71922.0,
+        "p75": 111552.0,
+        "p90": 147253.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "cq-2024-report"
+    },
+    {
+      "id": "cq-occ-61",
+      "dims": [
+        {
+          "type": "city",
+          "value": "重庆"
+        },
+        {
+          "type": "occupation",
+          "value": "建筑施工人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 42000.0,
+        "p25": 48286.0,
+        "p50": 57700.0,
+        "p75": 72098.0,
+        "p90": 90403.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "cq-2024-report"
+    },
+    {
+      "id": "cq-occ-62",
+      "dims": [
+        {
+          "type": "city",
+          "value": "重庆"
+        },
+        {
+          "type": "occupation",
+          "value": "运输设备和通用工程机械操作人员及有关人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 45519.0,
+        "p25": 52271.0,
+        "p50": 66112.0,
+        "p75": 87053.0,
+        "p90": 116297.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "cq-2024-report"
+    },
+    {
+      "id": "cq-occ-63",
+      "dims": [
+        {
+          "type": "city",
+          "value": "重庆"
+        },
+        {
+          "type": "occupation",
+          "value": "生产辅助人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 39389.0,
+        "p25": 45600.0,
+        "p50": 56237.0,
+        "p75": 74812.0,
+        "p90": 96700.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "cq-2024-report"
+    },
+    {
+      "id": "cq-occ-64",
+      "dims": [
+        {
+          "type": "city",
+          "value": "重庆"
+        },
+        {
+          "type": "occupation",
+          "value": "其他生产制造及有关人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 37412.0,
+        "p25": 47208.0,
+        "p50": 59447.0,
+        "p75": 78257.0,
+        "p90": 100179.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "cq-2024-report"
+    }
+  ]
+}

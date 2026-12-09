@@ -1,0 +1,132 @@
+{
+  "source": {
+    "id": "sz-2025-report",
+    "label": "深圳职业工资价位(条件维度表)",
+    "publisher": "深圳市人力资源和社会保障局",
+    "url": "https://hrss.sz.gov.cn/gkmlpt/content/12/12735/mpost_12735120.html",
+    "attachment": "https://hrss.sz.gov.cn/attachment/1/1703/1703629/12735120.pdf",
+    "published": "2026-04-14",
+    "period": "2024",
+    "caliber": "official-payroll",
+    "unit": "CNY/year",
+    "sample": "整体调查4794家企业;条件维度单元格样本量未披露。",
+    "limits": "2024年工资(报告名称2025)。企业工资总额口径含加班工资,不代表机关事业单位或自雇;单元格未按职业交叉。"
+  },
+  "records": [
+    {
+      "id": "sz-ml-1",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "mgmtLevel",
+          "value": "全管理岗位"
+        }
+      ],
+      "quantiles": {
+        "p10": 70000.0,
+        "p25": 93600.0,
+        "p50": 138800.0,
+        "p75": 234200.0,
+        "p90": 367680.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-ml-2",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "mgmtLevel",
+          "value": "高层管理岗"
+        }
+      ],
+      "quantiles": {
+        "p10": 114493.0,
+        "p25": 156000.0,
+        "p50": 240000.0,
+        "p75": 363000.0,
+        "p90": 580956.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-ml-3",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "mgmtLevel",
+          "value": "中层管理岗"
+        }
+      ],
+      "quantiles": {
+        "p10": 92648.0,
+        "p25": 115703.0,
+        "p50": 167040.0,
+        "p75": 256887.0,
+        "p90": 395504.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-ml-4",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "mgmtLevel",
+          "value": "基层管理岗"
+        }
+      ],
+      "quantiles": {
+        "p10": 72000.0,
+        "p25": 87388.0,
+        "p50": 120000.0,
+        "p75": 189600.0,
+        "p90": 300000.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-ml-5",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "mgmtLevel",
+          "value": "管理类员工岗"
+        }
+      ],
+      "quantiles": {
+        "p10": 50910.0,
+        "p25": 65261.0,
+        "p50": 87763.0,
+        "p75": 124800.0,
+        "p90": 195453.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    }
+  ]
+}

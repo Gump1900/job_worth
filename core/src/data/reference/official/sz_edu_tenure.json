@@ -1,0 +1,884 @@
+{
+  "source": {
+    "id": "sz-2025-report",
+    "label": "深圳职业工资价位(条件维度表)",
+    "publisher": "深圳市人力资源和社会保障局",
+    "url": "https://hrss.sz.gov.cn/gkmlpt/content/12/12735/mpost_12735120.html",
+    "attachment": "https://hrss.sz.gov.cn/attachment/1/1703/1703629/12735120.pdf",
+    "published": "2026-04-14",
+    "period": "2024",
+    "caliber": "official-payroll",
+    "unit": "CNY/year",
+    "sample": "整体调查4794家企业;条件维度单元格样本量未披露。",
+    "limits": "2024年工资(报告名称2025)。企业工资总额口径含加班工资,不代表机关事业单位或自雇;单元格未按职业交叉。"
+  },
+  "records": [
+    {
+      "id": "sz-et-1",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "education",
+          "value": "博士研究生及以上"
+        }
+      ],
+      "quantiles": {
+        "p10": 120000.0,
+        "p25": 182400.0,
+        "p50": 302489.0,
+        "p75": 467630.0,
+        "p90": 676176.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-et-2",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "education",
+          "value": "博士研究生及以上"
+        },
+        {
+          "type": "tenure",
+          "value": "6～10年"
+        }
+      ],
+      "quantiles": {
+        "p10": 116400.0,
+        "p25": 202720.0,
+        "p50": 317539.0,
+        "p75": 383778.0,
+        "p90": 605567.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-et-3",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "education",
+          "value": "博士研究生及以上"
+        },
+        {
+          "type": "tenure",
+          "value": "11年以上"
+        }
+      ],
+      "quantiles": {
+        "p10": 120000.0,
+        "p25": 199680.0,
+        "p50": 308400.0,
+        "p75": 539384.0,
+        "p90": 676176.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-et-4",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "education",
+          "value": "硕士研究生"
+        }
+      ],
+      "quantiles": {
+        "p10": 126492.0,
+        "p25": 178408.0,
+        "p50": 263400.0,
+        "p75": 420000.0,
+        "p90": 626564.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-et-5",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "education",
+          "value": "硕士研究生"
+        },
+        {
+          "type": "tenure",
+          "value": "1（含）年以下"
+        }
+      ],
+      "quantiles": {
+        "p10": 104018.0,
+        "p25": 129240.0,
+        "p50": 168000.0,
+        "p75": 296545.0,
+        "p90": 520046.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-et-6",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "education",
+          "value": "硕士研究生"
+        },
+        {
+          "type": "tenure",
+          "value": "2～3年"
+        }
+      ],
+      "quantiles": {
+        "p10": 115041.0,
+        "p25": 148110.0,
+        "p50": 206715.0,
+        "p75": 306213.0,
+        "p90": 511105.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-et-7",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "education",
+          "value": "硕士研究生"
+        },
+        {
+          "type": "tenure",
+          "value": "4～5年"
+        }
+      ],
+      "quantiles": {
+        "p10": 121338.0,
+        "p25": 156757.0,
+        "p50": 216000.0,
+        "p75": 302500.0,
+        "p90": 441066.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-et-8",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "education",
+          "value": "硕士研究生"
+        },
+        {
+          "type": "tenure",
+          "value": "6～10年"
+        }
+      ],
+      "quantiles": {
+        "p10": 129608.0,
+        "p25": 173250.0,
+        "p50": 248877.0,
+        "p75": 352466.0,
+        "p90": 530279.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-et-9",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "education",
+          "value": "硕士研究生"
+        },
+        {
+          "type": "tenure",
+          "value": "11年以上"
+        }
+      ],
+      "quantiles": {
+        "p10": 140000.0,
+        "p25": 202681.0,
+        "p50": 317035.0,
+        "p75": 500000.0,
+        "p90": 756400.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-et-10",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "education",
+          "value": "大学本科"
+        }
+      ],
+      "quantiles": {
+        "p10": 85688.0,
+        "p25": 109200.0,
+        "p50": 157508.0,
+        "p75": 240000.0,
+        "p90": 356803.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-et-11",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "education",
+          "value": "大学本科"
+        },
+        {
+          "type": "tenure",
+          "value": "1（含）年以下"
+        }
+      ],
+      "quantiles": {
+        "p10": 72000.0,
+        "p25": 81000.0,
+        "p50": 95966.0,
+        "p75": 120000.0,
+        "p90": 165987.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-et-12",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "education",
+          "value": "大学本科"
+        },
+        {
+          "type": "tenure",
+          "value": "2～3年"
+        }
+      ],
+      "quantiles": {
+        "p10": 77704.0,
+        "p25": 91003.0,
+        "p50": 112233.0,
+        "p75": 152004.0,
+        "p90": 216000.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-et-13",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "education",
+          "value": "大学本科"
+        },
+        {
+          "type": "tenure",
+          "value": "4～5年"
+        }
+      ],
+      "quantiles": {
+        "p10": 81456.0,
+        "p25": 96818.0,
+        "p50": 126000.0,
+        "p75": 171000.0,
+        "p90": 235000.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-et-14",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "education",
+          "value": "大学本科"
+        },
+        {
+          "type": "tenure",
+          "value": "6～10年"
+        }
+      ],
+      "quantiles": {
+        "p10": 86000.0,
+        "p25": 108661.0,
+        "p50": 153108.0,
+        "p75": 216154.0,
+        "p90": 301026.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-et-15",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "education",
+          "value": "大学本科"
+        },
+        {
+          "type": "tenure",
+          "value": "11年以上"
+        }
+      ],
+      "quantiles": {
+        "p10": 93200.0,
+        "p25": 123000.0,
+        "p50": 182700.0,
+        "p75": 279649.0,
+        "p90": 414000.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-et-16",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "education",
+          "value": "大学专科"
+        }
+      ],
+      "quantiles": {
+        "p10": 61778.0,
+        "p25": 79718.0,
+        "p50": 106359.0,
+        "p75": 156000.0,
+        "p90": 229400.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-et-17",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "education",
+          "value": "大学专科"
+        },
+        {
+          "type": "tenure",
+          "value": "1（含）年以下"
+        }
+      ],
+      "quantiles": {
+        "p10": 52456.0,
+        "p25": 61920.0,
+        "p50": 77800.0,
+        "p75": 96200.0,
+        "p90": 122270.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-et-18",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "education",
+          "value": "大学专科"
+        },
+        {
+          "type": "tenure",
+          "value": "2～3年"
+        }
+      ],
+      "quantiles": {
+        "p10": 57735.0,
+        "p25": 70458.0,
+        "p50": 85368.0,
+        "p75": 106359.0,
+        "p90": 142050.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-et-19",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "education",
+          "value": "大学专科"
+        },
+        {
+          "type": "tenure",
+          "value": "4～5年"
+        }
+      ],
+      "quantiles": {
+        "p10": 61754.0,
+        "p25": 75923.0,
+        "p50": 93233.0,
+        "p75": 121183.0,
+        "p90": 162000.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-et-20",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "education",
+          "value": "大学专科"
+        },
+        {
+          "type": "tenure",
+          "value": "6～10年"
+        }
+      ],
+      "quantiles": {
+        "p10": 62720.0,
+        "p25": 78982.0,
+        "p50": 102231.0,
+        "p75": 144000.0,
+        "p90": 197070.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-et-21",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "education",
+          "value": "大学专科"
+        },
+        {
+          "type": "tenure",
+          "value": "11年以上"
+        }
+      ],
+      "quantiles": {
+        "p10": 63025.0,
+        "p25": 84960.0,
+        "p50": 119806.0,
+        "p75": 178320.0,
+        "p90": 260000.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-et-22",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "education",
+          "value": "高中、中专或技校"
+        }
+      ],
+      "quantiles": {
+        "p10": 51100.0,
+        "p25": 62400.0,
+        "p50": 80076.0,
+        "p75": 105464.0,
+        "p90": 145215.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-et-23",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "education",
+          "value": "高中、中专或技校"
+        },
+        {
+          "type": "tenure",
+          "value": "1（含）年以下"
+        }
+      ],
+      "quantiles": {
+        "p10": 45295.0,
+        "p25": 55000.0,
+        "p50": 67200.0,
+        "p75": 87256.0,
+        "p90": 106400.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-et-24",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "education",
+          "value": "高中、中专或技校"
+        },
+        {
+          "type": "tenure",
+          "value": "2～3年"
+        }
+      ],
+      "quantiles": {
+        "p10": 49920.0,
+        "p25": 58596.0,
+        "p50": 68200.0,
+        "p75": 84600.0,
+        "p90": 105919.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-et-25",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "education",
+          "value": "高中、中专或技校"
+        },
+        {
+          "type": "tenure",
+          "value": "4～5年"
+        }
+      ],
+      "quantiles": {
+        "p10": 50500.0,
+        "p25": 60300.0,
+        "p50": 73200.0,
+        "p75": 91000.0,
+        "p90": 116491.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-et-26",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "education",
+          "value": "高中、中专或技校"
+        },
+        {
+          "type": "tenure",
+          "value": "6～10年"
+        }
+      ],
+      "quantiles": {
+        "p10": 52320.0,
+        "p25": 62400.0,
+        "p50": 77621.0,
+        "p75": 97324.0,
+        "p90": 131061.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-et-27",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "education",
+          "value": "高中、中专或技校"
+        },
+        {
+          "type": "tenure",
+          "value": "11年以上"
+        }
+      ],
+      "quantiles": {
+        "p10": 51189.0,
+        "p25": 63050.0,
+        "p50": 82242.0,
+        "p75": 109224.0,
+        "p90": 151016.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-et-28",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "education",
+          "value": "初中及以下"
+        }
+      ],
+      "quantiles": {
+        "p10": 46200.0,
+        "p25": 55428.0,
+        "p50": 67219.0,
+        "p75": 82800.0,
+        "p90": 102300.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-et-29",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "education",
+          "value": "初中及以下"
+        },
+        {
+          "type": "tenure",
+          "value": "1（含）年以下"
+        }
+      ],
+      "quantiles": {
+        "p10": 47864.0,
+        "p25": 56863.0,
+        "p50": 66792.0,
+        "p75": 74030.0,
+        "p90": 81600.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-et-30",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "education",
+          "value": "初中及以下"
+        },
+        {
+          "type": "tenure",
+          "value": "2～3年"
+        }
+      ],
+      "quantiles": {
+        "p10": 47983.0,
+        "p25": 53850.0,
+        "p50": 64306.0,
+        "p75": 78000.0,
+        "p90": 91125.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-et-31",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "education",
+          "value": "初中及以下"
+        },
+        {
+          "type": "tenure",
+          "value": "4～5年"
+        }
+      ],
+      "quantiles": {
+        "p10": 47470.0,
+        "p25": 57203.0,
+        "p50": 66000.0,
+        "p75": 80190.0,
+        "p90": 96000.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-et-32",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "education",
+          "value": "初中及以下"
+        },
+        {
+          "type": "tenure",
+          "value": "6～10年"
+        }
+      ],
+      "quantiles": {
+        "p10": 48547.0,
+        "p25": 57240.0,
+        "p50": 68962.0,
+        "p75": 82547.0,
+        "p90": 100051.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-et-33",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "education",
+          "value": "初中及以下"
+        },
+        {
+          "type": "tenure",
+          "value": "11年以上"
+        }
+      ],
+      "quantiles": {
+        "p10": 45895.0,
+        "p25": 55200.0,
+        "p50": 67210.0,
+        "p75": 83492.0,
+        "p90": 103792.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    }
+  ]
+}

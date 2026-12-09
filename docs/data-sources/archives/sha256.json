@@ -1,0 +1,19 @@
+{
+  "_说明": "sourcePdfs=原始官方 PDF 二进制指纹;archiveTexts=存档提取文本指纹(自证存档未被改动,可复算)。二进制 PDF 因网络不可达未能下载者,以文本存档+双通道互证代替(见 README)。",
+  "sourcePdfs": {
+    "guangzhou-2025-salary.pdf": "26894f3ceba690a9166b3f3cc8f085771f29c6c733df3cc9c28ec3ff44fce12f",
+    "jiangsu-2024-salary.pdf": "046e3e3c232b7cc25c91545477efa16d71e4faa4bcc9adde533c18d495b86bc9",
+    "shenzhen-2025-salary.pdf": "e62941a671c77c38564a090ba18c027cb8aaae652509a1b14e542af2bb58a421"
+  },
+  "archiveTexts": {
+    "hangzhou-2023-salary.md": "ec3ff51057c5062a1b1dab1ad84727233665b3095035306c87bd731c45aa03c3",
+    "xian-2025-salary.md": "0635ebcbcd373f922c7cdfca6c682cf3f2fbb7d598a160872ad823cd83fabbcc",
+    "chongqing-2024-salary.md": "8e5b06e34efbf368464d092d0ba903ec9a3df93f1338de86a60ca0c2f5e4a12a",
+    "chuanyu-2025-salary.md": "df7d38bbd6851b88410fb6b0993459984205a779861da62cfc2b18a6ee36d5a5",
+    "ningbo-2024-salary.md": "3d37fd96a1d387626a22628b46793bd9edba423611e437af723de83df5711e81",
+    "ningbo-2024-salary.zai-fulltext.md": "6dc066005e6c0857f3e8aa2590c6b13c20177c6966347d067396d945756cb1ea",
+    "offer/xiaolin-coding-2026-campus.md": "b05d9bfe9e9d99d1ac92a16ab5182ab69ec95bdba016a9c22c2312d00998a10e",
+    "offer/lixiang-2026-campus.md": "e8a81fc723332f69312059fadee73f19d8b4ff9f631c825657acdf6a8f085fee",
+    "national-2025-salary.md": "87d5771b07d82da0e6b62d7b5297f6dec192d5370629ff16bd738ed4a03c3f07"
+  }
+}

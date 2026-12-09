@@ -1,0 +1,2838 @@
+{
+  "source": {
+    "id": "hz-2023-report",
+    "label": "杭州市企业从业人员工资价位(2022)",
+    "publisher": "杭州市人力资源和社会保障局",
+    "url": "https://rsj.hangzhou.gov.cn/",
+    "attachment": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3095/site/attach/0/cdc97ab7d30243db95368bb1c34b4cf3.pdf",
+    "published": "2023-08",
+    "period": "2022",
+    "caliber": "official-payroll",
+    "unit": "CNY/year",
+    "sample": "杭州市企业薪酬调查(2022 年度)。",
+    "limits": "2022 年工资(2023-08 发布)。企业口径含加班工资,不含机关事业单位与自雇;本文档为 Exa 文本提取(直链对当前网络不可达),二进制指纹待网络恢复后补。"
+  },
+  "records": [
+    {
+      "id": "hz-ie-1",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "农、林、牧、渔业"
+        }
+      ],
+      "quantiles": {
+        "p10": 46080.0,
+        "p25": 55586.0,
+        "p50": 67392.0,
+        "p75": 100800.0,
+        "p90": 149184.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-2",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "农、林、牧、渔业"
+        },
+        {
+          "type": "education",
+          "value": "研究生（含博士、硕士）"
+        }
+      ],
+      "quantiles": {
+        "p10": 55200.0,
+        "p25": 79383.0,
+        "p50": 92000.0,
+        "p75": 184860.0,
+        "p90": 441049.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-3",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "农、林、牧、渔业"
+        },
+        {
+          "type": "education",
+          "value": "大学本科"
+        }
+      ],
+      "quantiles": {
+        "p10": 53550.0,
+        "p25": 63839.0,
+        "p50": 91962.0,
+        "p75": 130007.0,
+        "p90": 190202.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-4",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "农、林、牧、渔业"
+        },
+        {
+          "type": "education",
+          "value": "大学专科"
+        }
+      ],
+      "quantiles": {
+        "p10": 46152.0,
+        "p25": 57600.0,
+        "p50": 71530.0,
+        "p75": 114076.0,
+        "p90": 154835.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-5",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "农、林、牧、渔业"
+        },
+        {
+          "type": "education",
+          "value": "高中、中专或技校"
+        }
+      ],
+      "quantiles": {
+        "p10": 44596.0,
+        "p25": 52785.0,
+        "p50": 70258.0,
+        "p75": 96927.0,
+        "p90": 127440.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-6",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "农、林、牧、渔业"
+        },
+        {
+          "type": "education",
+          "value": "初中及以下"
+        }
+      ],
+      "quantiles": {
+        "p10": 43991.0,
+        "p25": 49140.0,
+        "p50": 59800.0,
+        "p75": 63036.0,
+        "p90": 82064.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-7",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "采矿业"
+        }
+      ],
+      "quantiles": {
+        "p10": 47264.0,
+        "p25": 66866.0,
+        "p50": 88267.0,
+        "p75": 104135.0,
+        "p90": 152064.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-8",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "采矿业"
+        },
+        {
+          "type": "education",
+          "value": "研究生（含博士、硕士）"
+        }
+      ],
+      "quantiles": {
+        "p10": 150710.0,
+        "p25": 202004.0,
+        "p50": 235742.0,
+        "p75": 506245.0,
+        "p90": 705728.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-9",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "采矿业"
+        },
+        {
+          "type": "education",
+          "value": "大学本科"
+        }
+      ],
+      "quantiles": {
+        "p10": 65650.0,
+        "p25": 96723.0,
+        "p50": 122037.0,
+        "p75": 167761.0,
+        "p90": 200627.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-10",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "采矿业"
+        },
+        {
+          "type": "education",
+          "value": "大学专科"
+        }
+      ],
+      "quantiles": {
+        "p10": 56817.0,
+        "p25": 75883.0,
+        "p50": 101574.0,
+        "p75": 142802.0,
+        "p90": 174788.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-11",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "采矿业"
+        },
+        {
+          "type": "education",
+          "value": "高中、中专或技校"
+        }
+      ],
+      "quantiles": {
+        "p10": 48108.0,
+        "p25": 64689.0,
+        "p50": 99820.0,
+        "p75": 111555.0,
+        "p90": 128221.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-12",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "采矿业"
+        },
+        {
+          "type": "education",
+          "value": "初中及以下"
+        }
+      ],
+      "quantiles": {
+        "p10": 45033.0,
+        "p25": 52082.0,
+        "p50": 79704.0,
+        "p75": 105274.0,
+        "p90": 120642.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-13",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "制造业"
+        }
+      ],
+      "quantiles": {
+        "p10": 51600.0,
+        "p25": 66451.0,
+        "p50": 88392.0,
+        "p75": 128832.0,
+        "p90": 211590.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-14",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "制造业"
+        },
+        {
+          "type": "education",
+          "value": "研究生（含博士、硕士）"
+        }
+      ],
+      "quantiles": {
+        "p10": 95536.0,
+        "p25": 137042.0,
+        "p50": 204802.0,
+        "p75": 277532.0,
+        "p90": 384493.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-15",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "制造业"
+        },
+        {
+          "type": "education",
+          "value": "大学本科"
+        }
+      ],
+      "quantiles": {
+        "p10": 67200.0,
+        "p25": 96000.0,
+        "p50": 148135.0,
+        "p75": 217629.0,
+        "p90": 311309.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-16",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "制造业"
+        },
+        {
+          "type": "education",
+          "value": "大学专科"
+        }
+      ],
+      "quantiles": {
+        "p10": 52437.0,
+        "p25": 73079.0,
+        "p50": 96628.0,
+        "p75": 134509.0,
+        "p90": 195210.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-17",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "制造业"
+        },
+        {
+          "type": "education",
+          "value": "高中、中专或技校"
+        }
+      ],
+      "quantiles": {
+        "p10": 51360.0,
+        "p25": 65330.0,
+        "p50": 83758.0,
+        "p75": 104738.0,
+        "p90": 134519.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-18",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "制造业"
+        },
+        {
+          "type": "education",
+          "value": "初中及以下"
+        }
+      ],
+      "quantiles": {
+        "p10": 46885.0,
+        "p25": 57708.0,
+        "p50": 72740.0,
+        "p75": 89470.0,
+        "p90": 107854.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-19",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "制造业"
+        },
+        {
+          "type": "education",
+          "value": "研究生（含博士、硕士）"
+        }
+      ],
+      "quantiles": {
+        "p10": 131369.0,
+        "p25": 142120.0,
+        "p50": 186818.0,
+        "p75": 221186.0,
+        "p90": 282433.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-20",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "制造业"
+        },
+        {
+          "type": "education",
+          "value": "大学本科"
+        }
+      ],
+      "quantiles": {
+        "p10": 109722.0,
+        "p25": 134992.0,
+        "p50": 160097.0,
+        "p75": 191264.0,
+        "p90": 237613.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-21",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "制造业"
+        },
+        {
+          "type": "education",
+          "value": "大学专科"
+        }
+      ],
+      "quantiles": {
+        "p10": 62057.0,
+        "p25": 99038.0,
+        "p50": 137789.0,
+        "p75": 166104.0,
+        "p90": 194512.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-22",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "制造业"
+        },
+        {
+          "type": "education",
+          "value": "高中、中专或技校"
+        }
+      ],
+      "quantiles": {
+        "p10": 56994.0,
+        "p25": 73107.0,
+        "p50": 111518.0,
+        "p75": 144831.0,
+        "p90": 164120.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-23",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "制造业"
+        },
+        {
+          "type": "education",
+          "value": "初中及以下"
+        }
+      ],
+      "quantiles": {
+        "p10": 54035.0,
+        "p25": 62227.0,
+        "p50": 84533.0,
+        "p75": 128224.0,
+        "p90": 163392.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-24",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "建筑业"
+        }
+      ],
+      "quantiles": {
+        "p10": 48000.0,
+        "p25": 59615.0,
+        "p50": 71423.0,
+        "p75": 102439.0,
+        "p90": 145000.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-25",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "建筑业"
+        },
+        {
+          "type": "education",
+          "value": "研究生（含博士、硕士）"
+        }
+      ],
+      "quantiles": {
+        "p10": 64432.0,
+        "p25": 110565.0,
+        "p50": 171622.0,
+        "p75": 263065.0,
+        "p90": 450000.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-26",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "建筑业"
+        },
+        {
+          "type": "education",
+          "value": "大学本科"
+        }
+      ],
+      "quantiles": {
+        "p10": 59484.0,
+        "p25": 64800.0,
+        "p50": 100000.0,
+        "p75": 158836.0,
+        "p90": 260722.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-27",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "建筑业"
+        },
+        {
+          "type": "education",
+          "value": "大学专科"
+        }
+      ],
+      "quantiles": {
+        "p10": 57000.0,
+        "p25": 64412.0,
+        "p50": 77500.0,
+        "p75": 92799.0,
+        "p90": 117292.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-28",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "建筑业"
+        },
+        {
+          "type": "education",
+          "value": "高中、中专或技校"
+        }
+      ],
+      "quantiles": {
+        "p10": 47484.0,
+        "p25": 59859.0,
+        "p50": 65976.0,
+        "p75": 90000.0,
+        "p90": 115805.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-29",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "建筑业"
+        },
+        {
+          "type": "education",
+          "value": "初中及以下"
+        }
+      ],
+      "quantiles": {
+        "p10": 46000.0,
+        "p25": 58707.0,
+        "p50": 65350.0,
+        "p75": 86000.0,
+        "p90": 114400.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-30",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "批发和零售业"
+        }
+      ],
+      "quantiles": {
+        "p10": 41425.0,
+        "p25": 55158.0,
+        "p50": 86263.0,
+        "p75": 131200.0,
+        "p90": 204189.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-31",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "批发和零售业"
+        },
+        {
+          "type": "education",
+          "value": "研究生（含博士、硕士）"
+        }
+      ],
+      "quantiles": {
+        "p10": 85635.0,
+        "p25": 116931.0,
+        "p50": 180610.0,
+        "p75": 304525.0,
+        "p90": 537620.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-32",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "批发和零售业"
+        },
+        {
+          "type": "education",
+          "value": "大学本科"
+        }
+      ],
+      "quantiles": {
+        "p10": 60000.0,
+        "p25": 85339.0,
+        "p50": 123920.0,
+        "p75": 182769.0,
+        "p90": 280012.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-33",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "批发和零售业"
+        },
+        {
+          "type": "education",
+          "value": "大学专科"
+        }
+      ],
+      "quantiles": {
+        "p10": 46000.0,
+        "p25": 63468.0,
+        "p50": 93048.0,
+        "p75": 133320.0,
+        "p90": 199409.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-34",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "批发和零售业"
+        },
+        {
+          "type": "education",
+          "value": "高中、中专或技校"
+        }
+      ],
+      "quantiles": {
+        "p10": 38840.0,
+        "p25": 47599.0,
+        "p50": 68482.0,
+        "p75": 100450.0,
+        "p90": 136000.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-35",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "批发和零售业"
+        },
+        {
+          "type": "education",
+          "value": "初中及以下"
+        }
+      ],
+      "quantiles": {
+        "p10": 35562.0,
+        "p25": 41560.0,
+        "p50": 51693.0,
+        "p75": 69864.0,
+        "p90": 93979.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-36",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "交通运输、仓储和邮政业"
+        }
+      ],
+      "quantiles": {
+        "p10": 62216.0,
+        "p25": 85599.0,
+        "p50": 109555.0,
+        "p75": 131467.0,
+        "p90": 219458.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-37",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "交通运输、仓储和邮政业"
+        },
+        {
+          "type": "education",
+          "value": "研究生（含博士、硕士）"
+        }
+      ],
+      "quantiles": {
+        "p10": 118533.0,
+        "p25": 174989.0,
+        "p50": 234640.0,
+        "p75": 317196.0,
+        "p90": 572697.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-38",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "交通运输、仓储和邮政业"
+        },
+        {
+          "type": "education",
+          "value": "大学本科"
+        }
+      ],
+      "quantiles": {
+        "p10": 70966.0,
+        "p25": 106171.0,
+        "p50": 184141.0,
+        "p75": 250142.0,
+        "p90": 349717.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-39",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "交通运输、仓储和邮政业"
+        },
+        {
+          "type": "education",
+          "value": "大学专科"
+        }
+      ],
+      "quantiles": {
+        "p10": 62680.0,
+        "p25": 86562.0,
+        "p50": 108612.0,
+        "p75": 162472.0,
+        "p90": 227363.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-40",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "交通运输、仓储和邮政业"
+        },
+        {
+          "type": "education",
+          "value": "高中、中专或技校"
+        }
+      ],
+      "quantiles": {
+        "p10": 58561.0,
+        "p25": 85132.0,
+        "p50": 106816.0,
+        "p75": 119447.0,
+        "p90": 133468.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-41",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "交通运输、仓储和邮政业"
+        },
+        {
+          "type": "education",
+          "value": "初中及以下"
+        }
+      ],
+      "quantiles": {
+        "p10": 54397.0,
+        "p25": 83909.0,
+        "p50": 104837.0,
+        "p75": 119361.0,
+        "p90": 131617.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-42",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "住宿和餐饮业"
+        }
+      ],
+      "quantiles": {
+        "p10": 40375.0,
+        "p25": 47484.0,
+        "p50": 58292.0,
+        "p75": 77915.0,
+        "p90": 109606.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-43",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "住宿和餐饮业"
+        },
+        {
+          "type": "education",
+          "value": "研究生（含博士、硕士）"
+        }
+      ],
+      "quantiles": {
+        "p10": 60398.0,
+        "p25": 111723.0,
+        "p50": 169111.0,
+        "p75": 355808.0,
+        "p90": 637276.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-44",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "住宿和餐饮业"
+        },
+        {
+          "type": "education",
+          "value": "大学本科"
+        }
+      ],
+      "quantiles": {
+        "p10": 48195.0,
+        "p25": 62834.0,
+        "p50": 87900.0,
+        "p75": 139195.0,
+        "p90": 252208.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-45",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "住宿和餐饮业"
+        },
+        {
+          "type": "education",
+          "value": "大学专科"
+        }
+      ],
+      "quantiles": {
+        "p10": 44530.0,
+        "p25": 52679.0,
+        "p50": 71515.0,
+        "p75": 96650.0,
+        "p90": 156791.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-46",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "住宿和餐饮业"
+        },
+        {
+          "type": "education",
+          "value": "高中、中专或技校"
+        }
+      ],
+      "quantiles": {
+        "p10": 41130.0,
+        "p25": 47484.0,
+        "p50": 57403.0,
+        "p75": 71384.0,
+        "p90": 87000.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-47",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "住宿和餐饮业"
+        },
+        {
+          "type": "education",
+          "value": "初中及以下"
+        }
+      ],
+      "quantiles": {
+        "p10": 37662.0,
+        "p25": 43814.0,
+        "p50": 50798.0,
+        "p75": 61555.0,
+        "p90": 78258.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-48",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "信息传输、软件和信息技术服务业"
+        }
+      ],
+      "quantiles": {
+        "p10": 58494.0,
+        "p25": 102730.0,
+        "p50": 197362.0,
+        "p75": 300323.0,
+        "p90": 465828.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-49",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "信息传输、软件和信息技术服务业"
+        },
+        {
+          "type": "education",
+          "value": "研究生（含博士、硕士）"
+        }
+      ],
+      "quantiles": {
+        "p10": 143582.0,
+        "p25": 259600.0,
+        "p50": 396847.0,
+        "p75": 627144.0,
+        "p90": 815018.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-50",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "信息传输、软件和信息技术服务业"
+        },
+        {
+          "type": "education",
+          "value": "大学本科"
+        }
+      ],
+      "quantiles": {
+        "p10": 67896.0,
+        "p25": 123403.0,
+        "p50": 215280.0,
+        "p75": 354240.0,
+        "p90": 560280.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-51",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "信息传输、软件和信息技术服务业"
+        },
+        {
+          "type": "education",
+          "value": "大学专科"
+        }
+      ],
+      "quantiles": {
+        "p10": 47484.0,
+        "p25": 61642.0,
+        "p50": 107947.0,
+        "p75": 184350.0,
+        "p90": 324922.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-52",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "信息传输、软件和信息技术服务业"
+        },
+        {
+          "type": "education",
+          "value": "高中、中专或技校"
+        }
+      ],
+      "quantiles": {
+        "p10": 39960.0,
+        "p25": 58800.0,
+        "p50": 115036.0,
+        "p75": 182297.0,
+        "p90": 238575.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-53",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "信息传输、软件和信息技术服务业"
+        },
+        {
+          "type": "education",
+          "value": "初中及以下"
+        }
+      ],
+      "quantiles": {
+        "p10": 39960.0,
+        "p25": 53738.0,
+        "p50": 75070.0,
+        "p75": 121933.0,
+        "p90": 182263.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-54",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "金融业"
+        }
+      ],
+      "quantiles": {
+        "p10": 93625.0,
+        "p25": 151847.0,
+        "p50": 219043.0,
+        "p75": 315143.0,
+        "p90": 492750.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-55",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "金融业"
+        },
+        {
+          "type": "education",
+          "value": "研究生（含博士、硕士）"
+        }
+      ],
+      "quantiles": {
+        "p10": 127157.0,
+        "p25": 173512.0,
+        "p50": 240610.0,
+        "p75": 382786.0,
+        "p90": 683530.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-56",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "金融业"
+        },
+        {
+          "type": "education",
+          "value": "大学本科"
+        }
+      ],
+      "quantiles": {
+        "p10": 97823.0,
+        "p25": 154313.0,
+        "p50": 223627.0,
+        "p75": 318391.0,
+        "p90": 485754.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-57",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "金融业"
+        },
+        {
+          "type": "education",
+          "value": "大学专科"
+        }
+      ],
+      "quantiles": {
+        "p10": 67281.0,
+        "p25": 105312.0,
+        "p50": 173997.0,
+        "p75": 247689.0,
+        "p90": 418788.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-58",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "金融业"
+        },
+        {
+          "type": "education",
+          "value": "高中、中专或技校"
+        }
+      ],
+      "quantiles": {
+        "p10": 51588.0,
+        "p25": 99817.0,
+        "p50": 172657.0,
+        "p75": 239803.0,
+        "p90": 330051.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-59",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "金融业"
+        },
+        {
+          "type": "education",
+          "value": "初中及以下"
+        }
+      ],
+      "quantiles": {
+        "p10": 46016.0,
+        "p25": 54917.0,
+        "p50": 90512.0,
+        "p75": 136451.0,
+        "p90": 161129.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-60",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "房地产业"
+        }
+      ],
+      "quantiles": {
+        "p10": 37800.0,
+        "p25": 47100.0,
+        "p50": 60508.0,
+        "p75": 80884.0,
+        "p90": 133673.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-61",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "房地产业"
+        },
+        {
+          "type": "education",
+          "value": "研究生（含博士、硕士）"
+        }
+      ],
+      "quantiles": {
+        "p10": 50733.0,
+        "p25": 90761.0,
+        "p50": 112755.0,
+        "p75": 218311.0,
+        "p90": 504000.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-62",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "房地产业"
+        },
+        {
+          "type": "education",
+          "value": "大学本科"
+        }
+      ],
+      "quantiles": {
+        "p10": 48336.0,
+        "p25": 63312.0,
+        "p50": 99151.0,
+        "p75": 160120.0,
+        "p90": 257303.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-63",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "房地产业"
+        },
+        {
+          "type": "education",
+          "value": "大学专科"
+        }
+      ],
+      "quantiles": {
+        "p10": 42000.0,
+        "p25": 54005.0,
+        "p50": 71138.0,
+        "p75": 110372.0,
+        "p90": 177859.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-64",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "房地产业"
+        },
+        {
+          "type": "education",
+          "value": "高中、中专或技校"
+        }
+      ],
+      "quantiles": {
+        "p10": 39600.0,
+        "p25": 47557.0,
+        "p50": 59400.0,
+        "p75": 72603.0,
+        "p90": 91248.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-65",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "房地产业"
+        },
+        {
+          "type": "education",
+          "value": "初中及以下"
+        }
+      ],
+      "quantiles": {
+        "p10": 35616.0,
+        "p25": 41814.0,
+        "p50": 51760.0,
+        "p75": 65830.0,
+        "p90": 77509.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-66",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "租赁和商务服务业"
+        }
+      ],
+      "quantiles": {
+        "p10": 36000.0,
+        "p25": 47484.0,
+        "p50": 62625.0,
+        "p75": 88996.0,
+        "p90": 161147.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-67",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "租赁和商务服务业"
+        },
+        {
+          "type": "education",
+          "value": "研究生（含博士、硕士）"
+        }
+      ],
+      "quantiles": {
+        "p10": 63581.0,
+        "p25": 123244.0,
+        "p50": 212998.0,
+        "p75": 363739.0,
+        "p90": 570695.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-68",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "租赁和商务服务业"
+        },
+        {
+          "type": "education",
+          "value": "大学本科"
+        }
+      ],
+      "quantiles": {
+        "p10": 47484.0,
+        "p25": 70127.0,
+        "p50": 128000.0,
+        "p75": 200882.0,
+        "p90": 335448.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-69",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "租赁和商务服务业"
+        },
+        {
+          "type": "education",
+          "value": "大学专科"
+        }
+      ],
+      "quantiles": {
+        "p10": 45608.0,
+        "p25": 54132.0,
+        "p50": 64927.0,
+        "p75": 91615.0,
+        "p90": 161401.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-70",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "租赁和商务服务业"
+        },
+        {
+          "type": "education",
+          "value": "高中、中专或技校"
+        }
+      ],
+      "quantiles": {
+        "p10": 43488.0,
+        "p25": 49450.0,
+        "p50": 59820.0,
+        "p75": 78667.0,
+        "p90": 98314.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-71",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "租赁和商务服务业"
+        },
+        {
+          "type": "education",
+          "value": "初中及以下"
+        }
+      ],
+      "quantiles": {
+        "p10": 33600.0,
+        "p25": 36000.0,
+        "p50": 47484.0,
+        "p75": 63479.0,
+        "p90": 81332.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-72",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "科学研究和技术服务业"
+        }
+      ],
+      "quantiles": {
+        "p10": 43200.0,
+        "p25": 62144.0,
+        "p50": 95256.0,
+        "p75": 162000.0,
+        "p90": 259490.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-73",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "科学研究和技术服务业"
+        },
+        {
+          "type": "education",
+          "value": "研究生（含博士、硕士）"
+        }
+      ],
+      "quantiles": {
+        "p10": 91699.0,
+        "p25": 133574.0,
+        "p50": 203844.0,
+        "p75": 300338.0,
+        "p90": 420729.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-74",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "科学研究和技术服务业"
+        },
+        {
+          "type": "education",
+          "value": "大学本科"
+        }
+      ],
+      "quantiles": {
+        "p10": 61351.0,
+        "p25": 84978.0,
+        "p50": 123526.0,
+        "p75": 189000.0,
+        "p90": 280618.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-75",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "科学研究和技术服务业"
+        },
+        {
+          "type": "education",
+          "value": "大学专科"
+        }
+      ],
+      "quantiles": {
+        "p10": 47484.0,
+        "p25": 60000.0,
+        "p50": 80561.0,
+        "p75": 113200.0,
+        "p90": 174597.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-76",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "科学研究和技术服务业"
+        },
+        {
+          "type": "education",
+          "value": "高中、中专或技校"
+        }
+      ],
+      "quantiles": {
+        "p10": 41936.0,
+        "p25": 54960.0,
+        "p50": 63574.0,
+        "p75": 80089.0,
+        "p90": 113471.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-77",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "科学研究和技术服务业"
+        },
+        {
+          "type": "education",
+          "value": "初中及以下"
+        }
+      ],
+      "quantiles": {
+        "p10": 36288.0,
+        "p25": 43064.0,
+        "p50": 55859.0,
+        "p75": 75406.0,
+        "p90": 99932.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-78",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "水利环境和公共设施管理业"
+        }
+      ],
+      "quantiles": {
+        "p10": 40320.0,
+        "p25": 50600.0,
+        "p50": 73700.0,
+        "p75": 103124.0,
+        "p90": 217854.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-79",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "水利环境和公共设施管理业"
+        },
+        {
+          "type": "education",
+          "value": "研究生（含博士、硕士）"
+        }
+      ],
+      "quantiles": {
+        "p10": 87388.0,
+        "p25": 151860.0,
+        "p50": 219221.0,
+        "p75": 274136.0,
+        "p90": 420263.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-80",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "水利环境和公共设施管理业"
+        },
+        {
+          "type": "education",
+          "value": "大学本科"
+        }
+      ],
+      "quantiles": {
+        "p10": 56700.0,
+        "p25": 89520.0,
+        "p50": 157504.0,
+        "p75": 245352.0,
+        "p90": 341489.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-81",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "水利环境和公共设施管理业"
+        },
+        {
+          "type": "education",
+          "value": "大学专科"
+        }
+      ],
+      "quantiles": {
+        "p10": 44520.0,
+        "p25": 59100.0,
+        "p50": 78419.0,
+        "p75": 107404.0,
+        "p90": 162276.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-82",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "水利环境和公共设施管理业"
+        },
+        {
+          "type": "education",
+          "value": "高中、中专或技校"
+        }
+      ],
+      "quantiles": {
+        "p10": 41898.0,
+        "p25": 52320.0,
+        "p50": 71409.0,
+        "p75": 83300.0,
+        "p90": 100147.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-83",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "水利环境和公共设施管理业"
+        },
+        {
+          "type": "education",
+          "value": "初中及以下"
+        }
+      ],
+      "quantiles": {
+        "p10": 39799.0,
+        "p25": 41148.0,
+        "p50": 56816.0,
+        "p75": 76002.0,
+        "p90": 84905.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-84",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "居民服务、修理和其他服务业"
+        }
+      ],
+      "quantiles": {
+        "p10": 31413.0,
+        "p25": 40360.0,
+        "p50": 61226.0,
+        "p75": 87455.0,
+        "p90": 125128.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-85",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "居民服务、修理和其他服务业"
+        },
+        {
+          "type": "education",
+          "value": "研究生（含博士、硕士）"
+        }
+      ],
+      "quantiles": {
+        "p10": 47706.0,
+        "p25": 65092.0,
+        "p50": 107071.0,
+        "p75": 189294.0,
+        "p90": 324400.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-86",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "居民服务、修理和其他服务业"
+        },
+        {
+          "type": "education",
+          "value": "大学本科"
+        }
+      ],
+      "quantiles": {
+        "p10": 43597.0,
+        "p25": 53835.0,
+        "p50": 96000.0,
+        "p75": 141600.0,
+        "p90": 213991.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-87",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "居民服务、修理和其他服务业"
+        },
+        {
+          "type": "education",
+          "value": "大学专科"
+        }
+      ],
+      "quantiles": {
+        "p10": 36526.0,
+        "p25": 49266.0,
+        "p50": 73085.0,
+        "p75": 98038.0,
+        "p90": 135123.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-88",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "居民服务、修理和其他服务业"
+        },
+        {
+          "type": "education",
+          "value": "高中、中专或技校"
+        }
+      ],
+      "quantiles": {
+        "p10": 34432.0,
+        "p25": 47537.0,
+        "p50": 66798.0,
+        "p75": 85623.0,
+        "p90": 108476.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-89",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "居民服务、修理和其他服务业"
+        },
+        {
+          "type": "education",
+          "value": "初中及以下"
+        }
+      ],
+      "quantiles": {
+        "p10": 30510.0,
+        "p25": 33106.0,
+        "p50": 43200.0,
+        "p75": 59069.0,
+        "p90": 82211.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-90",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "教育"
+        }
+      ],
+      "quantiles": {
+        "p10": 43000.0,
+        "p25": 54000.0,
+        "p50": 76233.0,
+        "p75": 139946.0,
+        "p90": 215611.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-91",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "教育"
+        },
+        {
+          "type": "education",
+          "value": "研究生（含博士、硕士）"
+        }
+      ],
+      "quantiles": {
+        "p10": 57731.0,
+        "p25": 73000.0,
+        "p50": 132964.0,
+        "p75": 178845.0,
+        "p90": 282091.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-92",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "教育"
+        },
+        {
+          "type": "education",
+          "value": "大学本科"
+        }
+      ],
+      "quantiles": {
+        "p10": 52676.0,
+        "p25": 70328.0,
+        "p50": 122169.0,
+        "p75": 178829.0,
+        "p90": 253224.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-93",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "教育"
+        },
+        {
+          "type": "education",
+          "value": "大学专科"
+        }
+      ],
+      "quantiles": {
+        "p10": 41545.0,
+        "p25": 58162.0,
+        "p50": 78547.0,
+        "p75": 103805.0,
+        "p90": 179838.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-94",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "教育"
+        },
+        {
+          "type": "education",
+          "value": "高中、中专或技校"
+        }
+      ],
+      "quantiles": {
+        "p10": 36789.0,
+        "p25": 49158.0,
+        "p50": 61865.0,
+        "p75": 67433.0,
+        "p90": 100391.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-95",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "教育"
+        },
+        {
+          "type": "education",
+          "value": "初中及以下"
+        }
+      ],
+      "quantiles": {
+        "p10": 36000.0,
+        "p25": 48000.0,
+        "p50": 57850.0,
+        "p75": 60743.0,
+        "p90": 81060.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-96",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "卫生和社会工作"
+        }
+      ],
+      "quantiles": {
+        "p10": 42000.0,
+        "p25": 63491.0,
+        "p50": 97307.0,
+        "p75": 147331.0,
+        "p90": 223033.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-97",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "卫生和社会工作"
+        },
+        {
+          "type": "education",
+          "value": "研究生（含博士、硕士）"
+        }
+      ],
+      "quantiles": {
+        "p10": 95515.0,
+        "p25": 167478.0,
+        "p50": 244943.0,
+        "p75": 358855.0,
+        "p90": 538748.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-98",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "卫生和社会工作"
+        },
+        {
+          "type": "education",
+          "value": "大学本科"
+        }
+      ],
+      "quantiles": {
+        "p10": 54022.0,
+        "p25": 85400.0,
+        "p50": 125616.0,
+        "p75": 179515.0,
+        "p90": 268105.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-99",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "卫生和社会工作"
+        },
+        {
+          "type": "education",
+          "value": "大学专科"
+        }
+      ],
+      "quantiles": {
+        "p10": 44497.0,
+        "p25": 67343.0,
+        "p50": 94782.0,
+        "p75": 131496.0,
+        "p90": 172753.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-100",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "卫生和社会工作"
+        },
+        {
+          "type": "education",
+          "value": "高中、中专或技校"
+        }
+      ],
+      "quantiles": {
+        "p10": 42000.0,
+        "p25": 54475.0,
+        "p50": 77108.0,
+        "p75": 102782.0,
+        "p90": 136245.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-101",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "卫生和社会工作"
+        },
+        {
+          "type": "education",
+          "value": "初中及以下"
+        }
+      ],
+      "quantiles": {
+        "p10": 32615.0,
+        "p25": 40905.0,
+        "p50": 51943.0,
+        "p75": 66454.0,
+        "p90": 82223.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-102",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "文化、体育和娱乐业"
+        }
+      ],
+      "quantiles": {
+        "p10": 52101.0,
+        "p25": 62413.0,
+        "p50": 99653.0,
+        "p75": 160495.0,
+        "p90": 265409.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-103",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "文化、体育和娱乐业"
+        },
+        {
+          "type": "education",
+          "value": "研究生（含博士、硕士）"
+        }
+      ],
+      "quantiles": {
+        "p10": 102297.0,
+        "p25": 137715.0,
+        "p50": 200711.0,
+        "p75": 267697.0,
+        "p90": 336682.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-104",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "文化、体育和娱乐业"
+        },
+        {
+          "type": "education",
+          "value": "大学本科"
+        }
+      ],
+      "quantiles": {
+        "p10": 56956.0,
+        "p25": 96280.0,
+        "p50": 139383.0,
+        "p75": 219128.0,
+        "p90": 334803.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-105",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "文化、体育和娱乐业"
+        },
+        {
+          "type": "education",
+          "value": "大学专科"
+        }
+      ],
+      "quantiles": {
+        "p10": 47484.0,
+        "p25": 59472.0,
+        "p50": 89653.0,
+        "p75": 137330.0,
+        "p90": 194518.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-106",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "文化、体育和娱乐业"
+        },
+        {
+          "type": "education",
+          "value": "高中、中专或技校"
+        }
+      ],
+      "quantiles": {
+        "p10": 46800.0,
+        "p25": 51800.0,
+        "p50": 66000.0,
+        "p75": 93454.0,
+        "p90": 158726.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ie-107",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "industry",
+          "value": "文化、体育和娱乐业"
+        },
+        {
+          "type": "education",
+          "value": "初中及以下"
+        }
+      ],
+      "quantiles": {
+        "p10": 42005.0,
+        "p25": 47675.0,
+        "p50": 54360.0,
+        "p75": 66000.0,
+        "p90": 109993.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    }
+  ]
+}

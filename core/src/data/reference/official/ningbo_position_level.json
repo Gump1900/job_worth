@@ -1,0 +1,385 @@
+{
+  "source": {
+    "id": "nb-2024-report",
+    "label": "宁波市薪酬调查信息(2024)",
+    "publisher": "宁波市人力资源和社会保障局(中智咨询承调)",
+    "url": "https://rsj.ningbo.gov.cn/",
+    "attachment": "https://file.m12333.cn/upfile/download/e1247368-5a68-7148-579e-304f19f2bbf2.pdf",
+    "published": "2025-10",
+    "period": "2024",
+    "caliber": "official-payroll",
+    "unit": "CNY/year",
+    "sample": "宁波市企业薪酬调查(2024 年度)。",
+    "limits": "2024 年工资(2025-10 发布)。企业口径含加班工资。双通道双存档:主存档 ningbo-2024-salary.md 经 Exa 提取自奉化人才网镜像(http://www.fhhrss.net/ckfinder/userfiles/files/宁波市2024 年度薪酬调查信息.pdf),第二存档 ningbo-2024-salary.zai-fulltext.md 经 zai 提取自宁波人社文件服务器(attachment 字段);互证记录:行业表 19/19、学历表 6/6 行数字序列在两通道中逐串一致。技能等级/行业×职业交叉表因提取丢名未导入;单元格样本量未披露。"
+  },
+  "records": [
+    {
+      "id": "pos-1",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "positionLevel",
+          "value": "高层管理岗"
+        }
+      ],
+      "quantiles": {
+        "p10": 96000.0,
+        "p25": 139600.0,
+        "p50": 232800.0,
+        "p75": 388115.0,
+        "p90": 608920.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "pos-2",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "positionLevel",
+          "value": "中层管理岗"
+        }
+      ],
+      "quantiles": {
+        "p10": 85000.0,
+        "p25": 113993.0,
+        "p50": 155777.0,
+        "p75": 273143.0,
+        "p90": 474044.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "pos-3",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "positionLevel",
+          "value": "基层管理岗"
+        }
+      ],
+      "quantiles": {
+        "p10": 64504.0,
+        "p25": 91620.0,
+        "p50": 142285.0,
+        "p75": 198902.0,
+        "p90": 302489.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "pos-4",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "positionLevel",
+          "value": "管理类员工岗"
+        }
+      ],
+      "quantiles": {
+        "p10": 50400.0,
+        "p25": 62400.0,
+        "p50": 86039.0,
+        "p75": 127116.0,
+        "p90": 194169.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "pos-5",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "positionLevel",
+          "value": "正高级职称"
+        }
+      ],
+      "quantiles": {
+        "p10": 94840.0,
+        "p25": 127063.0,
+        "p50": 221876.0,
+        "p75": 369350.0,
+        "p90": 572222.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "pos-6",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "positionLevel",
+          "value": "副高级职称"
+        }
+      ],
+      "quantiles": {
+        "p10": 86200.0,
+        "p25": 113759.0,
+        "p50": 185002.0,
+        "p75": 264441.0,
+        "p90": 375102.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "pos-7",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "positionLevel",
+          "value": "中级职称"
+        }
+      ],
+      "quantiles": {
+        "p10": 80446.0,
+        "p25": 108000.0,
+        "p50": 151200.0,
+        "p75": 216000.0,
+        "p90": 295877.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "pos-8",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "positionLevel",
+          "value": "初级职称"
+        }
+      ],
+      "quantiles": {
+        "p10": 70200.0,
+        "p25": 80093.0,
+        "p50": 110748.0,
+        "p75": 157177.0,
+        "p90": 218648.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "pos-9",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "positionLevel",
+          "value": "没有取得专业技术职称"
+        }
+      ],
+      "quantiles": {
+        "p10": 60703.0,
+        "p25": 70049.0,
+        "p50": 101165.0,
+        "p75": 135195.0,
+        "p90": 196040.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "pos-10",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "positionLevel",
+          "value": "高级技师"
+        }
+      ],
+      "quantiles": {
+        "p10": 72817.0,
+        "p25": 96352.0,
+        "p50": 135687.0,
+        "p75": 185375.0,
+        "p90": 257844.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "pos-11",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "positionLevel",
+          "value": "技师"
+        }
+      ],
+      "quantiles": {
+        "p10": 68493.0,
+        "p25": 82083.0,
+        "p50": 116652.0,
+        "p75": 169676.0,
+        "p90": 230834.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "pos-12",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "positionLevel",
+          "value": "高级技能"
+        }
+      ],
+      "quantiles": {
+        "p10": 62039.0,
+        "p25": 74530.0,
+        "p50": 100969.0,
+        "p75": 148543.0,
+        "p90": 210797.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "pos-13",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "positionLevel",
+          "value": "中级技能"
+        }
+      ],
+      "quantiles": {
+        "p10": 55937.0,
+        "p25": 68185.0,
+        "p50": 92028.0,
+        "p75": 130804.0,
+        "p90": 176667.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "pos-14",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "positionLevel",
+          "value": "初级技能"
+        }
+      ],
+      "quantiles": {
+        "p10": 52000.0,
+        "p25": 62914.0,
+        "p50": 85745.0,
+        "p75": 122648.0,
+        "p90": 162972.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "pos-15",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "positionLevel",
+          "value": "学徒工"
+        }
+      ],
+      "quantiles": {
+        "p10": 49896.0,
+        "p25": 56369.0,
+        "p50": 80367.0,
+        "p75": 103142.0,
+        "p90": 131688.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "pos-16",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "positionLevel",
+          "value": "没有取得技能资格证书"
+        }
+      ],
+      "quantiles": {
+        "p10": 46002.0,
+        "p25": 51837.0,
+        "p50": 75074.0,
+        "p75": 98796.0,
+        "p90": 125079.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    }
+  ]
+}

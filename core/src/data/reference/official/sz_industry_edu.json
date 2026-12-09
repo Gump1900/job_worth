@@ -1,0 +1,2171 @@
+{
+  "source": {
+    "id": "sz-2025-report",
+    "label": "深圳职业工资价位(条件维度表)",
+    "publisher": "深圳市人力资源和社会保障局",
+    "url": "https://hrss.sz.gov.cn/gkmlpt/content/12/12735/mpost_12735120.html",
+    "attachment": "https://hrss.sz.gov.cn/attachment/1/1703/1703629/12735120.pdf",
+    "published": "2026-04-14",
+    "period": "2024",
+    "caliber": "official-payroll",
+    "unit": "CNY/year",
+    "sample": "整体调查4794家企业;条件维度单元格样本量未披露。",
+    "limits": "2024年工资(报告名称2025)。企业工资总额口径含加班工资,不代表机关事业单位或自雇;单元格未按职业交叉。"
+  },
+  "records": [
+    {
+      "id": "sz-ie-1",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "industry",
+          "value": "制造业"
+        }
+      ],
+      "quantiles": {
+        "p10": 54840.0,
+        "p25": 66623.0,
+        "p50": 85520.0,
+        "p75": 124069.0,
+        "p90": 199824.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-ie-2",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "industry",
+          "value": "制造业"
+        },
+        {
+          "type": "education",
+          "value": "研究生（含博士、硕士）"
+        }
+      ],
+      "quantiles": {
+        "p10": 128471.0,
+        "p25": 182630.0,
+        "p50": 274233.0,
+        "p75": 403668.0,
+        "p90": 583527.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-ie-3",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "industry",
+          "value": "制造业"
+        },
+        {
+          "type": "education",
+          "value": "大学本科"
+        }
+      ],
+      "quantiles": {
+        "p10": 86280.0,
+        "p25": 106867.0,
+        "p50": 152958.0,
+        "p75": 229300.0,
+        "p90": 333247.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-ie-4",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "industry",
+          "value": "制造业"
+        },
+        {
+          "type": "education",
+          "value": "大学专科"
+        }
+      ],
+      "quantiles": {
+        "p10": 65522.0,
+        "p25": 83028.0,
+        "p50": 109404.0,
+        "p75": 156000.0,
+        "p90": 224000.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-ie-5",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "industry",
+          "value": "制造业"
+        },
+        {
+          "type": "education",
+          "value": "高中、中专或技校"
+        }
+      ],
+      "quantiles": {
+        "p10": 54481.0,
+        "p25": 64979.0,
+        "p50": 80959.0,
+        "p75": 104736.0,
+        "p90": 138305.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-ie-6",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "industry",
+          "value": "制造业"
+        },
+        {
+          "type": "education",
+          "value": "初中及以下"
+        }
+      ],
+      "quantiles": {
+        "p10": 49528.0,
+        "p25": 58320.0,
+        "p50": 69143.0,
+        "p75": 81685.0,
+        "p90": 99013.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-ie-7",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "industry",
+          "value": "建筑业"
+        }
+      ],
+      "quantiles": {
+        "p10": 50700.0,
+        "p25": 66090.0,
+        "p50": 93476.0,
+        "p75": 132000.0,
+        "p90": 200355.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-ie-8",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "industry",
+          "value": "建筑业"
+        },
+        {
+          "type": "education",
+          "value": "研究生（含博士、硕士）"
+        }
+      ],
+      "quantiles": {
+        "p10": 125000.0,
+        "p25": 141490.0,
+        "p50": 240000.0,
+        "p75": 364843.0,
+        "p90": 813000.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-ie-9",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "industry",
+          "value": "建筑业"
+        },
+        {
+          "type": "education",
+          "value": "大学本科"
+        }
+      ],
+      "quantiles": {
+        "p10": 79347.0,
+        "p25": 96000.0,
+        "p50": 132000.0,
+        "p75": 195000.0,
+        "p90": 269200.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-ie-10",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "industry",
+          "value": "建筑业"
+        },
+        {
+          "type": "education",
+          "value": "大学专科"
+        }
+      ],
+      "quantiles": {
+        "p10": 53400.0,
+        "p25": 71200.0,
+        "p50": 96000.0,
+        "p75": 140900.0,
+        "p90": 196496.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-ie-11",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "industry",
+          "value": "建筑业"
+        },
+        {
+          "type": "education",
+          "value": "高中、中专或技校"
+        }
+      ],
+      "quantiles": {
+        "p10": 52800.0,
+        "p25": 61067.0,
+        "p50": 80900.0,
+        "p75": 107820.0,
+        "p90": 144000.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-ie-12",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "industry",
+          "value": "建筑业"
+        },
+        {
+          "type": "education",
+          "value": "初中及以下"
+        }
+      ],
+      "quantiles": {
+        "p10": 43000.0,
+        "p25": 49962.0,
+        "p50": 64210.0,
+        "p75": 93976.0,
+        "p90": 116451.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-ie-13",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "industry",
+          "value": "批发和零售业"
+        }
+      ],
+      "quantiles": {
+        "p10": 54326.0,
+        "p25": 70015.0,
+        "p50": 95760.0,
+        "p75": 144000.0,
+        "p90": 231140.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-ie-14",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "industry",
+          "value": "批发和零售业"
+        },
+        {
+          "type": "education",
+          "value": "研究生（含博士、硕士）"
+        }
+      ],
+      "quantiles": {
+        "p10": 120000.0,
+        "p25": 165777.0,
+        "p50": 240000.0,
+        "p75": 396000.0,
+        "p90": 589122.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-ie-15",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "industry",
+          "value": "批发和零售业"
+        },
+        {
+          "type": "education",
+          "value": "大学本科"
+        }
+      ],
+      "quantiles": {
+        "p10": 82800.0,
+        "p25": 99269.0,
+        "p50": 141244.0,
+        "p75": 216191.0,
+        "p90": 323886.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-ie-16",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "industry",
+          "value": "批发和零售业"
+        },
+        {
+          "type": "education",
+          "value": "大学专科"
+        }
+      ],
+      "quantiles": {
+        "p10": 59400.0,
+        "p25": 76471.0,
+        "p50": 100126.0,
+        "p75": 144450.0,
+        "p90": 222201.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-ie-17",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "industry",
+          "value": "批发和零售业"
+        },
+        {
+          "type": "education",
+          "value": "高中、中专或技校"
+        }
+      ],
+      "quantiles": {
+        "p10": 48846.0,
+        "p25": 61503.0,
+        "p50": 80333.0,
+        "p75": 108000.0,
+        "p90": 152352.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-ie-18",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "industry",
+          "value": "批发和零售业"
+        },
+        {
+          "type": "education",
+          "value": "初中及以下"
+        }
+      ],
+      "quantiles": {
+        "p10": 44600.0,
+        "p25": 53850.0,
+        "p50": 65517.0,
+        "p75": 86357.0,
+        "p90": 109002.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-ie-19",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "industry",
+          "value": "交通运输、仓储和邮政业"
+        }
+      ],
+      "quantiles": {
+        "p10": 60865.0,
+        "p25": 78902.0,
+        "p50": 106145.0,
+        "p75": 157302.0,
+        "p90": 243600.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-ie-20",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "industry",
+          "value": "交通运输、仓储和邮政业"
+        },
+        {
+          "type": "education",
+          "value": "研究生（含博士、硕士）"
+        }
+      ],
+      "quantiles": {
+        "p10": 140346.0,
+        "p25": 193445.0,
+        "p50": 266606.0,
+        "p75": 387258.0,
+        "p90": 709801.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-ie-21",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "industry",
+          "value": "交通运输、仓储和邮政业"
+        },
+        {
+          "type": "education",
+          "value": "大学本科"
+        }
+      ],
+      "quantiles": {
+        "p10": 82839.0,
+        "p25": 107899.0,
+        "p50": 153710.0,
+        "p75": 229379.0,
+        "p90": 360000.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-ie-22",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "industry",
+          "value": "交通运输、仓储和邮政业"
+        },
+        {
+          "type": "education",
+          "value": "大学专科"
+        }
+      ],
+      "quantiles": {
+        "p10": 64640.0,
+        "p25": 84322.0,
+        "p50": 114000.0,
+        "p75": 169043.0,
+        "p90": 240397.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-ie-23",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "industry",
+          "value": "交通运输、仓储和邮政业"
+        },
+        {
+          "type": "education",
+          "value": "高中、中专或技校"
+        }
+      ],
+      "quantiles": {
+        "p10": 55901.0,
+        "p25": 72000.0,
+        "p50": 89749.0,
+        "p75": 116200.0,
+        "p90": 151772.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-ie-24",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "industry",
+          "value": "交通运输、仓储和邮政业"
+        },
+        {
+          "type": "education",
+          "value": "初中及以下"
+        }
+      ],
+      "quantiles": {
+        "p10": 54000.0,
+        "p25": 64446.0,
+        "p50": 83931.0,
+        "p75": 102000.0,
+        "p90": 122745.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-ie-25",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "industry",
+          "value": "住宿和餐饮业"
+        }
+      ],
+      "quantiles": {
+        "p10": 45600.0,
+        "p25": 54000.0,
+        "p50": 69600.0,
+        "p75": 93792.0,
+        "p90": 132000.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-ie-26",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "industry",
+          "value": "住宿和餐饮业"
+        },
+        {
+          "type": "education",
+          "value": "大学本科"
+        }
+      ],
+      "quantiles": {
+        "p10": 74400.0,
+        "p25": 90000.0,
+        "p50": 122639.0,
+        "p75": 180600.0,
+        "p90": 336001.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-ie-27",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "industry",
+          "value": "住宿和餐饮业"
+        },
+        {
+          "type": "education",
+          "value": "大学专科"
+        }
+      ],
+      "quantiles": {
+        "p10": 52341.0,
+        "p25": 67400.0,
+        "p50": 87268.0,
+        "p75": 111480.0,
+        "p90": 174871.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-ie-28",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "industry",
+          "value": "住宿和餐饮业"
+        },
+        {
+          "type": "education",
+          "value": "高中、中专或技校"
+        }
+      ],
+      "quantiles": {
+        "p10": 46800.0,
+        "p25": 55200.0,
+        "p50": 70923.0,
+        "p75": 89476.0,
+        "p90": 120173.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-ie-29",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "industry",
+          "value": "住宿和餐饮业"
+        },
+        {
+          "type": "education",
+          "value": "初中及以下"
+        }
+      ],
+      "quantiles": {
+        "p10": 42790.0,
+        "p25": 49300.0,
+        "p50": 59905.0,
+        "p75": 79128.0,
+        "p90": 96000.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-ie-30",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "industry",
+          "value": "信息传输、软件和信息技术服务业"
+        }
+      ],
+      "quantiles": {
+        "p10": 82746.0,
+        "p25": 107062.0,
+        "p50": 162400.0,
+        "p75": 252850.0,
+        "p90": 370238.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-ie-31",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "industry",
+          "value": "信息传输、软件和信息技术服务业"
+        },
+        {
+          "type": "education",
+          "value": "研究生（含博士、硕士）"
+        }
+      ],
+      "quantiles": {
+        "p10": 140756.0,
+        "p25": 216000.0,
+        "p50": 293520.0,
+        "p75": 421722.0,
+        "p90": 582367.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-ie-32",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "industry",
+          "value": "信息传输、软件和信息技术服务业"
+        },
+        {
+          "type": "education",
+          "value": "大学本科"
+        }
+      ],
+      "quantiles": {
+        "p10": 96810.0,
+        "p25": 129942.0,
+        "p50": 191000.0,
+        "p75": 286822.0,
+        "p90": 396938.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-ie-33",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "industry",
+          "value": "信息传输、软件和信息技术服务业"
+        },
+        {
+          "type": "education",
+          "value": "大学专科"
+        }
+      ],
+      "quantiles": {
+        "p10": 75923.0,
+        "p25": 92987.0,
+        "p50": 129780.0,
+        "p75": 190900.0,
+        "p90": 271667.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-ie-34",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "industry",
+          "value": "信息传输、软件和信息技术服务业"
+        },
+        {
+          "type": "education",
+          "value": "高中、中专或技校"
+        }
+      ],
+      "quantiles": {
+        "p10": 66422.0,
+        "p25": 77509.0,
+        "p50": 97171.0,
+        "p75": 127062.0,
+        "p90": 176000.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-ie-35",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "industry",
+          "value": "信息传输、软件和信息技术服务业"
+        },
+        {
+          "type": "education",
+          "value": "初中及以下"
+        }
+      ],
+      "quantiles": {
+        "p10": 62050.0,
+        "p25": 72720.0,
+        "p50": 91455.0,
+        "p75": 107320.0,
+        "p90": 160300.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-ie-36",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "industry",
+          "value": "金融业"
+        }
+      ],
+      "quantiles": {
+        "p10": 87497.0,
+        "p25": 130448.0,
+        "p50": 216176.0,
+        "p75": 364763.0,
+        "p90": 609670.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-ie-37",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "industry",
+          "value": "金融业"
+        },
+        {
+          "type": "education",
+          "value": "研究生（含博士、硕士）"
+        }
+      ],
+      "quantiles": {
+        "p10": 179709.0,
+        "p25": 250000.0,
+        "p50": 396390.0,
+        "p75": 614619.0,
+        "p90": 929259.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-ie-38",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "industry",
+          "value": "金融业"
+        },
+        {
+          "type": "education",
+          "value": "大学本科"
+        }
+      ],
+      "quantiles": {
+        "p10": 112300.0,
+        "p25": 156000.0,
+        "p50": 230674.0,
+        "p75": 361974.0,
+        "p90": 595600.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-ie-39",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "industry",
+          "value": "金融业"
+        },
+        {
+          "type": "education",
+          "value": "大学专科"
+        }
+      ],
+      "quantiles": {
+        "p10": 60000.0,
+        "p25": 84000.0,
+        "p50": 120693.0,
+        "p75": 197221.0,
+        "p90": 304333.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-ie-40",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "industry",
+          "value": "金融业"
+        },
+        {
+          "type": "education",
+          "value": "高中、中专或技校"
+        }
+      ],
+      "quantiles": {
+        "p10": 54336.0,
+        "p25": 69296.0,
+        "p50": 96000.0,
+        "p75": 144000.0,
+        "p90": 217226.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-ie-41",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "industry",
+          "value": "房地产业"
+        }
+      ],
+      "quantiles": {
+        "p10": 48000.0,
+        "p25": 63318.0,
+        "p50": 84800.0,
+        "p75": 135602.0,
+        "p90": 240000.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-ie-42",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "industry",
+          "value": "房地产业"
+        },
+        {
+          "type": "education",
+          "value": "研究生（含博士、硕士）"
+        }
+      ],
+      "quantiles": {
+        "p10": 128000.0,
+        "p25": 173870.0,
+        "p50": 242163.0,
+        "p75": 372323.0,
+        "p90": 611930.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-ie-43",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "industry",
+          "value": "房地产业"
+        },
+        {
+          "type": "education",
+          "value": "大学本科"
+        }
+      ],
+      "quantiles": {
+        "p10": 87616.0,
+        "p25": 114000.0,
+        "p50": 168185.0,
+        "p75": 259395.0,
+        "p90": 387800.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-ie-44",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "industry",
+          "value": "房地产业"
+        },
+        {
+          "type": "education",
+          "value": "大学专科"
+        }
+      ],
+      "quantiles": {
+        "p10": 57451.0,
+        "p25": 71411.0,
+        "p50": 93536.0,
+        "p75": 149995.0,
+        "p90": 240000.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-ie-45",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "industry",
+          "value": "房地产业"
+        },
+        {
+          "type": "education",
+          "value": "高中、中专或技校"
+        }
+      ],
+      "quantiles": {
+        "p10": 48000.0,
+        "p25": 60000.0,
+        "p50": 74900.0,
+        "p75": 95900.0,
+        "p90": 136600.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-ie-46",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "industry",
+          "value": "房地产业"
+        },
+        {
+          "type": "education",
+          "value": "初中及以下"
+        }
+      ],
+      "quantiles": {
+        "p10": 38400.0,
+        "p25": 48000.0,
+        "p50": 62400.0,
+        "p75": 76638.0,
+        "p90": 92500.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-ie-47",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "industry",
+          "value": "租赁和商务服务业"
+        }
+      ],
+      "quantiles": {
+        "p10": 56067.0,
+        "p25": 71992.0,
+        "p50": 104000.0,
+        "p75": 165052.0,
+        "p90": 247455.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-ie-48",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "industry",
+          "value": "租赁和商务服务业"
+        },
+        {
+          "type": "education",
+          "value": "研究生（含博士、硕士）"
+        }
+      ],
+      "quantiles": {
+        "p10": 108000.0,
+        "p25": 138000.0,
+        "p50": 192000.0,
+        "p75": 324000.0,
+        "p90": 521240.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-ie-49",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "industry",
+          "value": "租赁和商务服务业"
+        },
+        {
+          "type": "education",
+          "value": "大学本科"
+        }
+      ],
+      "quantiles": {
+        "p10": 87768.0,
+        "p25": 109950.0,
+        "p50": 152400.0,
+        "p75": 222653.0,
+        "p90": 322093.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-ie-50",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "industry",
+          "value": "租赁和商务服务业"
+        },
+        {
+          "type": "education",
+          "value": "大学专科"
+        }
+      ],
+      "quantiles": {
+        "p10": 62400.0,
+        "p25": 80000.0,
+        "p50": 108000.0,
+        "p75": 160000.0,
+        "p90": 228002.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-ie-51",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "industry",
+          "value": "租赁和商务服务业"
+        },
+        {
+          "type": "education",
+          "value": "高中、中专或技校"
+        }
+      ],
+      "quantiles": {
+        "p10": 49200.0,
+        "p25": 59254.0,
+        "p50": 72993.0,
+        "p75": 96000.0,
+        "p90": 148579.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-ie-52",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "industry",
+          "value": "租赁和商务服务业"
+        },
+        {
+          "type": "education",
+          "value": "初中及以下"
+        }
+      ],
+      "quantiles": {
+        "p10": 43082.0,
+        "p25": 52891.0,
+        "p50": 61800.0,
+        "p75": 74652.0,
+        "p90": 99750.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-ie-53",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "industry",
+          "value": "科学研究和技术服务业"
+        }
+      ],
+      "quantiles": {
+        "p10": 72458.0,
+        "p25": 95000.0,
+        "p50": 132243.0,
+        "p75": 192031.0,
+        "p90": 285236.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-ie-54",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "industry",
+          "value": "科学研究和技术服务业"
+        },
+        {
+          "type": "education",
+          "value": "研究生（含博士、硕士）"
+        }
+      ],
+      "quantiles": {
+        "p10": 120000.0,
+        "p25": 163289.0,
+        "p50": 228800.0,
+        "p75": 339842.0,
+        "p90": 496000.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-ie-55",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "industry",
+          "value": "科学研究和技术服务业"
+        },
+        {
+          "type": "education",
+          "value": "大学本科"
+        }
+      ],
+      "quantiles": {
+        "p10": 90000.0,
+        "p25": 113078.0,
+        "p50": 156005.0,
+        "p75": 225567.0,
+        "p90": 320475.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-ie-56",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "industry",
+          "value": "科学研究和技术服务业"
+        },
+        {
+          "type": "education",
+          "value": "大学专科"
+        }
+      ],
+      "quantiles": {
+        "p10": 66797.0,
+        "p25": 84523.0,
+        "p50": 115320.0,
+        "p75": 163114.0,
+        "p90": 230234.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-ie-57",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "industry",
+          "value": "科学研究和技术服务业"
+        },
+        {
+          "type": "education",
+          "value": "高中、中专或技校"
+        }
+      ],
+      "quantiles": {
+        "p10": 57893.0,
+        "p25": 73638.0,
+        "p50": 98400.0,
+        "p75": 135600.0,
+        "p90": 182500.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-ie-58",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "industry",
+          "value": "科学研究和技术服务业"
+        },
+        {
+          "type": "education",
+          "value": "初中及以下"
+        }
+      ],
+      "quantiles": {
+        "p10": 55045.0,
+        "p25": 64729.0,
+        "p50": 85200.0,
+        "p75": 113531.0,
+        "p90": 151013.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-ie-59",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "industry",
+          "value": "水利、环境和公共设施管理业"
+        }
+      ],
+      "quantiles": {
+        "p10": 52200.0,
+        "p25": 59934.0,
+        "p50": 87282.0,
+        "p75": 122631.0,
+        "p90": 173210.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-ie-60",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "industry",
+          "value": "水利、环境和公共设施管理业"
+        },
+        {
+          "type": "education",
+          "value": "大学本科"
+        }
+      ],
+      "quantiles": {
+        "p10": 85028.0,
+        "p25": 108360.0,
+        "p50": 141921.0,
+        "p75": 180000.0,
+        "p90": 260100.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-ie-61",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "industry",
+          "value": "水利、环境和公共设施管理业"
+        },
+        {
+          "type": "education",
+          "value": "大学专科"
+        }
+      ],
+      "quantiles": {
+        "p10": 61796.0,
+        "p25": 78005.0,
+        "p50": 96002.0,
+        "p75": 118661.0,
+        "p90": 156444.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-ie-62",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "industry",
+          "value": "水利、环境和公共设施管理业"
+        },
+        {
+          "type": "education",
+          "value": "高中、中专或技校"
+        }
+      ],
+      "quantiles": {
+        "p10": 52188.0,
+        "p25": 56071.0,
+        "p50": 74320.0,
+        "p75": 100800.0,
+        "p90": 128500.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-ie-63",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "industry",
+          "value": "居民服务、修理和其他服务业"
+        }
+      ],
+      "quantiles": {
+        "p10": 46760.0,
+        "p25": 56800.0,
+        "p50": 75110.0,
+        "p75": 102462.0,
+        "p90": 140000.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-ie-64",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "industry",
+          "value": "居民服务、修理和其他服务业"
+        },
+        {
+          "type": "education",
+          "value": "大学本科"
+        }
+      ],
+      "quantiles": {
+        "p10": 87842.0,
+        "p25": 101426.0,
+        "p50": 129326.0,
+        "p75": 190350.0,
+        "p90": 325105.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-ie-65",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "industry",
+          "value": "居民服务、修理和其他服务业"
+        },
+        {
+          "type": "education",
+          "value": "大学专科"
+        }
+      ],
+      "quantiles": {
+        "p10": 62664.0,
+        "p25": 75656.0,
+        "p50": 98880.0,
+        "p75": 119569.0,
+        "p90": 192000.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-ie-66",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "industry",
+          "value": "居民服务、修理和其他服务业"
+        },
+        {
+          "type": "education",
+          "value": "高中、中专或技校"
+        }
+      ],
+      "quantiles": {
+        "p10": 49543.0,
+        "p25": 64813.0,
+        "p50": 84487.0,
+        "p75": 106713.0,
+        "p90": 134291.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-ie-67",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "industry",
+          "value": "居民服务、修理和其他服务业"
+        },
+        {
+          "type": "education",
+          "value": "初中及以下"
+        }
+      ],
+      "quantiles": {
+        "p10": 42186.0,
+        "p25": 48670.0,
+        "p50": 59600.0,
+        "p75": 74541.0,
+        "p90": 93600.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-ie-68",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "industry",
+          "value": "教育"
+        }
+      ],
+      "quantiles": {
+        "p10": 54364.0,
+        "p25": 71320.0,
+        "p50": 93300.0,
+        "p75": 136625.0,
+        "p90": 216000.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-ie-69",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "industry",
+          "value": "教育"
+        },
+        {
+          "type": "education",
+          "value": "大学本科"
+        }
+      ],
+      "quantiles": {
+        "p10": 73640.0,
+        "p25": 87078.0,
+        "p50": 119560.0,
+        "p75": 160000.0,
+        "p90": 238808.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-ie-70",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "industry",
+          "value": "教育"
+        },
+        {
+          "type": "education",
+          "value": "大学专科"
+        }
+      ],
+      "quantiles": {
+        "p10": 51120.0,
+        "p25": 65410.0,
+        "p50": 84960.0,
+        "p75": 118492.0,
+        "p90": 160000.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-ie-71",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "industry",
+          "value": "教育"
+        },
+        {
+          "type": "education",
+          "value": "高中、中专或技校"
+        }
+      ],
+      "quantiles": {
+        "p10": 44720.0,
+        "p25": 54050.0,
+        "p50": 70053.0,
+        "p75": 93941.0,
+        "p90": 138000.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-ie-72",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "industry",
+          "value": "教育"
+        },
+        {
+          "type": "education",
+          "value": "初中及以下"
+        }
+      ],
+      "quantiles": {
+        "p10": 43892.0,
+        "p25": 57124.0,
+        "p50": 70698.0,
+        "p75": 103724.0,
+        "p90": 136964.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-ie-73",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "industry",
+          "value": "卫生和社会工作"
+        }
+      ],
+      "quantiles": {
+        "p10": 69292.0,
+        "p25": 84000.0,
+        "p50": 110026.0,
+        "p75": 170012.0,
+        "p90": 259892.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-ie-74",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "industry",
+          "value": "卫生和社会工作"
+        },
+        {
+          "type": "education",
+          "value": "研究生（含博士、硕士）"
+        }
+      ],
+      "quantiles": {
+        "p10": 110000.0,
+        "p25": 176250.0,
+        "p50": 295000.0,
+        "p75": 507733.0,
+        "p90": 833267.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-ie-75",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "industry",
+          "value": "卫生和社会工作"
+        },
+        {
+          "type": "education",
+          "value": "大学本科"
+        }
+      ],
+      "quantiles": {
+        "p10": 79357.0,
+        "p25": 98847.0,
+        "p50": 140916.0,
+        "p75": 213000.0,
+        "p90": 300000.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-ie-76",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "industry",
+          "value": "卫生和社会工作"
+        },
+        {
+          "type": "education",
+          "value": "大学专科"
+        }
+      ],
+      "quantiles": {
+        "p10": 69784.0,
+        "p25": 85560.0,
+        "p50": 106753.0,
+        "p75": 147402.0,
+        "p90": 216264.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-ie-77",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "industry",
+          "value": "卫生和社会工作"
+        },
+        {
+          "type": "education",
+          "value": "高中、中专或技校"
+        }
+      ],
+      "quantiles": {
+        "p10": 57379.0,
+        "p25": 71404.0,
+        "p50": 93518.0,
+        "p75": 138198.0,
+        "p90": 182280.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-ie-78",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "industry",
+          "value": "卫生和社会工作"
+        },
+        {
+          "type": "education",
+          "value": "初中及以下"
+        }
+      ],
+      "quantiles": {
+        "p10": 50601.0,
+        "p25": 66742.0,
+        "p50": 77461.0,
+        "p75": 87446.0,
+        "p90": 120102.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-ie-79",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "industry",
+          "value": "文化、体育和娱乐业"
+        }
+      ],
+      "quantiles": {
+        "p10": 46560.0,
+        "p25": 60700.0,
+        "p50": 93200.0,
+        "p75": 152655.0,
+        "p90": 241813.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-ie-80",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "industry",
+          "value": "文化、体育和娱乐业"
+        },
+        {
+          "type": "education",
+          "value": "大学本科"
+        }
+      ],
+      "quantiles": {
+        "p10": 90000.0,
+        "p25": 113894.0,
+        "p50": 161005.0,
+        "p75": 240904.0,
+        "p90": 316581.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-ie-81",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "industry",
+          "value": "文化、体育和娱乐业"
+        },
+        {
+          "type": "education",
+          "value": "大学专科"
+        }
+      ],
+      "quantiles": {
+        "p10": 54000.0,
+        "p25": 68574.0,
+        "p50": 94260.0,
+        "p75": 123241.0,
+        "p90": 187400.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    },
+    {
+      "id": "sz-ie-82",
+      "dims": [
+        {
+          "type": "city",
+          "value": "深圳"
+        },
+        {
+          "type": "industry",
+          "value": "文化、体育和娱乐业"
+        },
+        {
+          "type": "education",
+          "value": "高中、中专或技校"
+        }
+      ],
+      "quantiles": {
+        "p10": 41850.0,
+        "p25": 52477.0,
+        "p50": 65009.0,
+        "p75": 82454.0,
+        "p90": 110500.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "sz-2025-report"
+    }
+  ]
+}

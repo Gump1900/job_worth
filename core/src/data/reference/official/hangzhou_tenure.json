@@ -1,0 +1,132 @@
+{
+  "source": {
+    "id": "hz-2023-report",
+    "label": "杭州市企业从业人员工资价位(2022)",
+    "publisher": "杭州市人力资源和社会保障局",
+    "url": "https://rsj.hangzhou.gov.cn/",
+    "attachment": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3095/site/attach/0/cdc97ab7d30243db95368bb1c34b4cf3.pdf",
+    "published": "2023-08",
+    "period": "2022",
+    "caliber": "official-payroll",
+    "unit": "CNY/year",
+    "sample": "杭州市企业薪酬调查(2022 年度)。",
+    "limits": "2022 年工资(2023-08 发布)。企业口径含加班工资,不含机关事业单位与自雇;本文档为 Exa 文本提取(直链对当前网络不可达),二进制指纹待网络恢复后补。"
+  },
+  "records": [
+    {
+      "id": "hz-ten-1",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "tenure",
+          "value": "3（含）年以下"
+        }
+      ],
+      "quantiles": {
+        "p10": 46986.0,
+        "p25": 60000.0,
+        "p50": 81580.0,
+        "p75": 121000.0,
+        "p90": 187680.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ten-2",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "tenure",
+          "value": "4~5年"
+        }
+      ],
+      "quantiles": {
+        "p10": 47556.0,
+        "p25": 63312.0,
+        "p50": 91849.0,
+        "p75": 152002.0,
+        "p90": 240090.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ten-3",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "tenure",
+          "value": "6~10年"
+        }
+      ],
+      "quantiles": {
+        "p10": 48720.0,
+        "p25": 66300.0,
+        "p50": 98563.0,
+        "p75": 171084.0,
+        "p90": 276913.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ten-4",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "tenure",
+          "value": "11~20年"
+        }
+      ],
+      "quantiles": {
+        "p10": 48372.0,
+        "p25": 69311.0,
+        "p50": 101912.0,
+        "p75": 182100.0,
+        "p90": 308527.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-ten-5",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "tenure",
+          "value": "20年以上"
+        }
+      ],
+      "quantiles": {
+        "p10": 42900.0,
+        "p25": 57535.0,
+        "p50": 78000.0,
+        "p75": 126000.0,
+        "p90": 243600.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "city": "hangzhou",
+  "role": "pm",
+  "isAi": true,
+  "sources": [
+    {
+      "id": "ihr360-350511",
+      "layer": "L1",
+      "caliber": "sme_payroll",
+      "sampled": "2025-04",
+      "p50": 362000,
+      "p90": 645000,
+      "note": "全体29.0w×硕士上浮25%先验(spec §5.2 原文;已含硕士上浮)",
+      "url": "https://docs.ihr360.com/salary-report/350511",
+      "edu_applied": true
+    },
+    {
+      "id": "prior-hz-pm-ai-l2",
+      "layer": "L2",
+      "caliber": "calibration_prior",
+      "sampled": "2026-10",
+      "p50": 520000,
+      "p90": 930000,
+      "note": "校准先验:上尾锚,已按硕士口径(persona1 区间 [76.6,93.8] 中心 85.2 定标)",
+      "url": "docs/superpowers/specs/2026-10-25-job-worth-design.md#11",
+      "edu_applied": true
+    }
+  ],
+  "momentum": {
+    "job_growth_yoy": 5.43,
+    "supply_demand": 2.23,
+    "source_id": "maimai-2025"
+  },
+  "shrink_prior": { "parent": "hangzhou_pm" },
+  "exp_multipliers": { "0-3y": 0.8, "3-5y": 0.9, "5-10y": 1.0, "10y+": 1.1 }
+}

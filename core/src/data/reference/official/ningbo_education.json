@@ -1,0 +1,155 @@
+{
+  "source": {
+    "id": "nb-2024-report",
+    "label": "宁波市薪酬调查信息(2024)",
+    "publisher": "宁波市人力资源和社会保障局(中智咨询承调)",
+    "url": "https://rsj.ningbo.gov.cn/",
+    "attachment": "https://file.m12333.cn/upfile/download/e1247368-5a68-7148-579e-304f19f2bbf2.pdf",
+    "published": "2025-10",
+    "period": "2024",
+    "caliber": "official-payroll",
+    "unit": "CNY/year",
+    "sample": "宁波市企业薪酬调查(2024 年度)。",
+    "limits": "2024 年工资(2025-10 发布)。企业口径含加班工资。双通道双存档:主存档 ningbo-2024-salary.md 经 Exa 提取自奉化人才网镜像(http://www.fhhrss.net/ckfinder/userfiles/files/宁波市2024 年度薪酬调查信息.pdf),第二存档 ningbo-2024-salary.zai-fulltext.md 经 zai 提取自宁波人社文件服务器(attachment 字段);互证记录:行业表 19/19、学历表 6/6 行数字序列在两通道中逐串一致。技能等级/行业×职业交叉表因提取丢名未导入;单元格样本量未披露。"
+  },
+  "records": [
+    {
+      "id": "edu-1",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "education",
+          "value": "博士研究生及以上"
+        }
+      ],
+      "quantiles": {
+        "p10": 140687.0,
+        "p25": 224095.0,
+        "p50": 357000.0,
+        "p75": 553838.0,
+        "p90": 833238.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "edu-2",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "education",
+          "value": "硕士研究生"
+        }
+      ],
+      "quantiles": {
+        "p10": 127153.0,
+        "p25": 167890.0,
+        "p50": 235644.0,
+        "p75": 359217.0,
+        "p90": 541635.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "edu-3",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "education",
+          "value": "大学本科"
+        }
+      ],
+      "quantiles": {
+        "p10": 74448.0,
+        "p25": 100600.0,
+        "p50": 150200.0,
+        "p75": 228967.0,
+        "p90": 352244.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "edu-4",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "education",
+          "value": "大学专科（高职、大专、高技）"
+        }
+      ],
+      "quantiles": {
+        "p10": 57373.0,
+        "p25": 72600.0,
+        "p50": 100200.0,
+        "p75": 144331.0,
+        "p90": 206000.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "edu-5",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "education",
+          "value": "高中、中专或技校"
+        }
+      ],
+      "quantiles": {
+        "p10": 53544.0,
+        "p25": 67000.0,
+        "p50": 84000.0,
+        "p75": 109482.0,
+        "p90": 145999.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "edu-6",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "education",
+          "value": "初中及以下"
+        }
+      ],
+      "quantiles": {
+        "p10": 48000.0,
+        "p25": 62000.0,
+        "p50": 77623.0,
+        "p75": 94615.0,
+        "p90": 117400.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    }
+  ]
+}

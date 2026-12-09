@@ -1,0 +1,499 @@
+{
+  "source": {
+    "id": "cqsc-2025-report",
+    "label": "川渝地区人力资源市场工资价位(2025)",
+    "publisher": "重庆市人力资源和社会保障局(川渝联合发布)",
+    "url": "http://rlsbj.cq.gov.cn/zwxx_182/tzgg/202608/t20260828_15992326.html",
+    "published": "2026-08-28",
+    "period": "2025",
+    "caliber": "official-payroll",
+    "unit": "CNY/year",
+    "sample": "川渝地区 18 个行业门类、14247 户企业、173.69 万名职工(2025 年度调查)。",
+    "limits": "2025 年工资。**川渝联合区域口径,非四川或重庆单城分布**,用于区域内参照时需注明;企业口径含加班工资;人工成本表未导入。经 zai web-reader 渲染存档。"
+  },
+  "records": [
+    {
+      "id": "pos-1",
+      "dims": [
+        {
+          "type": "province",
+          "value": "川渝地区"
+        },
+        {
+          "type": "positionLevel",
+          "value": "管理类岗位等级"
+        }
+      ],
+      "quantiles": {
+        "p10": 42112.0,
+        "p25": 54340.0,
+        "p50": 78000.0,
+        "p75": 121000.0,
+        "p90": 196416.0
+      },
+      "caliber": "official-payroll",
+      "period": "2025",
+      "sourceId": "cqsc-2025-report"
+    },
+    {
+      "id": "pos-2",
+      "dims": [
+        {
+          "type": "province",
+          "value": "川渝地区"
+        },
+        {
+          "type": "positionLevel",
+          "value": "高层管理岗"
+        }
+      ],
+      "quantiles": {
+        "p10": 53880.0,
+        "p25": 70500.0,
+        "p50": 107451.0,
+        "p75": 175450.0,
+        "p90": 285322.0
+      },
+      "caliber": "official-payroll",
+      "period": "2025",
+      "sourceId": "cqsc-2025-report"
+    },
+    {
+      "id": "pos-3",
+      "dims": [
+        {
+          "type": "province",
+          "value": "川渝地区"
+        },
+        {
+          "type": "positionLevel",
+          "value": "中层管理岗"
+        }
+      ],
+      "quantiles": {
+        "p10": 49000.0,
+        "p25": 62697.0,
+        "p50": 90060.0,
+        "p75": 137668.0,
+        "p90": 212226.0
+      },
+      "caliber": "official-payroll",
+      "period": "2025",
+      "sourceId": "cqsc-2025-report"
+    },
+    {
+      "id": "pos-4",
+      "dims": [
+        {
+          "type": "province",
+          "value": "川渝地区"
+        },
+        {
+          "type": "positionLevel",
+          "value": "基层管理岗"
+        }
+      ],
+      "quantiles": {
+        "p10": 40323.0,
+        "p25": 51600.0,
+        "p50": 73200.0,
+        "p75": 111508.0,
+        "p90": 170500.0
+      },
+      "caliber": "official-payroll",
+      "period": "2025",
+      "sourceId": "cqsc-2025-report"
+    },
+    {
+      "id": "pos-5",
+      "dims": [
+        {
+          "type": "province",
+          "value": "川渝地区"
+        },
+        {
+          "type": "positionLevel",
+          "value": "管理类员工岗"
+        }
+      ],
+      "quantiles": {
+        "p10": 36600.0,
+        "p25": 46000.0,
+        "p50": 59400.0,
+        "p75": 82872.0,
+        "p90": 119746.0
+      },
+      "caliber": "official-payroll",
+      "period": "2025",
+      "sourceId": "cqsc-2025-report"
+    },
+    {
+      "id": "pos-6",
+      "dims": [
+        {
+          "type": "province",
+          "value": "川渝地区"
+        },
+        {
+          "type": "positionLevel",
+          "value": "技术类岗位等级"
+        }
+      ],
+      "quantiles": {
+        "p10": 42000.0,
+        "p25": 52853.0,
+        "p50": 71760.0,
+        "p75": 103580.0,
+        "p90": 152317.0
+      },
+      "caliber": "official-payroll",
+      "period": "2025",
+      "sourceId": "cqsc-2025-report"
+    },
+    {
+      "id": "pos-7",
+      "dims": [
+        {
+          "type": "province",
+          "value": "川渝地区"
+        },
+        {
+          "type": "positionLevel",
+          "value": "正高级职称"
+        }
+      ],
+      "quantiles": {
+        "p10": 57403.0,
+        "p25": 84120.0,
+        "p50": 125325.0,
+        "p75": 185255.0,
+        "p90": 288311.0
+      },
+      "caliber": "official-payroll",
+      "period": "2025",
+      "sourceId": "cqsc-2025-report"
+    },
+    {
+      "id": "pos-8",
+      "dims": [
+        {
+          "type": "province",
+          "value": "川渝地区"
+        },
+        {
+          "type": "positionLevel",
+          "value": "副高级职称"
+        }
+      ],
+      "quantiles": {
+        "p10": 54889.0,
+        "p25": 80940.0,
+        "p50": 120000.0,
+        "p75": 173180.0,
+        "p90": 251359.0
+      },
+      "caliber": "official-payroll",
+      "period": "2025",
+      "sourceId": "cqsc-2025-report"
+    },
+    {
+      "id": "pos-9",
+      "dims": [
+        {
+          "type": "province",
+          "value": "川渝地区"
+        },
+        {
+          "type": "positionLevel",
+          "value": "中级职称"
+        }
+      ],
+      "quantiles": {
+        "p10": 45784.0,
+        "p25": 58000.0,
+        "p50": 80579.0,
+        "p75": 118320.0,
+        "p90": 169461.0
+      },
+      "caliber": "official-payroll",
+      "period": "2025",
+      "sourceId": "cqsc-2025-report"
+    },
+    {
+      "id": "pos-10",
+      "dims": [
+        {
+          "type": "province",
+          "value": "川渝地区"
+        },
+        {
+          "type": "positionLevel",
+          "value": "初级职称"
+        }
+      ],
+      "quantiles": {
+        "p10": 42000.0,
+        "p25": 52000.0,
+        "p50": 68982.0,
+        "p75": 100288.0,
+        "p90": 142426.0
+      },
+      "caliber": "official-payroll",
+      "period": "2025",
+      "sourceId": "cqsc-2025-report"
+    },
+    {
+      "id": "pos-11",
+      "dims": [
+        {
+          "type": "province",
+          "value": "川渝地区"
+        },
+        {
+          "type": "positionLevel",
+          "value": "没有取得专业技术职称"
+        }
+      ],
+      "quantiles": {
+        "p10": 40763.0,
+        "p25": 50350.0,
+        "p50": 66800.0,
+        "p75": 96000.0,
+        "p90": 132000.0
+      },
+      "caliber": "official-payroll",
+      "period": "2025",
+      "sourceId": "cqsc-2025-report"
+    },
+    {
+      "id": "pos-12",
+      "dims": [
+        {
+          "type": "province",
+          "value": "川渝地区"
+        },
+        {
+          "type": "positionLevel",
+          "value": "技能类岗位等级"
+        }
+      ],
+      "quantiles": {
+        "p10": 35786.0,
+        "p25": 43436.0,
+        "p50": 56600.0,
+        "p75": 77799.0,
+        "p90": 107754.0
+      },
+      "caliber": "official-payroll",
+      "period": "2025",
+      "sourceId": "cqsc-2025-report"
+    },
+    {
+      "id": "pos-13",
+      "dims": [
+        {
+          "type": "province",
+          "value": "川渝地区"
+        },
+        {
+          "type": "positionLevel",
+          "value": "首席技师"
+        }
+      ],
+      "quantiles": {
+        "p10": 48000.0,
+        "p25": 63964.0,
+        "p50": 94651.0,
+        "p75": 128318.0,
+        "p90": 202987.0
+      },
+      "caliber": "official-payroll",
+      "period": "2025",
+      "sourceId": "cqsc-2025-report"
+    },
+    {
+      "id": "pos-14",
+      "dims": [
+        {
+          "type": "province",
+          "value": "川渝地区"
+        },
+        {
+          "type": "positionLevel",
+          "value": "特级技师"
+        }
+      ],
+      "quantiles": {
+        "p10": 46500.0,
+        "p25": 62479.0,
+        "p50": 89340.0,
+        "p75": 125371.0,
+        "p90": 185409.0
+      },
+      "caliber": "official-payroll",
+      "period": "2025",
+      "sourceId": "cqsc-2025-report"
+    },
+    {
+      "id": "pos-15",
+      "dims": [
+        {
+          "type": "province",
+          "value": "川渝地区"
+        },
+        {
+          "type": "positionLevel",
+          "value": "高级技师"
+        }
+      ],
+      "quantiles": {
+        "p10": 44409.0,
+        "p25": 56520.0,
+        "p50": 79401.0,
+        "p75": 121036.0,
+        "p90": 173097.0
+      },
+      "caliber": "official-payroll",
+      "period": "2025",
+      "sourceId": "cqsc-2025-report"
+    },
+    {
+      "id": "pos-16",
+      "dims": [
+        {
+          "type": "province",
+          "value": "川渝地区"
+        },
+        {
+          "type": "positionLevel",
+          "value": "技师"
+        }
+      ],
+      "quantiles": {
+        "p10": 42748.0,
+        "p25": 52000.0,
+        "p50": 72762.0,
+        "p75": 110800.0,
+        "p90": 162254.0
+      },
+      "caliber": "official-payroll",
+      "period": "2025",
+      "sourceId": "cqsc-2025-report"
+    },
+    {
+      "id": "pos-17",
+      "dims": [
+        {
+          "type": "province",
+          "value": "川渝地区"
+        },
+        {
+          "type": "positionLevel",
+          "value": "高级技能"
+        }
+      ],
+      "quantiles": {
+        "p10": 41247.0,
+        "p25": 50000.0,
+        "p50": 69497.0,
+        "p75": 98661.0,
+        "p90": 141000.0
+      },
+      "caliber": "official-payroll",
+      "period": "2025",
+      "sourceId": "cqsc-2025-report"
+    },
+    {
+      "id": "pos-18",
+      "dims": [
+        {
+          "type": "province",
+          "value": "川渝地区"
+        },
+        {
+          "type": "positionLevel",
+          "value": "中级技能"
+        }
+      ],
+      "quantiles": {
+        "p10": 37800.0,
+        "p25": 48736.0,
+        "p50": 63751.0,
+        "p75": 84580.0,
+        "p90": 106542.0
+      },
+      "caliber": "official-payroll",
+      "period": "2025",
+      "sourceId": "cqsc-2025-report"
+    },
+    {
+      "id": "pos-19",
+      "dims": [
+        {
+          "type": "province",
+          "value": "川渝地区"
+        },
+        {
+          "type": "positionLevel",
+          "value": "初级技能"
+        }
+      ],
+      "quantiles": {
+        "p10": 36600.0,
+        "p25": 45628.0,
+        "p50": 60594.0,
+        "p75": 80011.0,
+        "p90": 103669.0
+      },
+      "caliber": "official-payroll",
+      "period": "2025",
+      "sourceId": "cqsc-2025-report"
+    },
+    {
+      "id": "pos-20",
+      "dims": [
+        {
+          "type": "province",
+          "value": "川渝地区"
+        },
+        {
+          "type": "positionLevel",
+          "value": "学徒工"
+        }
+      ],
+      "quantiles": {
+        "p10": 36000.0,
+        "p25": 42540.0,
+        "p50": 59000.0,
+        "p75": 72000.0,
+        "p90": 100000.0
+      },
+      "caliber": "official-payroll",
+      "period": "2025",
+      "sourceId": "cqsc-2025-report"
+    },
+    {
+      "id": "pos-21",
+      "dims": [
+        {
+          "type": "province",
+          "value": "川渝地区"
+        },
+        {
+          "type": "positionLevel",
+          "value": "没有取得技能资格证书"
+        }
+      ],
+      "quantiles": {
+        "p10": 34900.0,
+        "p25": 41000.0,
+        "p50": 54020.0,
+        "p75": 70000.0,
+        "p90": 96000.0
+      },
+      "caliber": "official-payroll",
+      "period": "2025",
+      "sourceId": "cqsc-2025-report"
+    }
+  ]
+}

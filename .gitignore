@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.DS_Store
+.superpowers/
+.claude/worktrees/
+outputs/
+__pycache__/

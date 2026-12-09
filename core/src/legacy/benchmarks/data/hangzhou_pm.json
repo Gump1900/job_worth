@@ -1,0 +1,17 @@
+{
+  "city": "hangzhou",
+  "role": "pm",
+  "sources": [
+    {
+      "id": "prior-hz-pm-baseline",
+      "layer": "L1",
+      "caliber": "calibration_prior",
+      "sampled": "2026-10",
+      "p50": 355000,
+      "p90": 640000,
+      "note": "校准先验:本科基线,3-5y×0.9 后 persona2 落 ~17 分位(定标依据)",
+      "url": "docs/superpowers/specs/2026-10-25-job-worth-design.md#11"
+    }
+  ],
+  "exp_multipliers": { "0-3y": 0.8, "3-5y": 0.9, "5-10y": 1.0, "10y+": 1.1 }
+}

@@ -1,0 +1,8688 @@
+{
+  "source": {
+    "id": "nb-2024-report",
+    "label": "宁波市薪酬调查信息(2024)",
+    "publisher": "宁波市人力资源和社会保障局(中智咨询承调)",
+    "url": "https://rsj.ningbo.gov.cn/",
+    "attachment": "https://file.m12333.cn/upfile/download/e1247368-5a68-7148-579e-304f19f2bbf2.pdf",
+    "published": "2025-10",
+    "period": "2024",
+    "caliber": "official-payroll",
+    "unit": "CNY/year",
+    "sample": "宁波市企业薪酬调查(2024 年度)。",
+    "limits": "2024 年工资(2025-10 发布)。企业口径含加班工资。双通道双存档:主存档 ningbo-2024-salary.md 经 Exa 提取自奉化人才网镜像(http://www.fhhrss.net/ckfinder/userfiles/files/宁波市2024 年度薪酬调查信息.pdf),第二存档 ningbo-2024-salary.zai-fulltext.md 经 zai 提取自宁波人社文件服务器(attachment 字段);互证记录:行业表 19/19、学历表 6/6 行数字序列在两通道中逐串一致。技能等级/行业×职业交叉表因提取丢名未导入;单元格样本量未披露。"
+  },
+  "records": [
+    {
+      "id": "occ-1",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "企业董事"
+        }
+      ],
+      "quantiles": {
+        "p10": 78524.0,
+        "p25": 122844.0,
+        "p50": 221700.0,
+        "p75": 355904.0,
+        "p90": 634829.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-2",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "企业董事长"
+        }
+      ],
+      "quantiles": {
+        "p10": 89696.0,
+        "p25": 132650.0,
+        "p50": 270746.0,
+        "p75": 459500.0,
+        "p90": 737530.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-3",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "企业监事"
+        }
+      ],
+      "quantiles": {
+        "p10": 85238.0,
+        "p25": 120600.0,
+        "p50": 158240.0,
+        "p75": 275271.0,
+        "p90": 573992.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-4",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "企业总经理"
+        }
+      ],
+      "quantiles": {
+        "p10": 98000.0,
+        "p25": 144790.0,
+        "p50": 273763.0,
+        "p75": 466486.0,
+        "p90": 818828.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-5",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "企业副总经理"
+        }
+      ],
+      "quantiles": {
+        "p10": 92600.0,
+        "p25": 130039.0,
+        "p50": 238634.0,
+        "p75": 450854.0,
+        "p90": 724268.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-6",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "生产经营部门经理"
+        }
+      ],
+      "quantiles": {
+        "p10": 79170.0,
+        "p25": 112000.0,
+        "p50": 161124.0,
+        "p75": 246738.0,
+        "p90": 370190.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-7",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "财务部门经理"
+        }
+      ],
+      "quantiles": {
+        "p10": 69132.0,
+        "p25": 94413.0,
+        "p50": 135600.0,
+        "p75": 210705.0,
+        "p90": 337921.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-8",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "行政部门经理"
+        }
+      ],
+      "quantiles": {
+        "p10": 65048.0,
+        "p25": 92538.0,
+        "p50": 128800.0,
+        "p75": 213061.0,
+        "p90": 373200.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-9",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "人事部门经理"
+        }
+      ],
+      "quantiles": {
+        "p10": 64880.0,
+        "p25": 89600.0,
+        "p50": 120540.0,
+        "p75": 180087.0,
+        "p90": 299664.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-10",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "销售和营销部门经理"
+        }
+      ],
+      "quantiles": {
+        "p10": 71824.0,
+        "p25": 95631.0,
+        "p50": 153400.0,
+        "p75": 264180.0,
+        "p90": 416980.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-11",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "广告和公关部门经理"
+        }
+      ],
+      "quantiles": {
+        "p10": 72592.0,
+        "p25": 100600.0,
+        "p50": 125850.0,
+        "p75": 162600.0,
+        "p90": 264060.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-12",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "采购部门经理"
+        }
+      ],
+      "quantiles": {
+        "p10": 59396.0,
+        "p25": 84379.0,
+        "p50": 120531.0,
+        "p75": 154800.0,
+        "p90": 231012.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-13",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "计算机服务部门经理"
+        }
+      ],
+      "quantiles": {
+        "p10": 84192.0,
+        "p25": 99753.0,
+        "p50": 149130.0,
+        "p75": 248073.0,
+        "p90": 431391.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-14",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "研究和开发部门经理"
+        }
+      ],
+      "quantiles": {
+        "p10": 95035.0,
+        "p25": 142425.0,
+        "p50": 218253.0,
+        "p75": 384190.0,
+        "p90": 517060.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-15",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "餐厅部门经理"
+        }
+      ],
+      "quantiles": {
+        "p10": 49050.0,
+        "p25": 66000.0,
+        "p50": 90035.0,
+        "p75": 120359.0,
+        "p90": 146687.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-16",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "客房部门经理"
+        }
+      ],
+      "quantiles": {
+        "p10": 54191.0,
+        "p25": 67269.0,
+        "p50": 91481.0,
+        "p75": 114249.0,
+        "p90": 144209.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-17",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "其他职能部门经理"
+        }
+      ],
+      "quantiles": {
+        "p10": 67058.0,
+        "p25": 95234.0,
+        "p50": 154154.0,
+        "p75": 272050.0,
+        "p90": 414081.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-18",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "工程测量工程技术人员S"
+        }
+      ],
+      "quantiles": {
+        "p10": 60005.0,
+        "p25": 99850.0,
+        "p50": 131266.0,
+        "p75": 172518.0,
+        "p90": 235197.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-19",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "地图制图工程技术人员S"
+        }
+      ],
+      "quantiles": {
+        "p10": 70000.0,
+        "p25": 112706.0,
+        "p50": 168366.0,
+        "p75": 184620.0,
+        "p90": 220419.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-20",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "冶炼工程技术人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 129619.0,
+        "p25": 143392.0,
+        "p50": 160911.0,
+        "p75": 196676.0,
+        "p90": 231923.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-21",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "轧制工程技术人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 131834.0,
+        "p25": 162821.0,
+        "p50": 194676.0,
+        "p75": 228844.0,
+        "p90": 257726.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-22",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "化工实验工程技术人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 62970.0,
+        "p25": 70600.0,
+        "p50": 95062.0,
+        "p75": 140313.0,
+        "p90": 195188.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-23",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "化工生产工程技术人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 74409.0,
+        "p25": 88110.0,
+        "p50": 96519.0,
+        "p75": 108218.0,
+        "p90": 166913.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-24",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "机械设计工程技术人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 80958.0,
+        "p25": 101012.0,
+        "p50": 126000.0,
+        "p75": 172860.0,
+        "p90": 219566.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-25",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "机械制造工程技术人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 70814.0,
+        "p25": 92454.0,
+        "p50": 126903.0,
+        "p75": 173995.0,
+        "p90": 204751.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-26",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "设备工程技术人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 70839.0,
+        "p25": 82646.0,
+        "p50": 110488.0,
+        "p75": 172284.0,
+        "p90": 262092.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-27",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "模具设计工程技术人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 72024.0,
+        "p25": 90000.0,
+        "p50": 108786.0,
+        "p75": 148089.0,
+        "p90": 181399.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-28",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "自动控制工程技术人员S"
+        }
+      ],
+      "quantiles": {
+        "p10": 92240.0,
+        "p25": 108970.0,
+        "p50": 147604.0,
+        "p75": 183828.0,
+        "p90": 216523.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-29",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "焊接工程技术人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 69336.0,
+        "p25": 94010.0,
+        "p50": 103748.0,
+        "p75": 115808.0,
+        "p90": 146252.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-30",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "特种设备管理和应用工程技术人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 52280.0,
+        "p25": 68000.0,
+        "p50": 109743.0,
+        "p75": 161406.0,
+        "p90": 204944.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-31",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "汽车工程技术人员L"
+        }
+      ],
+      "quantiles": {
+        "p10": 72005.0,
+        "p25": 105000.0,
+        "p50": 176702.0,
+        "p75": 241967.0,
+        "p90": 296000.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-32",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "船舶工程技术人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 80638.0,
+        "p25": 117743.0,
+        "p50": 186781.0,
+        "p75": 240159.0,
+        "p90": 284620.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-33",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "电子材料工程技术人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 79288.0,
+        "p25": 100522.0,
+        "p50": 140224.0,
+        "p75": 164047.0,
+        "p90": 187402.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-34",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "电子元器件工程技术人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 51206.0,
+        "p25": 69800.0,
+        "p50": 109100.0,
+        "p75": 164900.0,
+        "p90": 212504.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-35",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "电子仪器与电子测量工程技术人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 68133.0,
+        "p25": 81886.0,
+        "p50": 116835.0,
+        "p75": 189282.0,
+        "p90": 240962.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-36",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "通信工程技术人员S"
+        }
+      ],
+      "quantiles": {
+        "p10": 61224.0,
+        "p25": 87175.0,
+        "p50": 103946.0,
+        "p75": 152047.0,
+        "p90": 186220.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-37",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "计算机硬件工程技术人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 72353.0,
+        "p25": 95324.0,
+        "p50": 128034.0,
+        "p75": 191391.0,
+        "p90": 266163.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-38",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "计算机软件工程技术人员S"
+        }
+      ],
+      "quantiles": {
+        "p10": 76356.0,
+        "p25": 108622.0,
+        "p50": 163009.0,
+        "p75": 196000.0,
+        "p90": 275841.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-39",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "计算机网络工程技术人员S"
+        }
+      ],
+      "quantiles": {
+        "p10": 68308.0,
+        "p25": 84112.0,
+        "p50": 116800.0,
+        "p75": 167205.0,
+        "p90": 228118.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-40",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "信息安全工程技术人员S"
+        }
+      ],
+      "quantiles": {
+        "p10": 69115.0,
+        "p25": 82400.0,
+        "p50": 100400.0,
+        "p75": 153059.0,
+        "p90": 190466.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-41",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "信息系统运行维护工程技术人员S"
+        }
+      ],
+      "quantiles": {
+        "p10": 57036.0,
+        "p25": 80810.0,
+        "p50": 116889.0,
+        "p75": 168767.0,
+        "p90": 219983.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-42",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "电工电器工程技术人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 65506.0,
+        "p25": 94279.0,
+        "p50": 141000.0,
+        "p75": 201607.0,
+        "p90": 271981.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-43",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "光源与照明工程技术人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 86665.0,
+        "p25": 106916.0,
+        "p50": 151374.0,
+        "p75": 207496.0,
+        "p90": 240272.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-44",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "发电工程技术人员L"
+        }
+      ],
+      "quantiles": {
+        "p10": 131917.0,
+        "p25": 147570.0,
+        "p50": 188097.0,
+        "p75": 232958.0,
+        "p90": 260180.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-45",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "供用电工程技术人员L"
+        }
+      ],
+      "quantiles": {
+        "p10": 88440.0,
+        "p25": 104044.0,
+        "p50": 137149.0,
+        "p75": 176835.0,
+        "p90": 220969.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-46",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "电力工程安装工程技术人员L"
+        }
+      ],
+      "quantiles": {
+        "p10": 65064.0,
+        "p25": 76315.0,
+        "p50": 114827.0,
+        "p75": 150475.0,
+        "p90": 170704.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-47",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "船舶运用工程技术人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 108792.0,
+        "p25": 214214.0,
+        "p50": 281930.0,
+        "p75": 332137.0,
+        "p90": 367718.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-48",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "道路交通工程技术人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 60034.0,
+        "p25": 70000.0,
+        "p50": 100200.0,
+        "p75": 191900.0,
+        "p90": 376100.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-49",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "建筑和市政设计工程技术人员L"
+        }
+      ],
+      "quantiles": {
+        "p10": 53221.0,
+        "p25": 64554.0,
+        "p50": 93060.0,
+        "p75": 145232.0,
+        "p90": 237890.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-50",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "土木建筑工程技术人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 53930.0,
+        "p25": 75000.0,
+        "p50": 103000.0,
+        "p75": 146310.0,
+        "p90": 202841.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-51",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "风景园林工程技术人员L"
+        }
+      ],
+      "quantiles": {
+        "p10": 53400.0,
+        "p25": 69440.0,
+        "p50": 92506.0,
+        "p75": 134412.0,
+        "p90": 218187.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-52",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "供水排水工程技术人员L"
+        }
+      ],
+      "quantiles": {
+        "p10": 86520.0,
+        "p25": 127456.0,
+        "p50": 154043.0,
+        "p75": 175600.0,
+        "p90": 202700.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-53",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "道路与桥隧工程技术人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 65482.0,
+        "p25": 84232.0,
+        "p50": 110030.0,
+        "p75": 150500.0,
+        "p90": 207329.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-54",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "港口与航道工程技术人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 72573.0,
+        "p25": 95693.0,
+        "p50": 150613.0,
+        "p75": 263437.0,
+        "p90": 310732.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-55",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "水利水电建筑工程技术人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 55230.0,
+        "p25": 62600.0,
+        "p50": 94080.0,
+        "p75": 113466.0,
+        "p90": 210984.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-56",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "爆破工程技术人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 84000.0,
+        "p25": 95921.0,
+        "p50": 115800.0,
+        "p75": 150300.0,
+        "p90": 225010.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-57",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "园林绿化工程技术人员L"
+        }
+      ],
+      "quantiles": {
+        "p10": 60378.0,
+        "p25": 73540.0,
+        "p50": 96000.0,
+        "p75": 154905.0,
+        "p90": 207054.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-58",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "水文水资源工程技术人员L"
+        }
+      ],
+      "quantiles": {
+        "p10": 70374.0,
+        "p25": 125397.0,
+        "p50": 167373.0,
+        "p75": 233317.0,
+        "p90": 322001.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-59",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "水利工程管理工程技术人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 66604.0,
+        "p25": 91518.0,
+        "p50": 113720.0,
+        "p75": 141306.0,
+        "p90": 179295.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-60",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "服装工程技术人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 63964.0,
+        "p25": 70661.0,
+        "p50": 82803.0,
+        "p75": 97375.0,
+        "p90": 111982.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-61",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "环境监测工程技术人员L"
+        }
+      ],
+      "quantiles": {
+        "p10": 62400.0,
+        "p25": 71976.0,
+        "p50": 101000.0,
+        "p75": 140155.0,
+        "p90": 183051.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-62",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "健康安全环境工程技术人员L"
+        }
+      ],
+      "quantiles": {
+        "p10": 50567.0,
+        "p25": 79426.0,
+        "p50": 106527.0,
+        "p75": 138472.0,
+        "p90": 206036.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-63",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "安全技术防范工程技术人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 74865.0,
+        "p25": 93174.0,
+        "p50": 137530.0,
+        "p75": 179690.0,
+        "p90": 198009.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-64",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "消防工程技术人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 64686.0,
+        "p25": 72864.0,
+        "p50": 81650.0,
+        "p75": 100239.0,
+        "p90": 131360.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-65",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "安全生产管理工程技术人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 62800.0,
+        "p25": 91840.0,
+        "p50": 120921.0,
+        "p75": 160730.0,
+        "p90": 250206.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-66",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "安全评价工程技术人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 56181.0,
+        "p25": 85048.0,
+        "p50": 114672.0,
+        "p75": 166194.0,
+        "p90": 228645.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-67",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "标准化工程技术人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 60040.0,
+        "p25": 81013.0,
+        "p50": 110000.0,
+        "p75": 150428.0,
+        "p90": 195999.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-68",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "质量管理工程技术人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 64200.0,
+        "p25": 73800.0,
+        "p50": 95251.0,
+        "p75": 130890.0,
+        "p90": 184785.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-69",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "工业工程技术人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 54651.0,
+        "p25": 77000.0,
+        "p50": 114152.0,
+        "p75": 146306.0,
+        "p90": 208564.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-70",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "物流工程技术人员L/S"
+        }
+      ],
+      "quantiles": {
+        "p10": 66887.0,
+        "p25": 81744.0,
+        "p50": 113744.0,
+        "p75": 164023.0,
+        "p90": 209551.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-71",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "战略规划与管理工程技术人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 56944.0,
+        "p25": 81946.0,
+        "p50": 120462.0,
+        "p75": 184225.0,
+        "p90": 252162.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-72",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "项目管理工程技术人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 70500.0,
+        "p25": 90200.0,
+        "p50": 138000.0,
+        "p75": 202620.0,
+        "p90": 274935.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-73",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "监理工程技术人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 60300.0,
+        "p25": 70600.0,
+        "p50": 91050.0,
+        "p75": 127478.0,
+        "p90": 157184.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-74",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "信息管理工程技术人员S"
+        }
+      ],
+      "quantiles": {
+        "p10": 77614.0,
+        "p25": 95829.0,
+        "p50": 126812.0,
+        "p75": 180838.0,
+        "p90": 227099.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-75",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "数据分析处理工程技术人员S"
+        }
+      ],
+      "quantiles": {
+        "p10": 60060.0,
+        "p25": 70316.0,
+        "p50": 81086.0,
+        "p75": 105044.0,
+        "p90": 141376.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-76",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "工程造价工程技术人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 76520.0,
+        "p25": 103499.0,
+        "p50": 136861.0,
+        "p75": 193078.0,
+        "p90": 255038.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-77",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "供应链工程技术人员S"
+        }
+      ],
+      "quantiles": {
+        "p10": 92149.0,
+        "p25": 102139.0,
+        "p50": 120409.0,
+        "p75": 148767.0,
+        "p90": 175071.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-78",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "产品质量检验工程技术人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 60534.0,
+        "p25": 72200.0,
+        "p50": 91040.0,
+        "p75": 110020.0,
+        "p90": 134145.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-79",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "特种设备检验检测工程技术人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 87114.0,
+        "p25": 103500.0,
+        "p50": 156367.0,
+        "p75": 200771.0,
+        "p90": 227089.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-80",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "产品设计工程技术人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 72294.0,
+        "p25": 100083.0,
+        "p50": 147448.0,
+        "p75": 190236.0,
+        "p90": 231429.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-81",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "工业设计工程技术人员S"
+        }
+      ],
+      "quantiles": {
+        "p10": 123580.0,
+        "p25": 169630.0,
+        "p50": 213476.0,
+        "p75": 270470.0,
+        "p90": 341606.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-82",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "塑料加工工程技术人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 72720.0,
+        "p25": 82578.0,
+        "p50": 101111.0,
+        "p75": 145699.0,
+        "p90": 188735.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-83",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "城乡规划工程技术人员L"
+        }
+      ],
+      "quantiles": {
+        "p10": 83769.0,
+        "p25": 92600.0,
+        "p50": 117896.0,
+        "p75": 204653.0,
+        "p90": 260401.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-84",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "大数据工程技术人员S"
+        }
+      ],
+      "quantiles": {
+        "p10": 78884.0,
+        "p25": 107280.0,
+        "p50": 135018.0,
+        "p75": 184565.0,
+        "p90": 245766.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-85",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "智能制造工程技术人员S"
+        }
+      ],
+      "quantiles": {
+        "p10": 84592.0,
+        "p25": 112163.0,
+        "p50": 126946.0,
+        "p75": 159773.0,
+        "p90": 223433.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-86",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "甲板部技术人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 94124.0,
+        "p25": 136779.0,
+        "p50": 250979.0,
+        "p75": 321120.0,
+        "p90": 376070.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-87",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "轮机部技术人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 90342.0,
+        "p25": 120639.0,
+        "p50": 177509.0,
+        "p75": 253664.0,
+        "p90": 311639.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-88",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "内科医师"
+        }
+      ],
+      "quantiles": {
+        "p10": 79264.0,
+        "p25": 102513.0,
+        "p50": 134154.0,
+        "p75": 192841.0,
+        "p90": 274728.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-89",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "外科医师"
+        }
+      ],
+      "quantiles": {
+        "p10": 88371.0,
+        "p25": 107770.0,
+        "p50": 143566.0,
+        "p75": 275176.0,
+        "p90": 351841.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-90",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "妇产科医师"
+        }
+      ],
+      "quantiles": {
+        "p10": 75076.0,
+        "p25": 103083.0,
+        "p50": 126700.0,
+        "p75": 153585.0,
+        "p90": 210922.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-91",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "眼科医师"
+        }
+      ],
+      "quantiles": {
+        "p10": 91242.0,
+        "p25": 114847.0,
+        "p50": 165650.0,
+        "p75": 222992.0,
+        "p90": 350206.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-92",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "口腔科医师"
+        }
+      ],
+      "quantiles": {
+        "p10": 69132.0,
+        "p25": 100186.0,
+        "p50": 166874.0,
+        "p75": 304476.0,
+        "p90": 451002.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-93",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "皮肤科医师"
+        }
+      ],
+      "quantiles": {
+        "p10": 92267.0,
+        "p25": 145209.0,
+        "p50": 253647.0,
+        "p75": 386438.0,
+        "p90": 484478.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-94",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "急诊科医师"
+        }
+      ],
+      "quantiles": {
+        "p10": 80043.0,
+        "p25": 91630.0,
+        "p50": 105912.0,
+        "p75": 161000.0,
+        "p90": 216400.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-95",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "麻醉科医师"
+        }
+      ],
+      "quantiles": {
+        "p10": 95698.0,
+        "p25": 117850.0,
+        "p50": 157600.0,
+        "p75": 237793.0,
+        "p90": 310328.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-96",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "放射科医师"
+        }
+      ],
+      "quantiles": {
+        "p10": 83000.0,
+        "p25": 94419.0,
+        "p50": 115609.0,
+        "p75": 186387.0,
+        "p90": 294745.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-97",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "超声科医师"
+        }
+      ],
+      "quantiles": {
+        "p10": 69436.0,
+        "p25": 92608.0,
+        "p50": 155472.0,
+        "p75": 224392.0,
+        "p90": 268460.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-98",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "全科医师"
+        }
+      ],
+      "quantiles": {
+        "p10": 116700.0,
+        "p25": 141984.0,
+        "p50": 185253.0,
+        "p75": 223597.0,
+        "p90": 273101.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-99",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "妇幼保健医师"
+        }
+      ],
+      "quantiles": {
+        "p10": 71832.0,
+        "p25": 85245.0,
+        "p50": 100276.0,
+        "p75": 132290.0,
+        "p90": 172087.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-100",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "中医内科医师"
+        }
+      ],
+      "quantiles": {
+        "p10": 70117.0,
+        "p25": 108742.0,
+        "p50": 151756.0,
+        "p75": 210012.0,
+        "p90": 242545.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-101",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "中医推拿医师"
+        }
+      ],
+      "quantiles": {
+        "p10": 67616.0,
+        "p25": 80090.0,
+        "p50": 100952.0,
+        "p75": 124000.0,
+        "p90": 145795.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-102",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "药师"
+        }
+      ],
+      "quantiles": {
+        "p10": 65743.0,
+        "p25": 76733.0,
+        "p50": 89569.0,
+        "p75": 108097.0,
+        "p90": 137023.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-103",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "中药师"
+        }
+      ],
+      "quantiles": {
+        "p10": 63066.0,
+        "p25": 71831.0,
+        "p50": 87740.0,
+        "p75": 105170.0,
+        "p90": 146203.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-104",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "影像技师"
+        }
+      ],
+      "quantiles": {
+        "p10": 59354.0,
+        "p25": 68233.0,
+        "p50": 102000.0,
+        "p75": 128396.0,
+        "p90": 155299.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-105",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "临床检验技师"
+        }
+      ],
+      "quantiles": {
+        "p10": 76762.0,
+        "p25": 85100.0,
+        "p50": 92700.0,
+        "p75": 110700.0,
+        "p90": 154367.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-106",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "康复技师"
+        }
+      ],
+      "quantiles": {
+        "p10": 79721.0,
+        "p25": 90790.0,
+        "p50": 108408.0,
+        "p75": 129339.0,
+        "p90": 144000.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-107",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "内科护士"
+        }
+      ],
+      "quantiles": {
+        "p10": 68365.0,
+        "p25": 76114.0,
+        "p50": 94218.0,
+        "p75": 110609.0,
+        "p90": 132000.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-108",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "急诊护士"
+        }
+      ],
+      "quantiles": {
+        "p10": 75650.0,
+        "p25": 82500.0,
+        "p50": 92050.0,
+        "p75": 105850.0,
+        "p90": 121000.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-109",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "外科护士"
+        }
+      ],
+      "quantiles": {
+        "p10": 57844.0,
+        "p25": 67844.0,
+        "p50": 87572.0,
+        "p75": 106472.0,
+        "p90": 130054.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-110",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "社区护士"
+        }
+      ],
+      "quantiles": {
+        "p10": 58199.0,
+        "p25": 64536.0,
+        "p50": 88255.0,
+        "p75": 113771.0,
+        "p90": 138592.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-111",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "口腔科护士"
+        }
+      ],
+      "quantiles": {
+        "p10": 71626.0,
+        "p25": 86175.0,
+        "p50": 103561.0,
+        "p75": 120648.0,
+        "p90": 179190.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-112",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "中医护士"
+        }
+      ],
+      "quantiles": {
+        "p10": 49436.0,
+        "p25": 58291.0,
+        "p50": 73600.0,
+        "p75": 90239.0,
+        "p90": 121252.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-113",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "经济规划专业人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 50094.0,
+        "p25": 102114.0,
+        "p50": 183083.0,
+        "p75": 265293.0,
+        "p90": 311452.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-114",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "价格专业人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 65332.0,
+        "p25": 81600.0,
+        "p50": 95300.0,
+        "p75": 131996.0,
+        "p90": 175378.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-115",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "国际商务专业人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 69684.0,
+        "p25": 96000.0,
+        "p50": 157633.0,
+        "p75": 202515.0,
+        "p90": 267949.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-116",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "市场营销专业人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 63200.0,
+        "p25": 83288.0,
+        "p50": 110195.0,
+        "p75": 165314.0,
+        "p90": 250935.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-117",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "商务策划专业人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 65930.0,
+        "p25": 82189.0,
+        "p50": 106200.0,
+        "p75": 175461.0,
+        "p90": 214685.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-118",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "品牌专业人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 75743.0,
+        "p25": 85103.0,
+        "p50": 97936.0,
+        "p75": 141865.0,
+        "p90": 198676.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-119",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "管理咨询专业人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 83548.0,
+        "p25": 101501.0,
+        "p50": 123935.0,
+        "p75": 166392.0,
+        "p90": 244315.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-120",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "物业经营管理专业人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 41237.0,
+        "p25": 50500.0,
+        "p50": 63747.0,
+        "p75": 85400.0,
+        "p90": 115560.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-121",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "报关人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 60932.0,
+        "p25": 74396.0,
+        "p50": 100475.0,
+        "p75": 132785.0,
+        "p90": 164900.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-122",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "企业合规师"
+        }
+      ],
+      "quantiles": {
+        "p10": 102362.0,
+        "p25": 132831.0,
+        "p50": 164156.0,
+        "p75": 247408.0,
+        "p90": 350882.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-123",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "招标采购专业人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 62960.0,
+        "p25": 80500.0,
+        "p50": 96820.0,
+        "p75": 137537.0,
+        "p90": 176882.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-124",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "技术经理人"
+        }
+      ],
+      "quantiles": {
+        "p10": 86000.0,
+        "p25": 107000.0,
+        "p50": 139488.0,
+        "p75": 190000.0,
+        "p90": 250960.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-125",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "人力资源管理专业人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 62445.0,
+        "p25": 82527.0,
+        "p50": 110432.0,
+        "p75": 171642.0,
+        "p90": 255758.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-126",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "人力资源服务专业人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 58369.0,
+        "p25": 80040.0,
+        "p50": 95000.0,
+        "p75": 125596.0,
+        "p90": 225337.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-127",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "银行金融市场业务专业人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 126566.0,
+        "p25": 159335.0,
+        "p50": 210736.0,
+        "p75": 286074.0,
+        "p90": 353514.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-128",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "银行清算专业人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 115425.0,
+        "p25": 140287.0,
+        "p50": 193941.0,
+        "p75": 247598.0,
+        "p90": 297248.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-129",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "信贷审核专业人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 134548.0,
+        "p25": 169233.0,
+        "p50": 217403.0,
+        "p75": 285354.0,
+        "p90": 369662.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-130",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "银行国际业务专业人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 146250.0,
+        "p25": 175255.0,
+        "p50": 212329.0,
+        "p75": 260403.0,
+        "p90": 303433.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-131",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "公司金融顾问"
+        }
+      ],
+      "quantiles": {
+        "p10": 136435.0,
+        "p25": 183969.0,
+        "p50": 254092.0,
+        "p75": 436514.0,
+        "p90": 587383.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-132",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "保险核保专业人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 83654.0,
+        "p25": 104056.0,
+        "p50": 139362.0,
+        "p75": 223516.0,
+        "p90": 273222.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-133",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "保险理赔专业人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 97226.0,
+        "p25": 118231.0,
+        "p50": 157128.0,
+        "p75": 204418.0,
+        "p90": 249939.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-134",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "证券投资专业人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 93611.0,
+        "p25": 116544.0,
+        "p50": 139734.0,
+        "p75": 190150.0,
+        "p90": 245938.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-135",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "金融产品销售专业人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 80044.0,
+        "p25": 96052.0,
+        "p50": 168362.0,
+        "p75": 311163.0,
+        "p90": 461810.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-136",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "社会工作者"
+        }
+      ],
+      "quantiles": {
+        "p10": 47280.0,
+        "p25": 54710.0,
+        "p50": 66682.0,
+        "p75": 74520.0,
+        "p90": 86780.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-137",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "戏剧戏曲演员"
+        }
+      ],
+      "quantiles": {
+        "p10": 63120.0,
+        "p25": 81850.0,
+        "p50": 102550.0,
+        "p75": 120583.0,
+        "p90": 162110.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-138",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "舞蹈演员"
+        }
+      ],
+      "quantiles": {
+        "p10": 78415.0,
+        "p25": 92200.0,
+        "p50": 106400.0,
+        "p75": 125618.0,
+        "p90": 145320.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-139",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "民族乐器演奏员"
+        }
+      ],
+      "quantiles": {
+        "p10": 64888.0,
+        "p25": 80653.0,
+        "p50": 96490.0,
+        "p75": 110170.0,
+        "p90": 131939.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-140",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "灯光师"
+        }
+      ],
+      "quantiles": {
+        "p10": 53487.0,
+        "p25": 67426.0,
+        "p50": 78929.0,
+        "p75": 93200.0,
+        "p90": 119634.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-141",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "美工师"
+        }
+      ],
+      "quantiles": {
+        "p10": 60790.0,
+        "p25": 74367.0,
+        "p50": 86635.0,
+        "p75": 110773.0,
+        "p90": 123329.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-142",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "装置师"
+        }
+      ],
+      "quantiles": {
+        "p10": 62855.0,
+        "p25": 70799.0,
+        "p50": 81757.0,
+        "p75": 100075.0,
+        "p90": 121160.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-143",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "服装道具师"
+        }
+      ],
+      "quantiles": {
+        "p10": 62914.0,
+        "p25": 71004.0,
+        "p50": 94857.0,
+        "p75": 109300.0,
+        "p90": 131400.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-144",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "视觉传达设计人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 62700.0,
+        "p25": 84000.0,
+        "p50": 106950.0,
+        "p75": 126898.0,
+        "p90": 149851.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-145",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "服装设计人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 60500.0,
+        "p25": 86400.0,
+        "p50": 96000.0,
+        "p75": 118411.0,
+        "p90": 150887.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-146",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "动画设计人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 50842.0,
+        "p25": 72070.0,
+        "p50": 105108.0,
+        "p75": 159600.0,
+        "p90": 210848.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-147",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "工艺美术专业人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 55598.0,
+        "p25": 77668.0,
+        "p50": 96140.0,
+        "p75": 130619.0,
+        "p90": 169197.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-148",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "教练员"
+        }
+      ],
+      "quantiles": {
+        "p10": 45768.0,
+        "p25": 60844.0,
+        "p50": 71922.0,
+        "p75": 94223.0,
+        "p90": 110346.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-149",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "文字记者"
+        }
+      ],
+      "quantiles": {
+        "p10": 60571.0,
+        "p25": 73593.0,
+        "p50": 97880.0,
+        "p75": 135100.0,
+        "p90": 194110.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-150",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "文字编辑"
+        }
+      ],
+      "quantiles": {
+        "p10": 58209.0,
+        "p25": 90750.0,
+        "p50": 115586.0,
+        "p75": 134628.0,
+        "p90": 185110.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-151",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "行政办事员"
+        }
+      ],
+      "quantiles": {
+        "p10": 57771.0,
+        "p25": 71099.0,
+        "p50": 97900.0,
+        "p75": 144585.0,
+        "p90": 195054.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-152",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "秘书"
+        }
+      ],
+      "quantiles": {
+        "p10": 56400.0,
+        "p25": 71428.0,
+        "p50": 95299.0,
+        "p75": 145733.0,
+        "p90": 199303.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-153",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "公关员"
+        }
+      ],
+      "quantiles": {
+        "p10": 56350.0,
+        "p25": 61875.0,
+        "p50": 84380.0,
+        "p75": 123456.0,
+        "p90": 155358.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-154",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "收发员"
+        }
+      ],
+      "quantiles": {
+        "p10": 46780.0,
+        "p25": 54772.0,
+        "p50": 64108.0,
+        "p75": 81745.0,
+        "p90": 117805.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-155",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "打字员"
+        }
+      ],
+      "quantiles": {
+        "p10": 43232.0,
+        "p25": 55429.0,
+        "p50": 64868.0,
+        "p75": 97423.0,
+        "p90": 110401.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-156",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "制图员"
+        }
+      ],
+      "quantiles": {
+        "p10": 61790.0,
+        "p25": 78883.0,
+        "p50": 88300.0,
+        "p75": 102122.0,
+        "p90": 143150.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-157",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "后勤管理员"
+        }
+      ],
+      "quantiles": {
+        "p10": 43320.0,
+        "p25": 58000.0,
+        "p50": 79700.0,
+        "p75": 101017.0,
+        "p90": 142390.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-158",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "保卫管理员"
+        }
+      ],
+      "quantiles": {
+        "p10": 46042.0,
+        "p25": 49000.0,
+        "p50": 57600.0,
+        "p75": 87722.0,
+        "p90": 107501.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-159",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "消防员"
+        }
+      ],
+      "quantiles": {
+        "p10": 67300.0,
+        "p25": 80499.0,
+        "p50": 90949.0,
+        "p75": 107556.0,
+        "p90": 133426.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-160",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "消防安全管理员"
+        }
+      ],
+      "quantiles": {
+        "p10": 45820.0,
+        "p25": 54000.0,
+        "p50": 70466.0,
+        "p75": 90104.0,
+        "p90": 140346.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-161",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "营销员"
+        }
+      ],
+      "quantiles": {
+        "p10": 54882.0,
+        "p25": 71373.0,
+        "p50": 100551.0,
+        "p75": 153556.0,
+        "p90": 230171.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-162",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "商品营业员"
+        }
+      ],
+      "quantiles": {
+        "p10": 43529.0,
+        "p25": 46800.0,
+        "p50": 53544.0,
+        "p75": 64743.0,
+        "p90": 87088.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-163",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "收银员"
+        }
+      ],
+      "quantiles": {
+        "p10": 43170.0,
+        "p25": 49340.0,
+        "p50": 56000.0,
+        "p75": 63786.0,
+        "p90": 81489.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-164",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "医药商品购销员"
+        }
+      ],
+      "quantiles": {
+        "p10": 55759.0,
+        "p25": 61779.0,
+        "p50": 76633.0,
+        "p75": 96445.0,
+        "p90": 113498.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-165",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "电子商务师S"
+        }
+      ],
+      "quantiles": {
+        "p10": 59204.0,
+        "p25": 71851.0,
+        "p50": 82400.0,
+        "p75": 95182.0,
+        "p90": 107871.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-166",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "互联网营销师S"
+        }
+      ],
+      "quantiles": {
+        "p10": 78600.0,
+        "p25": 88009.0,
+        "p50": 104600.0,
+        "p75": 126420.0,
+        "p90": 149318.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-167",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "客运车辆驾驶员L"
+        }
+      ],
+      "quantiles": {
+        "p10": 65892.0,
+        "p25": 74811.0,
+        "p50": 98599.0,
+        "p75": 118732.0,
+        "p90": 129287.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-168",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "道路货运汽车驾驶员L"
+        }
+      ],
+      "quantiles": {
+        "p10": 52277.0,
+        "p25": 78411.0,
+        "p50": 102031.0,
+        "p75": 129688.0,
+        "p90": 147557.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-169",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "道路客运服务员"
+        }
+      ],
+      "quantiles": {
+        "p10": 54660.0,
+        "p25": 64087.0,
+        "p50": 72129.0,
+        "p75": 99891.0,
+        "p90": 116800.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-170",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "道路货运业务员"
+        }
+      ],
+      "quantiles": {
+        "p10": 49031.0,
+        "p25": 63737.0,
+        "p50": 85200.0,
+        "p75": 107172.0,
+        "p90": 125954.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-171",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "道路运输调度员"
+        }
+      ],
+      "quantiles": {
+        "p10": 56261.0,
+        "p25": 85225.0,
+        "p50": 102000.0,
+        "p75": 141021.0,
+        "p90": 168089.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-172",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "公路收费及监控员"
+        }
+      ],
+      "quantiles": {
+        "p10": 53144.0,
+        "p25": 69489.0,
+        "p50": 106792.0,
+        "p75": 148685.0,
+        "p90": 168372.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-173",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "机动车驾驶教练员"
+        }
+      ],
+      "quantiles": {
+        "p10": 42736.0,
+        "p25": 63600.0,
+        "p50": 95484.0,
+        "p75": 110416.0,
+        "p90": 124457.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-174",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "油气电站操作员"
+        }
+      ],
+      "quantiles": {
+        "p10": 65503.0,
+        "p25": 75310.0,
+        "p50": 85487.0,
+        "p75": 97106.0,
+        "p90": 120338.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-175",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "船舶业务员"
+        }
+      ],
+      "quantiles": {
+        "p10": 98005.0,
+        "p25": 110868.0,
+        "p50": 138437.0,
+        "p75": 176648.0,
+        "p90": 234362.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-176",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "装卸搬运工"
+        }
+      ],
+      "quantiles": {
+        "p10": 53544.0,
+        "p25": 68037.0,
+        "p50": 96182.0,
+        "p75": 104473.0,
+        "p90": 133168.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-177",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "货运代理服务员"
+        }
+      ],
+      "quantiles": {
+        "p10": 60045.0,
+        "p25": 73508.0,
+        "p50": 97407.0,
+        "p75": 121636.0,
+        "p90": 184930.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-178",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "危险货物运输作业员"
+        }
+      ],
+      "quantiles": {
+        "p10": 69253.0,
+        "p25": 80654.0,
+        "p50": 98944.0,
+        "p75": 119258.0,
+        "p90": 139870.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-179",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "仓储管理员"
+        }
+      ],
+      "quantiles": {
+        "p10": 52525.0,
+        "p25": 60400.0,
+        "p50": 76408.0,
+        "p75": 93933.0,
+        "p90": 116324.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-180",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "理货员"
+        }
+      ],
+      "quantiles": {
+        "p10": 53068.0,
+        "p25": 67307.0,
+        "p50": 92320.0,
+        "p75": 117206.0,
+        "p90": 137769.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-181",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "物流服务师L"
+        }
+      ],
+      "quantiles": {
+        "p10": 70830.0,
+        "p25": 83264.0,
+        "p50": 116826.0,
+        "p75": 137715.0,
+        "p90": 173488.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-182",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "供应链管理师S"
+        }
+      ],
+      "quantiles": {
+        "p10": 70060.0,
+        "p25": 86142.0,
+        "p50": 104257.0,
+        "p75": 133404.0,
+        "p90": 172442.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-183",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "快递站点管理师"
+        }
+      ],
+      "quantiles": {
+        "p10": 69482.0,
+        "p25": 72000.0,
+        "p50": 88980.0,
+        "p75": 146387.0,
+        "p90": 211447.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-184",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "快递员"
+        }
+      ],
+      "quantiles": {
+        "p10": 46501.0,
+        "p25": 55544.0,
+        "p50": 68874.0,
+        "p75": 89843.0,
+        "p90": 119917.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-185",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "前厅服务员"
+        }
+      ],
+      "quantiles": {
+        "p10": 44680.0,
+        "p25": 48012.0,
+        "p50": 54614.0,
+        "p75": 67185.0,
+        "p90": 85417.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-186",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "客房服务员"
+        }
+      ],
+      "quantiles": {
+        "p10": 39382.0,
+        "p25": 48055.0,
+        "p50": 58456.0,
+        "p75": 67056.0,
+        "p90": 79638.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-187",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "旅店服务员"
+        }
+      ],
+      "quantiles": {
+        "p10": 39148.0,
+        "p25": 46078.0,
+        "p50": 53120.0,
+        "p75": 62184.0,
+        "p90": 76589.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-188",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "中式烹调师"
+        }
+      ],
+      "quantiles": {
+        "p10": 50030.0,
+        "p25": 63189.0,
+        "p50": 79236.0,
+        "p75": 98400.0,
+        "p90": 116434.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-189",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "中式面点师"
+        }
+      ],
+      "quantiles": {
+        "p10": 47659.0,
+        "p25": 57600.0,
+        "p50": 65720.0,
+        "p75": 82144.0,
+        "p90": 100599.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-190",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "西式烹调师"
+        }
+      ],
+      "quantiles": {
+        "p10": 49740.0,
+        "p25": 57800.0,
+        "p50": 66836.0,
+        "p75": 77973.0,
+        "p90": 85295.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-191",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "西式面点师"
+        }
+      ],
+      "quantiles": {
+        "p10": 41400.0,
+        "p25": 46800.0,
+        "p50": 62690.0,
+        "p75": 70886.0,
+        "p90": 82800.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-192",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "茶艺师"
+        }
+      ],
+      "quantiles": {
+        "p10": 57476.0,
+        "p25": 68545.0,
+        "p50": 80647.0,
+        "p75": 91357.0,
+        "p90": 110546.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-193",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "餐厅服务员"
+        }
+      ],
+      "quantiles": {
+        "p10": 39899.0,
+        "p25": 45000.0,
+        "p50": 54000.0,
+        "p75": 68809.0,
+        "p90": 80584.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-194",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "营养配餐员"
+        }
+      ],
+      "quantiles": {
+        "p10": 36245.0,
+        "p25": 41168.0,
+        "p50": 48000.0,
+        "p75": 59279.0,
+        "p90": 78800.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-195",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "信息通信业务员"
+        }
+      ],
+      "quantiles": {
+        "p10": 60326.0,
+        "p25": 77644.0,
+        "p50": 100234.0,
+        "p75": 127612.0,
+        "p90": 153210.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-196",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "信息通信网络机务员S"
+        }
+      ],
+      "quantiles": {
+        "p10": 49933.0,
+        "p25": 66226.0,
+        "p50": 112301.0,
+        "p75": 133056.0,
+        "p90": 168841.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-197",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "信息通信网络线务员"
+        }
+      ],
+      "quantiles": {
+        "p10": 70577.0,
+        "p25": 87611.0,
+        "p50": 114393.0,
+        "p75": 130678.0,
+        "p90": 178949.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-198",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "信息通信网络运行管理员S"
+        }
+      ],
+      "quantiles": {
+        "p10": 69200.0,
+        "p25": 88354.0,
+        "p50": 102237.0,
+        "p75": 124347.0,
+        "p90": 156865.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-199",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "网络与信息安全管理员S"
+        }
+      ],
+      "quantiles": {
+        "p10": 61040.0,
+        "p25": 74347.0,
+        "p50": 84000.0,
+        "p75": 123580.0,
+        "p90": 177830.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-200",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "计算机程序设计员S"
+        }
+      ],
+      "quantiles": {
+        "p10": 100205.0,
+        "p25": 126730.0,
+        "p50": 168533.0,
+        "p75": 212837.0,
+        "p90": 258500.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-201",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "计算机软件测试员S"
+        }
+      ],
+      "quantiles": {
+        "p10": 83400.0,
+        "p25": 100055.0,
+        "p50": 131479.0,
+        "p75": 164859.0,
+        "p90": 204191.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-202",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "呼叫中心服务员"
+        }
+      ],
+      "quantiles": {
+        "p10": 65196.0,
+        "p25": 82400.0,
+        "p50": 92700.0,
+        "p75": 113300.0,
+        "p90": 133900.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-203",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "数据库运行管理员S"
+        }
+      ],
+      "quantiles": {
+        "p10": 63042.0,
+        "p25": 76183.0,
+        "p50": 89110.0,
+        "p75": 121602.0,
+        "p90": 170361.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-204",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "银行综合柜员"
+        }
+      ],
+      "quantiles": {
+        "p10": 107982.0,
+        "p25": 130210.0,
+        "p50": 160419.0,
+        "p75": 196698.0,
+        "p90": 244406.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-205",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "银行信贷员"
+        }
+      ],
+      "quantiles": {
+        "p10": 112933.0,
+        "p25": 146772.0,
+        "p50": 204368.0,
+        "p75": 293924.0,
+        "p90": 401340.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-206",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "银行客户业务员"
+        }
+      ],
+      "quantiles": {
+        "p10": 132108.0,
+        "p25": 159554.0,
+        "p50": 191830.0,
+        "p75": 242557.0,
+        "p90": 335824.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-207",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "银行信用卡业务员"
+        }
+      ],
+      "quantiles": {
+        "p10": 97294.0,
+        "p25": 126047.0,
+        "p50": 150060.0,
+        "p75": 191529.0,
+        "p90": 300059.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-208",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "保险代理人"
+        }
+      ],
+      "quantiles": {
+        "p10": 88659.0,
+        "p25": 117191.0,
+        "p50": 156000.0,
+        "p75": 205548.0,
+        "p90": 288089.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-209",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "保险保全员"
+        }
+      ],
+      "quantiles": {
+        "p10": 77042.0,
+        "p25": 102320.0,
+        "p50": 174397.0,
+        "p75": 200646.0,
+        "p90": 233184.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-210",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "物业管理师"
+        }
+      ],
+      "quantiles": {
+        "p10": 42282.0,
+        "p25": 56580.0,
+        "p50": 69900.0,
+        "p75": 84617.0,
+        "p90": 120846.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-211",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "中央空调系统运行操作员"
+        }
+      ],
+      "quantiles": {
+        "p10": 55377.0,
+        "p25": 65056.0,
+        "p50": 77492.0,
+        "p75": 84570.0,
+        "p90": 100814.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-212",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "智能楼宇管理员S"
+        }
+      ],
+      "quantiles": {
+        "p10": 50382.0,
+        "p25": 60384.0,
+        "p50": 74837.0,
+        "p75": 84384.0,
+        "p90": 92734.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-213",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "停车管理员"
+        }
+      ],
+      "quantiles": {
+        "p10": 31900.0,
+        "p25": 40020.0,
+        "p50": 50672.0,
+        "p75": 66000.0,
+        "p90": 91552.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-214",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "房地产经纪人"
+        }
+      ],
+      "quantiles": {
+        "p10": 54954.0,
+        "p25": 75276.0,
+        "p50": 91933.0,
+        "p75": 123896.0,
+        "p90": 153654.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-215",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "租赁业务员"
+        }
+      ],
+      "quantiles": {
+        "p10": 54540.0,
+        "p25": 72419.0,
+        "p50": 86258.0,
+        "p75": 95468.0,
+        "p90": 104791.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-216",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "客户服务管理员"
+        }
+      ],
+      "quantiles": {
+        "p10": 48455.0,
+        "p25": 53544.0,
+        "p50": 78672.0,
+        "p75": 102381.0,
+        "p90": 154584.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-217",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "劳动关系协调师"
+        }
+      ],
+      "quantiles": {
+        "p10": 45092.0,
+        "p25": 54056.0,
+        "p50": 64010.0,
+        "p75": 71170.0,
+        "p90": 90073.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-218",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "企业人力资源管理师"
+        }
+      ],
+      "quantiles": {
+        "p10": 58226.0,
+        "p25": 68040.0,
+        "p50": 85394.0,
+        "p75": 96228.0,
+        "p90": 117446.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-219",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "职业培训师"
+        }
+      ],
+      "quantiles": {
+        "p10": 59028.0,
+        "p25": 71711.0,
+        "p50": 93234.0,
+        "p75": 127806.0,
+        "p90": 160066.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-220",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "劳务派遣管理员"
+        }
+      ],
+      "quantiles": {
+        "p10": 36100.0,
+        "p25": 50500.0,
+        "p50": 59700.0,
+        "p75": 77004.0,
+        "p90": 93600.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-221",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "招聘师"
+        }
+      ],
+      "quantiles": {
+        "p10": 48063.0,
+        "p25": 66330.0,
+        "p50": 81060.0,
+        "p75": 104691.0,
+        "p90": 128861.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-222",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "导游"
+        }
+      ],
+      "quantiles": {
+        "p10": 42000.0,
+        "p25": 50630.0,
+        "p50": 64967.0,
+        "p75": 70797.0,
+        "p90": 81242.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-223",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "旅行社计调"
+        }
+      ],
+      "quantiles": {
+        "p10": 53118.0,
+        "p25": 61732.0,
+        "p50": 79200.0,
+        "p75": 100618.0,
+        "p90": 134145.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-224",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "旅游咨询员"
+        }
+      ],
+      "quantiles": {
+        "p10": 46292.0,
+        "p25": 57006.0,
+        "p50": 63458.0,
+        "p75": 86410.0,
+        "p90": 112010.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-225",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "公共游览场所服务员"
+        }
+      ],
+      "quantiles": {
+        "p10": 36748.0,
+        "p25": 40025.0,
+        "p50": 58961.0,
+        "p75": 72000.0,
+        "p90": 81385.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-226",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "保安员"
+        }
+      ],
+      "quantiles": {
+        "p10": 32159.0,
+        "p25": 40360.0,
+        "p50": 50300.0,
+        "p75": 66525.0,
+        "p90": 82910.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-227",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "消防设施操作员"
+        }
+      ],
+      "quantiles": {
+        "p10": 50020.0,
+        "p25": 57741.0,
+        "p50": 80267.0,
+        "p75": 105010.0,
+        "p90": 130487.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-228",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "市场管理员"
+        }
+      ],
+      "quantiles": {
+        "p10": 49402.0,
+        "p25": 69886.0,
+        "p50": 79088.0,
+        "p75": 90672.0,
+        "p90": 106037.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-229",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "装饰美工"
+        }
+      ],
+      "quantiles": {
+        "p10": 56801.0,
+        "p25": 66400.0,
+        "p50": 79600.0,
+        "p75": 88453.0,
+        "p90": 98936.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-230",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "工程测量员S"
+        }
+      ],
+      "quantiles": {
+        "p10": 85388.0,
+        "p25": 97949.0,
+        "p50": 113238.0,
+        "p75": 125550.0,
+        "p90": 151183.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-231",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "机动车检测工"
+        }
+      ],
+      "quantiles": {
+        "p10": 70153.0,
+        "p25": 84262.0,
+        "p50": 96770.0,
+        "p75": 105522.0,
+        "p90": 114508.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-232",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "建设工程质量检测员"
+        }
+      ],
+      "quantiles": {
+        "p10": 58316.0,
+        "p25": 68400.0,
+        "p50": 78624.0,
+        "p75": 96000.0,
+        "p90": 126964.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-233",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "室内装饰设计师"
+        }
+      ],
+      "quantiles": {
+        "p10": 58530.0,
+        "p25": 65007.0,
+        "p50": 89590.0,
+        "p75": 113973.0,
+        "p90": 129678.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-234",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "广告设计师"
+        }
+      ],
+      "quantiles": {
+        "p10": 65400.0,
+        "p25": 78000.0,
+        "p50": 94500.0,
+        "p75": 101600.0,
+        "p90": 120536.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-235",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "包装设计师"
+        }
+      ],
+      "quantiles": {
+        "p10": 62406.0,
+        "p25": 70300.0,
+        "p50": 95800.0,
+        "p75": 119138.0,
+        "p90": 156563.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-236",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "形象设计师"
+        }
+      ],
+      "quantiles": {
+        "p10": 48853.0,
+        "p25": 63599.0,
+        "p50": 105604.0,
+        "p75": 143018.0,
+        "p90": 188762.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-237",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "水工土石维修工"
+        }
+      ],
+      "quantiles": {
+        "p10": 57142.0,
+        "p25": 68400.0,
+        "p50": 72105.0,
+        "p75": 80400.0,
+        "p90": 87328.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-238",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "污水处理工L"
+        }
+      ],
+      "quantiles": {
+        "p10": 58496.0,
+        "p25": 73028.0,
+        "p50": 92806.0,
+        "p75": 136794.0,
+        "p90": 151030.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-239",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "保洁员L"
+        }
+      ],
+      "quantiles": {
+        "p10": 34010.0,
+        "p25": 38520.0,
+        "p50": 47600.0,
+        "p75": 55098.0,
+        "p90": 68743.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-240",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "生活垃圾清运工L"
+        }
+      ],
+      "quantiles": {
+        "p10": 39802.0,
+        "p25": 42200.0,
+        "p50": 49954.0,
+        "p75": 68723.0,
+        "p90": 94934.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-241",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "生活垃圾处理工L"
+        }
+      ],
+      "quantiles": {
+        "p10": 38033.0,
+        "p25": 44003.0,
+        "p50": 51124.0,
+        "p75": 64460.0,
+        "p90": 79132.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-242",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "园林绿化工L"
+        }
+      ],
+      "quantiles": {
+        "p10": 34005.0,
+        "p25": 43630.0,
+        "p50": 52200.0,
+        "p75": 63490.0,
+        "p90": 83009.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-243",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "婴幼儿发展引导员"
+        }
+      ],
+      "quantiles": {
+        "p10": 54384.0,
+        "p25": 61358.0,
+        "p50": 72938.0,
+        "p75": 80483.0,
+        "p90": 92048.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-244",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "保育师"
+        }
+      ],
+      "quantiles": {
+        "p10": 40187.0,
+        "p25": 44147.0,
+        "p50": 48933.0,
+        "p75": 58544.0,
+        "p90": 67851.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-245",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "养老护理员"
+        }
+      ],
+      "quantiles": {
+        "p10": 48400.0,
+        "p25": 57288.0,
+        "p50": 64101.0,
+        "p75": 73877.0,
+        "p90": 83842.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-246",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "家政服务员"
+        }
+      ],
+      "quantiles": {
+        "p10": 47327.0,
+        "p25": 51480.0,
+        "p50": 56248.0,
+        "p75": 60300.0,
+        "p90": 70612.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-247",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "美容师"
+        }
+      ],
+      "quantiles": {
+        "p10": 51356.0,
+        "p25": 61590.0,
+        "p50": 76785.0,
+        "p75": 90071.0,
+        "p90": 107140.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-248",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "美发师"
+        }
+      ],
+      "quantiles": {
+        "p10": 45672.0,
+        "p25": 54279.0,
+        "p50": 69865.0,
+        "p75": 80545.0,
+        "p90": 100657.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-249",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "保健调理师"
+        }
+      ],
+      "quantiles": {
+        "p10": 42961.0,
+        "p25": 50908.0,
+        "p50": 60680.0,
+        "p75": 83160.0,
+        "p90": 96816.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-250",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "汽车代驾员"
+        }
+      ],
+      "quantiles": {
+        "p10": 51364.0,
+        "p25": 58719.0,
+        "p50": 70788.0,
+        "p75": 85000.0,
+        "p90": 101849.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-251",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "水供应服务员"
+        }
+      ],
+      "quantiles": {
+        "p10": 99886.0,
+        "p25": 120280.0,
+        "p50": 135949.0,
+        "p75": 147153.0,
+        "p90": 161018.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-252",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "汽车维修工"
+        }
+      ],
+      "quantiles": {
+        "p10": 65000.0,
+        "p25": 86520.0,
+        "p50": 104025.0,
+        "p75": 117703.0,
+        "p90": 164459.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-253",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "计算机维修工"
+        }
+      ],
+      "quantiles": {
+        "p10": 78122.0,
+        "p25": 87426.0,
+        "p50": 99572.0,
+        "p75": 115728.0,
+        "p90": 133616.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-254",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "办公设备维修工"
+        }
+      ],
+      "quantiles": {
+        "p10": 45064.0,
+        "p25": 61440.0,
+        "p50": 77000.0,
+        "p75": 99017.0,
+        "p90": 127987.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-255",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "家用电器产品维修工"
+        }
+      ],
+      "quantiles": {
+        "p10": 62750.0,
+        "p25": 67476.0,
+        "p50": 82851.0,
+        "p75": 90002.0,
+        "p90": 97044.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-256",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "讲解员"
+        }
+      ],
+      "quantiles": {
+        "p10": 59681.0,
+        "p25": 61061.0,
+        "p50": 67062.0,
+        "p75": 75796.0,
+        "p90": 86026.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-257",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "全媒体运营师S"
+        }
+      ],
+      "quantiles": {
+        "p10": 55700.0,
+        "p25": 65573.0,
+        "p50": 96000.0,
+        "p75": 132853.0,
+        "p90": 157266.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-258",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "电影放映员"
+        }
+      ],
+      "quantiles": {
+        "p10": 44435.0,
+        "p25": 53476.0,
+        "p50": 62581.0,
+        "p75": 68532.0,
+        "p90": 77786.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-259",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "医疗临床辅助服务员"
+        }
+      ],
+      "quantiles": {
+        "p10": 55589.0,
+        "p25": 63157.0,
+        "p50": 71727.0,
+        "p75": 116892.0,
+        "p90": 140147.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-260",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "眼镜验光师"
+        }
+      ],
+      "quantiles": {
+        "p10": 60725.0,
+        "p25": 78435.0,
+        "p50": 90235.0,
+        "p75": 103819.0,
+        "p90": 115944.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-261",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "眼镜定配工"
+        }
+      ],
+      "quantiles": {
+        "p10": 45535.0,
+        "p25": 51524.0,
+        "p50": 60375.0,
+        "p75": 68453.0,
+        "p90": 85463.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-262",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "公共场所卫生管理员"
+        }
+      ],
+      "quantiles": {
+        "p10": 35665.0,
+        "p25": 40724.0,
+        "p50": 46808.0,
+        "p75": 58910.0,
+        "p90": 67066.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-263",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "社会体育指导员"
+        }
+      ],
+      "quantiles": {
+        "p10": 43010.0,
+        "p25": 46695.0,
+        "p50": 56895.0,
+        "p75": 75540.0,
+        "p90": 101584.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-264",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "游泳救生员"
+        }
+      ],
+      "quantiles": {
+        "p10": 55638.0,
+        "p25": 63923.0,
+        "p50": 69775.0,
+        "p75": 80608.0,
+        "p90": 109954.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-265",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "康乐服务员"
+        }
+      ],
+      "quantiles": {
+        "p10": 40944.0,
+        "p25": 43200.0,
+        "p50": 46800.0,
+        "p75": 57600.0,
+        "p90": 66106.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-266",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "园艺工"
+        }
+      ],
+      "quantiles": {
+        "p10": 40240.0,
+        "p25": 43536.0,
+        "p50": 47020.0,
+        "p75": 57500.0,
+        "p90": 68120.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-267",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "糕点面包烘焙师"
+        }
+      ],
+      "quantiles": {
+        "p10": 51834.0,
+        "p25": 57726.0,
+        "p50": 63574.0,
+        "p75": 68683.0,
+        "p90": 82089.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-268",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "评茶师"
+        }
+      ],
+      "quantiles": {
+        "p10": 56358.0,
+        "p25": 65376.0,
+        "p50": 75357.0,
+        "p75": 86489.0,
+        "p90": 112467.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-269",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "印染前处理工"
+        }
+      ],
+      "quantiles": {
+        "p10": 72956.0,
+        "p25": 88251.0,
+        "p50": 100419.0,
+        "p75": 112515.0,
+        "p90": 131540.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-270",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "纺织染色工"
+        }
+      ],
+      "quantiles": {
+        "p10": 81617.0,
+        "p25": 88908.0,
+        "p50": 107592.0,
+        "p75": 119256.0,
+        "p90": 125834.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-271",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "印花工"
+        }
+      ],
+      "quantiles": {
+        "p10": 84619.0,
+        "p25": 98853.0,
+        "p50": 110016.0,
+        "p75": 118432.0,
+        "p90": 127263.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-272",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "纺织印花制版工"
+        }
+      ],
+      "quantiles": {
+        "p10": 85279.0,
+        "p25": 94817.0,
+        "p50": 101912.0,
+        "p75": 110351.0,
+        "p90": 124207.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-273",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "印染染化料配制工"
+        }
+      ],
+      "quantiles": {
+        "p10": 76513.0,
+        "p25": 86720.0,
+        "p50": 93852.0,
+        "p75": 101747.0,
+        "p90": 134774.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-274",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "服装制版师"
+        }
+      ],
+      "quantiles": {
+        "p10": 60250.0,
+        "p25": 78030.0,
+        "p50": 98621.0,
+        "p75": 125118.0,
+        "p90": 164150.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-275",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "裁剪工"
+        }
+      ],
+      "quantiles": {
+        "p10": 70439.0,
+        "p25": 80685.0,
+        "p50": 93346.0,
+        "p75": 106463.0,
+        "p90": 124433.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-276",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "缝纫工"
+        }
+      ],
+      "quantiles": {
+        "p10": 65221.0,
+        "p25": 77800.0,
+        "p50": 91951.0,
+        "p75": 101520.0,
+        "p90": 123020.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-277",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "缝纫品整型工"
+        }
+      ],
+      "quantiles": {
+        "p10": 75039.0,
+        "p25": 84189.0,
+        "p50": 92774.0,
+        "p75": 105406.0,
+        "p90": 149749.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-278",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "手工木工"
+        }
+      ],
+      "quantiles": {
+        "p10": 50496.0,
+        "p25": 66022.0,
+        "p50": 77182.0,
+        "p75": 86083.0,
+        "p90": 105506.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-279",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "机械木工"
+        }
+      ],
+      "quantiles": {
+        "p10": 54125.0,
+        "p25": 60250.0,
+        "p50": 70337.0,
+        "p75": 78074.0,
+        "p90": 94451.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-280",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "印前处理和制作员"
+        }
+      ],
+      "quantiles": {
+        "p10": 70912.0,
+        "p25": 99784.0,
+        "p50": 113252.0,
+        "p75": 120238.0,
+        "p90": 138067.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-281",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "印刷操作员"
+        }
+      ],
+      "quantiles": {
+        "p10": 63590.0,
+        "p25": 70000.0,
+        "p50": 80800.0,
+        "p75": 99487.0,
+        "p90": 118062.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-282",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "印后制作员"
+        }
+      ],
+      "quantiles": {
+        "p10": 64752.0,
+        "p25": 71391.0,
+        "p50": 98965.0,
+        "p75": 123170.0,
+        "p90": 140758.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-283",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "圆珠笔制造工"
+        }
+      ],
+      "quantiles": {
+        "p10": 59000.0,
+        "p25": 67322.0,
+        "p50": 77278.0,
+        "p75": 85825.0,
+        "p90": 94149.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-284",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "记号笔制造工"
+        }
+      ],
+      "quantiles": {
+        "p10": 60004.0,
+        "p25": 77792.0,
+        "p50": 91286.0,
+        "p75": 109524.0,
+        "p90": 120682.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-285",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "油品储运工"
+        }
+      ],
+      "quantiles": {
+        "p10": 94025.0,
+        "p25": 110783.0,
+        "p50": 131958.0,
+        "p75": 170933.0,
+        "p90": 207249.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-286",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "化工单元操作工"
+        }
+      ],
+      "quantiles": {
+        "p10": 91800.0,
+        "p25": 133592.0,
+        "p50": 160850.0,
+        "p75": 199416.0,
+        "p90": 230725.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-287",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "制冷工"
+        }
+      ],
+      "quantiles": {
+        "p10": 46783.0,
+        "p25": 64624.0,
+        "p50": 75347.0,
+        "p75": 85636.0,
+        "p90": 100032.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-288",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "橡胶制品生产工"
+        }
+      ],
+      "quantiles": {
+        "p10": 54169.0,
+        "p25": 63720.0,
+        "p50": 78944.0,
+        "p75": 93107.0,
+        "p90": 104340.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-289",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "炼钢浇铸工"
+        }
+      ],
+      "quantiles": {
+        "p10": 79916.0,
+        "p25": 91552.0,
+        "p50": 97000.0,
+        "p75": 122781.0,
+        "p90": 137350.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-290",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "金属轧制工"
+        }
+      ],
+      "quantiles": {
+        "p10": 72182.0,
+        "p25": 97364.0,
+        "p50": 111189.0,
+        "p75": 139594.0,
+        "p90": 162987.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-291",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "金属材酸碱洗工"
+        }
+      ],
+      "quantiles": {
+        "p10": 53091.0,
+        "p25": 66140.0,
+        "p50": 84203.0,
+        "p75": 110113.0,
+        "p90": 126058.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-292",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "金属材热处理工"
+        }
+      ],
+      "quantiles": {
+        "p10": 67388.0,
+        "p25": 74857.0,
+        "p50": 89040.0,
+        "p75": 110627.0,
+        "p90": 120542.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-293",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "焊管机组操作工"
+        }
+      ],
+      "quantiles": {
+        "p10": 61392.0,
+        "p25": 72292.0,
+        "p50": 89062.0,
+        "p75": 99600.0,
+        "p90": 121799.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-294",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "车工"
+        }
+      ],
+      "quantiles": {
+        "p10": 57000.0,
+        "p25": 71892.0,
+        "p50": 87386.0,
+        "p75": 113683.0,
+        "p90": 136465.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-295",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "铣工"
+        }
+      ],
+      "quantiles": {
+        "p10": 67119.0,
+        "p25": 81746.0,
+        "p50": 94040.0,
+        "p75": 108954.0,
+        "p90": 135948.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-296",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "刨插工"
+        }
+      ],
+      "quantiles": {
+        "p10": 62360.0,
+        "p25": 80864.0,
+        "p50": 97577.0,
+        "p75": 135300.0,
+        "p90": 160415.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-297",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "磨工"
+        }
+      ],
+      "quantiles": {
+        "p10": 61096.0,
+        "p25": 73000.0,
+        "p50": 84431.0,
+        "p75": 99040.0,
+        "p90": 118745.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-298",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "镗工"
+        }
+      ],
+      "quantiles": {
+        "p10": 74893.0,
+        "p25": 89348.0,
+        "p50": 102786.0,
+        "p75": 139438.0,
+        "p90": 187543.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-299",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "钻床工"
+        }
+      ],
+      "quantiles": {
+        "p10": 59263.0,
+        "p25": 69106.0,
+        "p50": 84076.0,
+        "p75": 99687.0,
+        "p90": 115161.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-300",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "多工序数控机床操作调整工"
+        }
+      ],
+      "quantiles": {
+        "p10": 60628.0,
+        "p25": 71779.0,
+        "p50": 89604.0,
+        "p75": 102661.0,
+        "p90": 118620.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-301",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "电切削工"
+        }
+      ],
+      "quantiles": {
+        "p10": 58793.0,
+        "p25": 67458.0,
+        "p50": 75674.0,
+        "p75": 87646.0,
+        "p90": 104546.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-302",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "拉床工"
+        }
+      ],
+      "quantiles": {
+        "p10": 45058.0,
+        "p25": 56600.0,
+        "p50": 65454.0,
+        "p75": 94617.0,
+        "p90": 107281.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-303",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "下料工"
+        }
+      ],
+      "quantiles": {
+        "p10": 56247.0,
+        "p25": 67850.0,
+        "p50": 84719.0,
+        "p75": 96200.0,
+        "p90": 114654.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-304",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "铆工"
+        }
+      ],
+      "quantiles": {
+        "p10": 64720.0,
+        "p25": 70909.0,
+        "p50": 81734.0,
+        "p75": 104000.0,
+        "p90": 134625.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-305",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "冲压工"
+        }
+      ],
+      "quantiles": {
+        "p10": 58068.0,
+        "p25": 70337.0,
+        "p50": 81708.0,
+        "p75": 92500.0,
+        "p90": 106670.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-306",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "铸造工"
+        }
+      ],
+      "quantiles": {
+        "p10": 65340.0,
+        "p25": 72598.0,
+        "p50": 89646.0,
+        "p75": 100426.0,
+        "p90": 117120.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-307",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "锻造工"
+        }
+      ],
+      "quantiles": {
+        "p10": 74124.0,
+        "p25": 83826.0,
+        "p50": 94756.0,
+        "p75": 110035.0,
+        "p90": 125700.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-308",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "金属热处理工"
+        }
+      ],
+      "quantiles": {
+        "p10": 67400.0,
+        "p25": 78218.0,
+        "p50": 94091.0,
+        "p75": 106555.0,
+        "p90": 114698.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-309",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "焊工"
+        }
+      ],
+      "quantiles": {
+        "p10": 67372.0,
+        "p25": 83142.0,
+        "p50": 104030.0,
+        "p75": 136005.0,
+        "p90": 150093.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-310",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "机械加工材料切割工"
+        }
+      ],
+      "quantiles": {
+        "p10": 58766.0,
+        "p25": 73685.0,
+        "p50": 92883.0,
+        "p75": 106185.0,
+        "p90": 128576.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-311",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "粉末冶金制品制造工"
+        }
+      ],
+      "quantiles": {
+        "p10": 62987.0,
+        "p25": 71729.0,
+        "p50": 84000.0,
+        "p75": 99385.0,
+        "p90": 106577.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-312",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "涂装工"
+        }
+      ],
+      "quantiles": {
+        "p10": 64465.0,
+        "p25": 74577.0,
+        "p50": 85200.0,
+        "p75": 105372.0,
+        "p90": 142037.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-313",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "喷涂喷焊工"
+        }
+      ],
+      "quantiles": {
+        "p10": 64590.0,
+        "p25": 75471.0,
+        "p50": 85663.0,
+        "p75": 98514.0,
+        "p90": 106773.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-314",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "模具工"
+        }
+      ],
+      "quantiles": {
+        "p10": 67909.0,
+        "p25": 78000.0,
+        "p50": 96000.0,
+        "p75": 120000.0,
+        "p90": 145143.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-315",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "模型制作工"
+        }
+      ],
+      "quantiles": {
+        "p10": 56794.0,
+        "p25": 66819.0,
+        "p50": 87300.0,
+        "p75": 111990.0,
+        "p90": 137750.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-316",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "磨具制造工"
+        }
+      ],
+      "quantiles": {
+        "p10": 47876.0,
+        "p25": 62451.0,
+        "p50": 79525.0,
+        "p75": 88295.0,
+        "p90": 106120.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-317",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "工具钳工"
+        }
+      ],
+      "quantiles": {
+        "p10": 72145.0,
+        "p25": 83028.0,
+        "p50": 96363.0,
+        "p75": 117705.0,
+        "p90": 150024.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-318",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "轴承制造工"
+        }
+      ],
+      "quantiles": {
+        "p10": 62888.0,
+        "p25": 68000.0,
+        "p50": 85525.0,
+        "p75": 108279.0,
+        "p90": 136203.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-319",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "紧固件制造工"
+        }
+      ],
+      "quantiles": {
+        "p10": 65116.0,
+        "p25": 79439.0,
+        "p50": 97580.0,
+        "p75": 109177.0,
+        "p90": 121448.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-320",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "机床装调维修工"
+        }
+      ],
+      "quantiles": {
+        "p10": 64400.0,
+        "p25": 73035.0,
+        "p50": 91310.0,
+        "p75": 106283.0,
+        "p90": 122700.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-321",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "焊接设备装配调试工"
+        }
+      ],
+      "quantiles": {
+        "p10": 87665.0,
+        "p25": 96804.0,
+        "p50": 106861.0,
+        "p75": 118646.0,
+        "p90": 141115.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-322",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "焊接材料制造工"
+        }
+      ],
+      "quantiles": {
+        "p10": 66357.0,
+        "p25": 79298.0,
+        "p50": 86000.0,
+        "p75": 101245.0,
+        "p90": 118331.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-323",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "工程机械装配调试工"
+        }
+      ],
+      "quantiles": {
+        "p10": 56120.0,
+        "p25": 79985.0,
+        "p50": 95028.0,
+        "p75": 104414.0,
+        "p90": 115387.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-324",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "汽车生产线操作工"
+        }
+      ],
+      "quantiles": {
+        "p10": 63360.0,
+        "p25": 77880.0,
+        "p50": 88625.0,
+        "p75": 101390.0,
+        "p90": 117915.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-325",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "汽车饰件制造工"
+        }
+      ],
+      "quantiles": {
+        "p10": 56008.0,
+        "p25": 62880.0,
+        "p50": 69947.0,
+        "p75": 84504.0,
+        "p90": 99289.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-326",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "汽车零部件再制造工L"
+        }
+      ],
+      "quantiles": {
+        "p10": 60000.0,
+        "p25": 67141.0,
+        "p50": 77555.0,
+        "p75": 100010.0,
+        "p90": 133147.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-327",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "电器附件制造工"
+        }
+      ],
+      "quantiles": {
+        "p10": 47200.0,
+        "p25": 58419.0,
+        "p50": 64977.0,
+        "p75": 79250.0,
+        "p90": 91860.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-328",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "小型家用电器制造工"
+        }
+      ],
+      "quantiles": {
+        "p10": 50000.0,
+        "p25": 65000.0,
+        "p50": 77831.0,
+        "p75": 86485.0,
+        "p90": 95263.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-329",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "灯具制造工"
+        }
+      ],
+      "quantiles": {
+        "p10": 49942.0,
+        "p25": 57200.0,
+        "p50": 66000.0,
+        "p75": 76129.0,
+        "p90": 90530.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-330",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "仪器仪表制造工"
+        }
+      ],
+      "quantiles": {
+        "p10": 63614.0,
+        "p25": 70772.0,
+        "p50": 87672.0,
+        "p75": 102240.0,
+        "p90": 123880.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-331",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "装配钳工"
+        }
+      ],
+      "quantiles": {
+        "p10": 56456.0,
+        "p25": 65130.0,
+        "p50": 71000.0,
+        "p75": 87073.0,
+        "p90": 110972.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-332",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "锅炉运行值班员"
+        }
+      ],
+      "quantiles": {
+        "p10": 79160.0,
+        "p25": 110571.0,
+        "p50": 133390.0,
+        "p75": 174893.0,
+        "p90": 227995.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-333",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "燃料值班员"
+        }
+      ],
+      "quantiles": {
+        "p10": 94392.0,
+        "p25": 120844.0,
+        "p50": 142695.0,
+        "p75": 165892.0,
+        "p90": 184066.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-334",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "汽轮机运行值班员"
+        }
+      ],
+      "quantiles": {
+        "p10": 102054.0,
+        "p25": 117341.0,
+        "p50": 136155.0,
+        "p75": 172419.0,
+        "p90": 207539.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-335",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "发电集控值班员"
+        }
+      ],
+      "quantiles": {
+        "p10": 120468.0,
+        "p25": 145609.0,
+        "p50": 167745.0,
+        "p75": 182676.0,
+        "p90": 220225.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-336",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "电气值班员"
+        }
+      ],
+      "quantiles": {
+        "p10": 79612.0,
+        "p25": 96119.0,
+        "p50": 133177.0,
+        "p75": 164579.0,
+        "p90": 192167.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-337",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "锅炉操作工"
+        }
+      ],
+      "quantiles": {
+        "p10": 58204.0,
+        "p25": 68088.0,
+        "p50": 88438.0,
+        "p75": 122935.0,
+        "p90": 140923.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-338",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "燃气储运工"
+        }
+      ],
+      "quantiles": {
+        "p10": 88674.0,
+        "p25": 104178.0,
+        "p50": 114169.0,
+        "p75": 125825.0,
+        "p90": 141329.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-339",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "工业废气治理工L"
+        }
+      ],
+      "quantiles": {
+        "p10": 77901.0,
+        "p25": 86223.0,
+        "p50": 127449.0,
+        "p75": 149949.0,
+        "p90": 176839.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-340",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "水生产处理工L"
+        }
+      ],
+      "quantiles": {
+        "p10": 78582.0,
+        "p25": 108366.0,
+        "p50": 131120.0,
+        "p75": 153412.0,
+        "p90": 166901.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-341",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "工业废水处理工L"
+        }
+      ],
+      "quantiles": {
+        "p10": 64678.0,
+        "p25": 76301.0,
+        "p50": 90165.0,
+        "p75": 113237.0,
+        "p90": 144958.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-342",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "砌筑工"
+        }
+      ],
+      "quantiles": {
+        "p10": 50012.0,
+        "p25": 62674.0,
+        "p50": 72246.0,
+        "p75": 82347.0,
+        "p90": 110273.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-343",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "石工"
+        }
+      ],
+      "quantiles": {
+        "p10": 57258.0,
+        "p25": 65595.0,
+        "p50": 74629.0,
+        "p75": 90678.0,
+        "p90": 100518.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-344",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "混凝土工"
+        }
+      ],
+      "quantiles": {
+        "p10": 50500.0,
+        "p25": 62000.0,
+        "p50": 70390.0,
+        "p75": 82000.0,
+        "p90": 92820.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-345",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "钢筋工"
+        }
+      ],
+      "quantiles": {
+        "p10": 51136.0,
+        "p25": 63048.0,
+        "p50": 73056.0,
+        "p75": 90042.0,
+        "p90": 119676.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-346",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "架子工"
+        }
+      ],
+      "quantiles": {
+        "p10": 50532.0,
+        "p25": 60018.0,
+        "p50": 71827.0,
+        "p75": 80546.0,
+        "p90": 89560.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-347",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "防水工"
+        }
+      ],
+      "quantiles": {
+        "p10": 63463.0,
+        "p25": 72346.0,
+        "p50": 79556.0,
+        "p75": 87647.0,
+        "p90": 97553.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-348",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "装配式建筑施工员"
+        }
+      ],
+      "quantiles": {
+        "p10": 57400.0,
+        "p25": 66050.0,
+        "p50": 76000.0,
+        "p75": 87200.0,
+        "p90": 91800.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-349",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "公路养护工"
+        }
+      ],
+      "quantiles": {
+        "p10": 35230.0,
+        "p25": 39248.0,
+        "p50": 49038.0,
+        "p75": 65519.0,
+        "p90": 92000.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-350",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "筑路工"
+        }
+      ],
+      "quantiles": {
+        "p10": 53280.0,
+        "p25": 72216.0,
+        "p50": 81615.0,
+        "p75": 89063.0,
+        "p90": 98003.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-351",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "机械设备安装工"
+        }
+      ],
+      "quantiles": {
+        "p10": 57572.0,
+        "p25": 75275.0,
+        "p50": 101579.0,
+        "p75": 116762.0,
+        "p90": 137584.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-352",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "电气设备安装工"
+        }
+      ],
+      "quantiles": {
+        "p10": 56064.0,
+        "p25": 80985.0,
+        "p50": 106258.0,
+        "p75": 117264.0,
+        "p90": 124019.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-353",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "电梯安装维修工"
+        }
+      ],
+      "quantiles": {
+        "p10": 66824.0,
+        "p25": 78273.0,
+        "p50": 85911.0,
+        "p75": 93205.0,
+        "p90": 107632.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-354",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "管工"
+        }
+      ],
+      "quantiles": {
+        "p10": 65014.0,
+        "p25": 94969.0,
+        "p50": 119625.0,
+        "p75": 138166.0,
+        "p90": 166815.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-355",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "制冷空调系统安装维修工"
+        }
+      ],
+      "quantiles": {
+        "p10": 61357.0,
+        "p25": 70765.0,
+        "p50": 85536.0,
+        "p75": 98664.0,
+        "p90": 110656.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-356",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "装饰装修工"
+        }
+      ],
+      "quantiles": {
+        "p10": 48000.0,
+        "p25": 60400.0,
+        "p50": 72011.0,
+        "p75": 80120.0,
+        "p90": 92288.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-357",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "船舶甲板设备操作工"
+        }
+      ],
+      "quantiles": {
+        "p10": 82511.0,
+        "p25": 104508.0,
+        "p50": 166008.0,
+        "p75": 188889.0,
+        "p90": 220323.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-358",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "船舶机舱设备操作工"
+        }
+      ],
+      "quantiles": {
+        "p10": 89939.0,
+        "p25": 107756.0,
+        "p50": 157013.0,
+        "p75": 224754.0,
+        "p90": 277122.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-359",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "起重装卸机械操作工"
+        }
+      ],
+      "quantiles": {
+        "p10": 87784.0,
+        "p25": 95888.0,
+        "p50": 117145.0,
+        "p75": 173301.0,
+        "p90": 198639.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-360",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "起重工"
+        }
+      ],
+      "quantiles": {
+        "p10": 52210.0,
+        "p25": 77755.0,
+        "p50": 95870.0,
+        "p75": 103168.0,
+        "p90": 136622.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-361",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "挖掘铲运和桩工机械司机"
+        }
+      ],
+      "quantiles": {
+        "p10": 68312.0,
+        "p25": 77000.0,
+        "p50": 96957.0,
+        "p75": 108481.0,
+        "p90": 135402.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-362",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "设备点检员"
+        }
+      ],
+      "quantiles": {
+        "p10": 67270.0,
+        "p25": 78980.0,
+        "p50": 89300.0,
+        "p75": 104802.0,
+        "p90": 149473.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-363",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "机修钳工"
+        }
+      ],
+      "quantiles": {
+        "p10": 66000.0,
+        "p25": 82800.0,
+        "p50": 95714.0,
+        "p75": 118186.0,
+        "p90": 146835.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-364",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "电工"
+        }
+      ],
+      "quantiles": {
+        "p10": 58312.0,
+        "p25": 72000.0,
+        "p50": 93471.0,
+        "p75": 143863.0,
+        "p90": 178031.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-365",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "仪器仪表维修工"
+        }
+      ],
+      "quantiles": {
+        "p10": 63512.0,
+        "p25": 78776.0,
+        "p50": 119755.0,
+        "p75": 141667.0,
+        "p90": 161337.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-366",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "锅炉设备检修工"
+        }
+      ],
+      "quantiles": {
+        "p10": 85455.0,
+        "p25": 114211.0,
+        "p50": 168626.0,
+        "p75": 195218.0,
+        "p90": 225801.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-367",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "汽轮机和水轮机检修工"
+        }
+      ],
+      "quantiles": {
+        "p10": 99780.0,
+        "p25": 117794.0,
+        "p50": 134161.0,
+        "p75": 167633.0,
+        "p90": 199501.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-368",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "电机检修工"
+        }
+      ],
+      "quantiles": {
+        "p10": 63000.0,
+        "p25": 88300.0,
+        "p50": 115653.0,
+        "p75": 160128.0,
+        "p90": 194264.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-369",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "变电设备检修工"
+        }
+      ],
+      "quantiles": {
+        "p10": 72454.0,
+        "p25": 93920.0,
+        "p50": 123738.0,
+        "p75": 170379.0,
+        "p90": 187335.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-370",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "工程机械维修工"
+        }
+      ],
+      "quantiles": {
+        "p10": 58094.0,
+        "p25": 85171.0,
+        "p50": 127100.0,
+        "p75": 173797.0,
+        "p90": 198598.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-371",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "机电设备维修工"
+        }
+      ],
+      "quantiles": {
+        "p10": 66127.0,
+        "p25": 77480.0,
+        "p50": 105282.0,
+        "p75": 130056.0,
+        "p90": 169464.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-372",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "化学检验员"
+        }
+      ],
+      "quantiles": {
+        "p10": 61120.0,
+        "p25": 74100.0,
+        "p50": 95379.0,
+        "p75": 116242.0,
+        "p90": 164444.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-373",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "物理性能检验员"
+        }
+      ],
+      "quantiles": {
+        "p10": 56490.0,
+        "p25": 62627.0,
+        "p50": 72000.0,
+        "p75": 95863.0,
+        "p90": 116906.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-374",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "生化检验员"
+        }
+      ],
+      "quantiles": {
+        "p10": 76018.0,
+        "p25": 86200.0,
+        "p50": 95934.0,
+        "p75": 112904.0,
+        "p90": 130733.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-375",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "无损检测员"
+        }
+      ],
+      "quantiles": {
+        "p10": 62369.0,
+        "p25": 81638.0,
+        "p50": 103878.0,
+        "p75": 132617.0,
+        "p90": 165393.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-376",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "质检员"
+        }
+      ],
+      "quantiles": {
+        "p10": 55612.0,
+        "p25": 68466.0,
+        "p50": 81100.0,
+        "p75": 94283.0,
+        "p90": 114215.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "occ-377",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "occupation",
+          "value": "试验员"
+        }
+      ],
+      "quantiles": {
+        "p10": 50027.0,
+        "p25": 64018.0,
+        "p50": 71002.0,
+        "p75": 77233.0,
+        "p90": 84236.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    }
+  ]
+}

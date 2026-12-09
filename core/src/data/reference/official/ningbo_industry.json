@@ -1,0 +1,454 @@
+{
+  "source": {
+    "id": "nb-2024-report",
+    "label": "宁波市薪酬调查信息(2024)",
+    "publisher": "宁波市人力资源和社会保障局(中智咨询承调)",
+    "url": "https://rsj.ningbo.gov.cn/",
+    "attachment": "https://file.m12333.cn/upfile/download/e1247368-5a68-7148-579e-304f19f2bbf2.pdf",
+    "published": "2025-10",
+    "period": "2024",
+    "caliber": "official-payroll",
+    "unit": "CNY/year",
+    "sample": "宁波市企业薪酬调查(2024 年度)。",
+    "limits": "2024 年工资(2025-10 发布)。企业口径含加班工资。双通道双存档:主存档 ningbo-2024-salary.md 经 Exa 提取自奉化人才网镜像(http://www.fhhrss.net/ckfinder/userfiles/files/宁波市2024 年度薪酬调查信息.pdf),第二存档 ningbo-2024-salary.zai-fulltext.md 经 zai 提取自宁波人社文件服务器(attachment 字段);互证记录:行业表 19/19、学历表 6/6 行数字序列在两通道中逐串一致。技能等级/行业×职业交叉表因提取丢名未导入;单元格样本量未披露。"
+  },
+  "records": [
+    {
+      "id": "ind-1",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "industry",
+          "value": "全行业"
+        }
+      ],
+      "quantiles": {
+        "p10": 53544.0,
+        "p25": 68000.0,
+        "p50": 90264.0,
+        "p75": 130280.0,
+        "p90": 205528.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "ind-2",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "industry",
+          "value": "农、林、牧、渔业"
+        }
+      ],
+      "quantiles": {
+        "p10": 38400.0,
+        "p25": 46352.0,
+        "p50": 66060.0,
+        "p75": 80250.0,
+        "p90": 120145.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "ind-3",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "industry",
+          "value": "采矿业"
+        }
+      ],
+      "quantiles": {
+        "p10": 46290.0,
+        "p25": 59678.0,
+        "p50": 75235.0,
+        "p75": 100897.0,
+        "p90": 128049.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "ind-4",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "industry",
+          "value": "制造业"
+        }
+      ],
+      "quantiles": {
+        "p10": 59200.0,
+        "p25": 71609.0,
+        "p50": 89842.0,
+        "p75": 116139.0,
+        "p90": 170396.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "ind-5",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "industry",
+          "value": "电力、热力、燃气及水生产和供应业"
+        }
+      ],
+      "quantiles": {
+        "p10": 84251.0,
+        "p25": 124000.0,
+        "p50": 157656.0,
+        "p75": 218006.0,
+        "p90": 337579.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "ind-6",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "industry",
+          "value": "建筑业"
+        }
+      ],
+      "quantiles": {
+        "p10": 50000.0,
+        "p25": 65000.0,
+        "p50": 81935.0,
+        "p75": 129869.0,
+        "p90": 183451.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "ind-7",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "industry",
+          "value": "批发和零售业"
+        }
+      ],
+      "quantiles": {
+        "p10": 58800.0,
+        "p25": 67000.0,
+        "p50": 76300.0,
+        "p75": 117141.0,
+        "p90": 181838.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "ind-8",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "industry",
+          "value": "交通运输、仓储和邮政业"
+        }
+      ],
+      "quantiles": {
+        "p10": 68524.0,
+        "p25": 90940.0,
+        "p50": 122079.0,
+        "p75": 170523.0,
+        "p90": 241672.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "ind-9",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "industry",
+          "value": "住宿和餐饮业"
+        }
+      ],
+      "quantiles": {
+        "p10": 44713.0,
+        "p25": 50400.0,
+        "p50": 65460.0,
+        "p75": 84450.0,
+        "p90": 114897.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "ind-10",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "industry",
+          "value": "信息传输、软件和信息技术服务业"
+        }
+      ],
+      "quantiles": {
+        "p10": 60000.0,
+        "p25": 72000.0,
+        "p50": 93838.0,
+        "p75": 139256.0,
+        "p90": 220849.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "ind-11",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "industry",
+          "value": "金融业"
+        }
+      ],
+      "quantiles": {
+        "p10": 105898.0,
+        "p25": 143222.0,
+        "p50": 193938.0,
+        "p75": 291285.0,
+        "p90": 449693.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "ind-12",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "industry",
+          "value": "房地产业"
+        }
+      ],
+      "quantiles": {
+        "p10": 41323.0,
+        "p25": 53000.0,
+        "p50": 72200.0,
+        "p75": 98600.0,
+        "p90": 156787.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "ind-13",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "industry",
+          "value": "租赁和商务服务业"
+        }
+      ],
+      "quantiles": {
+        "p10": 41709.0,
+        "p25": 53544.0,
+        "p50": 69676.0,
+        "p75": 92400.0,
+        "p90": 126078.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "ind-14",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "industry",
+          "value": "科学研究和技术服务业"
+        }
+      ],
+      "quantiles": {
+        "p10": 60000.0,
+        "p25": 76000.0,
+        "p50": 99944.0,
+        "p75": 157944.0,
+        "p90": 256595.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "ind-15",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "industry",
+          "value": "水利、环境和公共设施管理业"
+        }
+      ],
+      "quantiles": {
+        "p10": 47835.0,
+        "p25": 57541.0,
+        "p50": 76932.0,
+        "p75": 110667.0,
+        "p90": 155413.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "ind-16",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "industry",
+          "value": "居民服务、修理和其他服务业"
+        }
+      ],
+      "quantiles": {
+        "p10": 40200.0,
+        "p25": 46858.0,
+        "p50": 58400.0,
+        "p75": 80300.0,
+        "p90": 117000.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "ind-17",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "industry",
+          "value": "教育"
+        }
+      ],
+      "quantiles": {
+        "p10": 42000.0,
+        "p25": 59618.0,
+        "p50": 90030.0,
+        "p75": 140052.0,
+        "p90": 204094.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "ind-18",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "industry",
+          "value": "卫生和社会工作"
+        }
+      ],
+      "quantiles": {
+        "p10": 56154.0,
+        "p25": 70555.0,
+        "p50": 91534.0,
+        "p75": 127148.0,
+        "p90": 213857.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    },
+    {
+      "id": "ind-19",
+      "dims": [
+        {
+          "type": "city",
+          "value": "宁波"
+        },
+        {
+          "type": "industry",
+          "value": "文化、体育和娱乐业"
+        }
+      ],
+      "quantiles": {
+        "p10": 45260.0,
+        "p25": 58182.0,
+        "p50": 76060.0,
+        "p75": 109670.0,
+        "p90": 153959.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "nb-2024-report"
+    }
+  ]
+}

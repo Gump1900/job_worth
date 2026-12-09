@@ -1,0 +1,292 @@
+{
+  "source": {
+    "id": "cq-2024-report",
+    "label": "重庆市人力资源市场工资价位(2024)",
+    "publisher": "重庆市人力资源和社会保障局",
+    "url": "http://rlsbj.cq.gov.cn/zwxx_182/tzgg/202508/t20250801_14865923.html",
+    "published": "2025-08-01",
+    "period": "2024",
+    "caliber": "official-payroll",
+    "unit": "CNY/year",
+    "sample": "18 个行业门类、5731 户企业、60.37 万名职工(2024 年度调查)。",
+    "limits": "2024 年工资。企业口径含加班工资;人工成本表未导入;单元格样本量未披露。经 zai web-reader 渲染存档(直链对当前网络不可达)。"
+  },
+  "records": [
+    {
+      "id": "cq-pl-1",
+      "dims": [
+        {
+          "type": "city",
+          "value": "重庆"
+        },
+        {
+          "type": "positionLevel",
+          "value": "高层管理岗"
+        }
+      ],
+      "quantiles": {
+        "p10": 55000.0,
+        "p25": 72000.0,
+        "p50": 101754.0,
+        "p75": 160464.0,
+        "p90": 265417.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "cq-2024-report"
+    },
+    {
+      "id": "cq-pl-2",
+      "dims": [
+        {
+          "type": "city",
+          "value": "重庆"
+        },
+        {
+          "type": "positionLevel",
+          "value": "中层管理岗"
+        }
+      ],
+      "quantiles": {
+        "p10": 51750.0,
+        "p25": 65472.0,
+        "p50": 89602.0,
+        "p75": 128900.0,
+        "p90": 198963.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "cq-2024-report"
+    },
+    {
+      "id": "cq-pl-3",
+      "dims": [
+        {
+          "type": "city",
+          "value": "重庆"
+        },
+        {
+          "type": "positionLevel",
+          "value": "基层管理岗"
+        }
+      ],
+      "quantiles": {
+        "p10": 44520.0,
+        "p25": 58000.0,
+        "p50": 80000.0,
+        "p75": 122508.0,
+        "p90": 189424.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "cq-2024-report"
+    },
+    {
+      "id": "cq-pl-4",
+      "dims": [
+        {
+          "type": "city",
+          "value": "重庆"
+        },
+        {
+          "type": "positionLevel",
+          "value": "管理类员工岗"
+        }
+      ],
+      "quantiles": {
+        "p10": 40080.0,
+        "p25": 46800.0,
+        "p50": 57786.0,
+        "p75": 77328.0,
+        "p90": 105208.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "cq-2024-report"
+    },
+    {
+      "id": "cq-pl-5",
+      "dims": [
+        {
+          "type": "city",
+          "value": "重庆"
+        },
+        {
+          "type": "positionLevel",
+          "value": "高级职称"
+        }
+      ],
+      "quantiles": {
+        "p10": 50600.0,
+        "p25": 71345.0,
+        "p50": 107564.0,
+        "p75": 169808.0,
+        "p90": 230016.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "cq-2024-report"
+    },
+    {
+      "id": "cq-pl-6",
+      "dims": [
+        {
+          "type": "city",
+          "value": "重庆"
+        },
+        {
+          "type": "positionLevel",
+          "value": "中级职称"
+        }
+      ],
+      "quantiles": {
+        "p10": 48000.0,
+        "p25": 58801.0,
+        "p50": 77400.0,
+        "p75": 112180.0,
+        "p90": 162146.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "cq-2024-report"
+    },
+    {
+      "id": "cq-pl-7",
+      "dims": [
+        {
+          "type": "city",
+          "value": "重庆"
+        },
+        {
+          "type": "positionLevel",
+          "value": "初级职称"
+        }
+      ],
+      "quantiles": {
+        "p10": 43000.0,
+        "p25": 51695.0,
+        "p50": 65540.0,
+        "p75": 90000.0,
+        "p90": 125824.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "cq-2024-report"
+    },
+    {
+      "id": "cq-pl-8",
+      "dims": [
+        {
+          "type": "city",
+          "value": "重庆"
+        },
+        {
+          "type": "positionLevel",
+          "value": "高级技师及以上"
+        }
+      ],
+      "quantiles": {
+        "p10": 53325.0,
+        "p25": 65497.0,
+        "p50": 98274.0,
+        "p75": 121104.0,
+        "p90": 160753.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "cq-2024-report"
+    },
+    {
+      "id": "cq-pl-9",
+      "dims": [
+        {
+          "type": "city",
+          "value": "重庆"
+        },
+        {
+          "type": "positionLevel",
+          "value": "技师"
+        }
+      ],
+      "quantiles": {
+        "p10": 46060.0,
+        "p25": 56340.0,
+        "p50": 81345.0,
+        "p75": 111798.0,
+        "p90": 150970.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "cq-2024-report"
+    },
+    {
+      "id": "cq-pl-10",
+      "dims": [
+        {
+          "type": "city",
+          "value": "重庆"
+        },
+        {
+          "type": "positionLevel",
+          "value": "高级技能"
+        }
+      ],
+      "quantiles": {
+        "p10": 45000.0,
+        "p25": 54000.0,
+        "p50": 70290.0,
+        "p75": 92413.0,
+        "p90": 136736.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "cq-2024-report"
+    },
+    {
+      "id": "cq-pl-11",
+      "dims": [
+        {
+          "type": "city",
+          "value": "重庆"
+        },
+        {
+          "type": "positionLevel",
+          "value": "中级技能"
+        }
+      ],
+      "quantiles": {
+        "p10": 42500.0,
+        "p25": 51000.0,
+        "p50": 68278.0,
+        "p75": 88372.0,
+        "p90": 118534.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "cq-2024-report"
+    },
+    {
+      "id": "cq-pl-12",
+      "dims": [
+        {
+          "type": "city",
+          "value": "重庆"
+        },
+        {
+          "type": "positionLevel",
+          "value": "初级技能"
+        }
+      ],
+      "quantiles": {
+        "p10": 38320.0,
+        "p25": 46000.0,
+        "p50": 57862.0,
+        "p75": 72820.0,
+        "p90": 101940.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "cq-2024-report"
+    }
+  ]
+}

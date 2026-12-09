@@ -1,0 +1,453 @@
+{
+  "source": {
+    "id": "xa-2025-report",
+    "label": "西安市企业薪酬调查信息(2024)",
+    "publisher": "西安市人力资源和社会保障局",
+    "url": "https://xahrss.xa.gov.cn/wsfw/ldgx/zcwj/2003669389652066305.html",
+    "published": "2025-12-24",
+    "period": "2024",
+    "caliber": "official-payroll",
+    "unit": "CNY/year",
+    "sample": "调查时期 2024-01-01 至 12-31;1689 户企业、271035 名从业人员、18 个行业门类。",
+    "limits": "2024 年工资(2025-12 发布)。企业口径含加班工资;工资报酬表单位为元/年,人工成本表(万元)未导入;单元格样本量未披露。本文档经 zai web-reader 渲染存档(直链对当前网络不可达)。"
+  },
+  "records": [
+    {
+      "id": "xa-pl-1",
+      "dims": [
+        {
+          "type": "city",
+          "value": "西安"
+        },
+        {
+          "type": "positionLevel",
+          "value": "管理岗位等级"
+        }
+      ],
+      "quantiles": {
+        "p10": 43200.0,
+        "p25": 53208.0,
+        "p50": 77244.0,
+        "p75": 124500.0,
+        "p90": 211737.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "xa-2025-report"
+    },
+    {
+      "id": "xa-pl-2",
+      "dims": [
+        {
+          "type": "city",
+          "value": "西安"
+        },
+        {
+          "type": "positionLevel",
+          "value": "高层管理岗"
+        }
+      ],
+      "quantiles": {
+        "p10": 50600.0,
+        "p25": 66000.0,
+        "p50": 108070.0,
+        "p75": 186000.0,
+        "p90": 304648.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "xa-2025-report"
+    },
+    {
+      "id": "xa-pl-3",
+      "dims": [
+        {
+          "type": "city",
+          "value": "西安"
+        },
+        {
+          "type": "positionLevel",
+          "value": "中层管理岗"
+        }
+      ],
+      "quantiles": {
+        "p10": 47589.0,
+        "p25": 60000.0,
+        "p50": 91473.0,
+        "p75": 143290.0,
+        "p90": 240070.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "xa-2025-report"
+    },
+    {
+      "id": "xa-pl-4",
+      "dims": [
+        {
+          "type": "city",
+          "value": "西安"
+        },
+        {
+          "type": "positionLevel",
+          "value": "基层管理岗"
+        }
+      ],
+      "quantiles": {
+        "p10": 43600.0,
+        "p25": 51140.0,
+        "p50": 69204.0,
+        "p75": 107100.0,
+        "p90": 177990.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "xa-2025-report"
+    },
+    {
+      "id": "xa-pl-5",
+      "dims": [
+        {
+          "type": "city",
+          "value": "西安"
+        },
+        {
+          "type": "positionLevel",
+          "value": "管理类员工岗"
+        }
+      ],
+      "quantiles": {
+        "p10": 37800.0,
+        "p25": 47000.0,
+        "p50": 60000.0,
+        "p75": 86572.0,
+        "p90": 128314.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "xa-2025-report"
+    },
+    {
+      "id": "xa-pl-6",
+      "dims": [
+        {
+          "type": "city",
+          "value": "西安"
+        },
+        {
+          "type": "positionLevel",
+          "value": "专业技术职称"
+        }
+      ],
+      "quantiles": {
+        "p10": 41900.0,
+        "p25": 50400.0,
+        "p50": 71156.0,
+        "p75": 106429.0,
+        "p90": 160000.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "xa-2025-report"
+    },
+    {
+      "id": "xa-pl-7",
+      "dims": [
+        {
+          "type": "city",
+          "value": "西安"
+        },
+        {
+          "type": "positionLevel",
+          "value": "正高级职称"
+        }
+      ],
+      "quantiles": {
+        "p10": 60878.0,
+        "p25": 96500.0,
+        "p50": 140372.0,
+        "p75": 216000.0,
+        "p90": 340743.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "xa-2025-report"
+    },
+    {
+      "id": "xa-pl-8",
+      "dims": [
+        {
+          "type": "city",
+          "value": "西安"
+        },
+        {
+          "type": "positionLevel",
+          "value": "副高级职称"
+        }
+      ],
+      "quantiles": {
+        "p10": 47900.0,
+        "p25": 63800.0,
+        "p50": 132012.0,
+        "p75": 197586.0,
+        "p90": 276458.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "xa-2025-report"
+    },
+    {
+      "id": "xa-pl-9",
+      "dims": [
+        {
+          "type": "city",
+          "value": "西安"
+        },
+        {
+          "type": "positionLevel",
+          "value": "中级职称"
+        }
+      ],
+      "quantiles": {
+        "p10": 46468.0,
+        "p25": 56789.0,
+        "p50": 87290.0,
+        "p75": 134049.0,
+        "p90": 192393.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "xa-2025-report"
+    },
+    {
+      "id": "xa-pl-10",
+      "dims": [
+        {
+          "type": "city",
+          "value": "西安"
+        },
+        {
+          "type": "positionLevel",
+          "value": "初级职称"
+        }
+      ],
+      "quantiles": {
+        "p10": 40731.0,
+        "p25": 50300.0,
+        "p50": 65140.0,
+        "p75": 95100.0,
+        "p90": 137410.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "xa-2025-report"
+    },
+    {
+      "id": "xa-pl-11",
+      "dims": [
+        {
+          "type": "city",
+          "value": "西安"
+        },
+        {
+          "type": "positionLevel",
+          "value": "没有取得专业技术职称"
+        }
+      ],
+      "quantiles": {
+        "p10": 39050.0,
+        "p25": 48136.0,
+        "p50": 64800.0,
+        "p75": 93762.0,
+        "p90": 127773.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "xa-2025-report"
+    },
+    {
+      "id": "xa-pl-12",
+      "dims": [
+        {
+          "type": "city",
+          "value": "西安"
+        },
+        {
+          "type": "positionLevel",
+          "value": "职业技能等级"
+        }
+      ],
+      "quantiles": {
+        "p10": 35360.0,
+        "p25": 44092.0,
+        "p50": 54960.0,
+        "p75": 76000.0,
+        "p90": 109034.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "xa-2025-report"
+    },
+    {
+      "id": "xa-pl-13",
+      "dims": [
+        {
+          "type": "city",
+          "value": "西安"
+        },
+        {
+          "type": "positionLevel",
+          "value": "高级技师"
+        }
+      ],
+      "quantiles": {
+        "p10": 53000.0,
+        "p25": 67574.0,
+        "p50": 100194.0,
+        "p75": 133055.0,
+        "p90": 182064.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "xa-2025-report"
+    },
+    {
+      "id": "xa-pl-14",
+      "dims": [
+        {
+          "type": "city",
+          "value": "西安"
+        },
+        {
+          "type": "positionLevel",
+          "value": "技师"
+        }
+      ],
+      "quantiles": {
+        "p10": 43110.0,
+        "p25": 52200.0,
+        "p50": 92817.0,
+        "p75": 131682.0,
+        "p90": 177188.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "xa-2025-report"
+    },
+    {
+      "id": "xa-pl-15",
+      "dims": [
+        {
+          "type": "city",
+          "value": "西安"
+        },
+        {
+          "type": "positionLevel",
+          "value": "高级技能"
+        }
+      ],
+      "quantiles": {
+        "p10": 40000.0,
+        "p25": 51540.0,
+        "p50": 69236.0,
+        "p75": 100389.0,
+        "p90": 145040.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "xa-2025-report"
+    },
+    {
+      "id": "xa-pl-16",
+      "dims": [
+        {
+          "type": "city",
+          "value": "西安"
+        },
+        {
+          "type": "positionLevel",
+          "value": "中级技能"
+        }
+      ],
+      "quantiles": {
+        "p10": 38000.0,
+        "p25": 46548.0,
+        "p50": 66106.0,
+        "p75": 94724.0,
+        "p90": 138533.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "xa-2025-report"
+    },
+    {
+      "id": "xa-pl-17",
+      "dims": [
+        {
+          "type": "city",
+          "value": "西安"
+        },
+        {
+          "type": "positionLevel",
+          "value": "初级技能"
+        }
+      ],
+      "quantiles": {
+        "p10": 36450.0,
+        "p25": 44400.0,
+        "p50": 54201.0,
+        "p75": 71560.0,
+        "p90": 97552.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "xa-2025-report"
+    },
+    {
+      "id": "xa-pl-18",
+      "dims": [
+        {
+          "type": "city",
+          "value": "西安"
+        },
+        {
+          "type": "positionLevel",
+          "value": "学徒工"
+        }
+      ],
+      "quantiles": {
+        "p10": 35100.0,
+        "p25": 42000.0,
+        "p50": 52000.0,
+        "p75": 68800.0,
+        "p90": 86368.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "xa-2025-report"
+    },
+    {
+      "id": "xa-pl-19",
+      "dims": [
+        {
+          "type": "city",
+          "value": "西安"
+        },
+        {
+          "type": "positionLevel",
+          "value": "没有取得资格证书"
+        }
+      ],
+      "quantiles": {
+        "p10": 34374.0,
+        "p25": 42600.0,
+        "p50": 52443.0,
+        "p75": 70892.0,
+        "p90": 94039.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "xa-2025-report"
+    }
+  ]
+}

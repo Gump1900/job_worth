@@ -1,0 +1,1580 @@
+{
+  "source": {
+    "id": "cqsc-2025-report",
+    "label": "川渝地区人力资源市场工资价位(2025)",
+    "publisher": "重庆市人力资源和社会保障局(川渝联合发布)",
+    "url": "http://rlsbj.cq.gov.cn/zwxx_182/tzgg/202608/t20260828_15992326.html",
+    "published": "2026-08-28",
+    "period": "2025",
+    "caliber": "official-payroll",
+    "unit": "CNY/year",
+    "sample": "川渝地区 18 个行业门类、14247 户企业、173.69 万名职工(2025 年度调查)。",
+    "limits": "2025 年工资。**川渝联合区域口径,非四川或重庆单城分布**,用于区域内参照时需注明;企业口径含加班工资;人工成本表未导入。经 zai web-reader 渲染存档。"
+  },
+  "records": [
+    {
+      "id": "occ-1",
+      "dims": [
+        {
+          "type": "province",
+          "value": "川渝地区"
+        },
+        {
+          "type": "occupation",
+          "value": "企业单位负责人"
+        }
+      ],
+      "quantiles": {
+        "p10": 48000.0,
+        "p25": 61200.0,
+        "p50": 90819.0,
+        "p75": 144000.0,
+        "p90": 231750.0
+      },
+      "caliber": "official-payroll",
+      "period": "2025",
+      "sourceId": "cqsc-2025-report"
+    },
+    {
+      "id": "occ-2",
+      "dims": [
+        {
+          "type": "province",
+          "value": "川渝地区"
+        },
+        {
+          "type": "occupation",
+          "value": "科学研究人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 37800.0,
+        "p25": 54800.0,
+        "p50": 92544.0,
+        "p75": 140100.0,
+        "p90": 176200.0
+      },
+      "caliber": "official-payroll",
+      "period": "2025",
+      "sourceId": "cqsc-2025-report"
+    },
+    {
+      "id": "occ-3",
+      "dims": [
+        {
+          "type": "province",
+          "value": "川渝地区"
+        },
+        {
+          "type": "occupation",
+          "value": "工程技术人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 43200.0,
+        "p25": 54000.0,
+        "p50": 74000.0,
+        "p75": 107779.0,
+        "p90": 152864.0
+      },
+      "caliber": "official-payroll",
+      "period": "2025",
+      "sourceId": "cqsc-2025-report"
+    },
+    {
+      "id": "occ-4",
+      "dims": [
+        {
+          "type": "province",
+          "value": "川渝地区"
+        },
+        {
+          "type": "occupation",
+          "value": "农业技术人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 32040.0,
+        "p25": 35148.0,
+        "p50": 53897.0,
+        "p75": 75200.0,
+        "p90": 102971.0
+      },
+      "caliber": "official-payroll",
+      "period": "2025",
+      "sourceId": "cqsc-2025-report"
+    },
+    {
+      "id": "occ-5",
+      "dims": [
+        {
+          "type": "province",
+          "value": "川渝地区"
+        },
+        {
+          "type": "occupation",
+          "value": "飞机和船舶技术人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 43809.0,
+        "p25": 63520.0,
+        "p50": 104574.0,
+        "p75": 261435.0,
+        "p90": 593032.0
+      },
+      "caliber": "official-payroll",
+      "period": "2025",
+      "sourceId": "cqsc-2025-report"
+    },
+    {
+      "id": "occ-6",
+      "dims": [
+        {
+          "type": "province",
+          "value": "川渝地区"
+        },
+        {
+          "type": "occupation",
+          "value": "卫生专业技术人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 38196.0,
+        "p25": 47300.0,
+        "p50": 62424.0,
+        "p75": 89212.0,
+        "p90": 132150.0
+      },
+      "caliber": "official-payroll",
+      "period": "2025",
+      "sourceId": "cqsc-2025-report"
+    },
+    {
+      "id": "occ-7",
+      "dims": [
+        {
+          "type": "province",
+          "value": "川渝地区"
+        },
+        {
+          "type": "occupation",
+          "value": "经济和金融专业人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 43334.0,
+        "p25": 54000.0,
+        "p50": 72100.0,
+        "p75": 96000.0,
+        "p90": 144661.0
+      },
+      "caliber": "official-payroll",
+      "period": "2025",
+      "sourceId": "cqsc-2025-report"
+    },
+    {
+      "id": "occ-8",
+      "dims": [
+        {
+          "type": "province",
+          "value": "川渝地区"
+        },
+        {
+          "type": "occupation",
+          "value": "监察、法律、社会和宗教专业人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 34974.0,
+        "p25": 48360.0,
+        "p50": 69800.0,
+        "p75": 98606.0,
+        "p90": 171865.0
+      },
+      "caliber": "official-payroll",
+      "period": "2025",
+      "sourceId": "cqsc-2025-report"
+    },
+    {
+      "id": "occ-9",
+      "dims": [
+        {
+          "type": "province",
+          "value": "川渝地区"
+        },
+        {
+          "type": "occupation",
+          "value": "教学人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 34870.0,
+        "p25": 41898.0,
+        "p50": 52798.0,
+        "p75": 72130.0,
+        "p90": 105852.0
+      },
+      "caliber": "official-payroll",
+      "period": "2025",
+      "sourceId": "cqsc-2025-report"
+    },
+    {
+      "id": "occ-10",
+      "dims": [
+        {
+          "type": "province",
+          "value": "川渝地区"
+        },
+        {
+          "type": "occupation",
+          "value": "文学艺术、体育专业人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 36589.0,
+        "p25": 44189.0,
+        "p50": 58900.0,
+        "p75": 80400.0,
+        "p90": 102420.0
+      },
+      "caliber": "official-payroll",
+      "period": "2025",
+      "sourceId": "cqsc-2025-report"
+    },
+    {
+      "id": "occ-11",
+      "dims": [
+        {
+          "type": "province",
+          "value": "川渝地区"
+        },
+        {
+          "type": "occupation",
+          "value": "新闻出版、文化专业人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 44000.0,
+        "p25": 56256.0,
+        "p50": 77842.0,
+        "p75": 103310.0,
+        "p90": 139069.0
+      },
+      "caliber": "official-payroll",
+      "period": "2025",
+      "sourceId": "cqsc-2025-report"
+    },
+    {
+      "id": "occ-12",
+      "dims": [
+        {
+          "type": "province",
+          "value": "川渝地区"
+        },
+        {
+          "type": "occupation",
+          "value": "其他专业技术人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 40680.0,
+        "p25": 54316.0,
+        "p50": 67506.0,
+        "p75": 103145.0,
+        "p90": 145782.0
+      },
+      "caliber": "official-payroll",
+      "period": "2025",
+      "sourceId": "cqsc-2025-report"
+    },
+    {
+      "id": "occ-13",
+      "dims": [
+        {
+          "type": "province",
+          "value": "川渝地区"
+        },
+        {
+          "type": "occupation",
+          "value": "行政办事及辅助人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 37918.0,
+        "p25": 47201.0,
+        "p50": 60000.0,
+        "p75": 85001.0,
+        "p90": 130607.0
+      },
+      "caliber": "official-payroll",
+      "period": "2025",
+      "sourceId": "cqsc-2025-report"
+    },
+    {
+      "id": "occ-14",
+      "dims": [
+        {
+          "type": "province",
+          "value": "川渝地区"
+        },
+        {
+          "type": "occupation",
+          "value": "安全和消防及辅助人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 32615.0,
+        "p25": 39900.0,
+        "p50": 50687.0,
+        "p75": 63244.0,
+        "p90": 81039.0
+      },
+      "caliber": "official-payroll",
+      "period": "2025",
+      "sourceId": "cqsc-2025-report"
+    },
+    {
+      "id": "occ-15",
+      "dims": [
+        {
+          "type": "province",
+          "value": "川渝地区"
+        },
+        {
+          "type": "occupation",
+          "value": "仲裁、调解及相关法律事务辅助人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 35520.0,
+        "p25": 48000.0,
+        "p50": 70661.0,
+        "p75": 141782.0,
+        "p90": 346000.0
+      },
+      "caliber": "official-payroll",
+      "period": "2025",
+      "sourceId": "cqsc-2025-report"
+    },
+    {
+      "id": "occ-16",
+      "dims": [
+        {
+          "type": "province",
+          "value": "川渝地区"
+        },
+        {
+          "type": "occupation",
+          "value": "其他办事人员和有关人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 36979.0,
+        "p25": 47723.0,
+        "p50": 61944.0,
+        "p75": 91500.0,
+        "p90": 128110.0
+      },
+      "caliber": "official-payroll",
+      "period": "2025",
+      "sourceId": "cqsc-2025-report"
+    },
+    {
+      "id": "occ-17",
+      "dims": [
+        {
+          "type": "province",
+          "value": "川渝地区"
+        },
+        {
+          "type": "occupation",
+          "value": "批发与零售服务人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 35250.0,
+        "p25": 41788.0,
+        "p50": 54226.0,
+        "p75": 73738.0,
+        "p90": 106500.0
+      },
+      "caliber": "official-payroll",
+      "period": "2025",
+      "sourceId": "cqsc-2025-report"
+    },
+    {
+      "id": "occ-18",
+      "dims": [
+        {
+          "type": "province",
+          "value": "川渝地区"
+        },
+        {
+          "type": "occupation",
+          "value": "交通运输、仓储物流和邮政业服务人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 38000.0,
+        "p25": 47240.0,
+        "p50": 60000.0,
+        "p75": 81614.0,
+        "p90": 106132.0
+      },
+      "caliber": "official-payroll",
+      "period": "2025",
+      "sourceId": "cqsc-2025-report"
+    },
+    {
+      "id": "occ-19",
+      "dims": [
+        {
+          "type": "province",
+          "value": "川渝地区"
+        },
+        {
+          "type": "occupation",
+          "value": "住宿和餐饮服务人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 33144.0,
+        "p25": 37000.0,
+        "p50": 45000.0,
+        "p75": 56492.0,
+        "p90": 73303.0
+      },
+      "caliber": "official-payroll",
+      "period": "2025",
+      "sourceId": "cqsc-2025-report"
+    },
+    {
+      "id": "occ-20",
+      "dims": [
+        {
+          "type": "province",
+          "value": "川渝地区"
+        },
+        {
+          "type": "occupation",
+          "value": "信息传输、软件和信息技术服务人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 47090.0,
+        "p25": 62129.0,
+        "p50": 83302.0,
+        "p75": 115200.0,
+        "p90": 177768.0
+      },
+      "caliber": "official-payroll",
+      "period": "2025",
+      "sourceId": "cqsc-2025-report"
+    },
+    {
+      "id": "occ-21",
+      "dims": [
+        {
+          "type": "province",
+          "value": "川渝地区"
+        },
+        {
+          "type": "occupation",
+          "value": "金融服务人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 58951.0,
+        "p25": 81979.0,
+        "p50": 128049.0,
+        "p75": 169435.0,
+        "p90": 216950.0
+      },
+      "caliber": "official-payroll",
+      "period": "2025",
+      "sourceId": "cqsc-2025-report"
+    },
+    {
+      "id": "occ-22",
+      "dims": [
+        {
+          "type": "province",
+          "value": "川渝地区"
+        },
+        {
+          "type": "occupation",
+          "value": "房地产服务人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 35072.0,
+        "p25": 42000.0,
+        "p50": 52659.0,
+        "p75": 66498.0,
+        "p90": 91816.0
+      },
+      "caliber": "official-payroll",
+      "period": "2025",
+      "sourceId": "cqsc-2025-report"
+    },
+    {
+      "id": "occ-23",
+      "dims": [
+        {
+          "type": "province",
+          "value": "川渝地区"
+        },
+        {
+          "type": "occupation",
+          "value": "租赁和商务服务人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 31680.0,
+        "p25": 36589.0,
+        "p50": 47160.0,
+        "p75": 62500.0,
+        "p90": 86601.0
+      },
+      "caliber": "official-payroll",
+      "period": "2025",
+      "sourceId": "cqsc-2025-report"
+    },
+    {
+      "id": "occ-24",
+      "dims": [
+        {
+          "type": "province",
+          "value": "川渝地区"
+        },
+        {
+          "type": "occupation",
+          "value": "技术辅助服务人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 37250.0,
+        "p25": 46800.0,
+        "p50": 61478.0,
+        "p75": 82140.0,
+        "p90": 122340.0
+      },
+      "caliber": "official-payroll",
+      "period": "2025",
+      "sourceId": "cqsc-2025-report"
+    },
+    {
+      "id": "occ-25",
+      "dims": [
+        {
+          "type": "province",
+          "value": "川渝地区"
+        },
+        {
+          "type": "occupation",
+          "value": "水利、环境和公共设施管理服务人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 30240.0,
+        "p25": 34320.0,
+        "p50": 40560.0,
+        "p75": 51846.0,
+        "p90": 65151.0
+      },
+      "caliber": "official-payroll",
+      "period": "2025",
+      "sourceId": "cqsc-2025-report"
+    },
+    {
+      "id": "occ-26",
+      "dims": [
+        {
+          "type": "province",
+          "value": "川渝地区"
+        },
+        {
+          "type": "occupation",
+          "value": "居民服务人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 30240.0,
+        "p25": 35424.0,
+        "p50": 43200.0,
+        "p75": 55002.0,
+        "p90": 69808.0
+      },
+      "caliber": "official-payroll",
+      "period": "2025",
+      "sourceId": "cqsc-2025-report"
+    },
+    {
+      "id": "occ-27",
+      "dims": [
+        {
+          "type": "province",
+          "value": "川渝地区"
+        },
+        {
+          "type": "occupation",
+          "value": "电力、燃气及水供应服务人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 45600.0,
+        "p25": 61200.0,
+        "p50": 85358.0,
+        "p75": 114931.0,
+        "p90": 147527.0
+      },
+      "caliber": "official-payroll",
+      "period": "2025",
+      "sourceId": "cqsc-2025-report"
+    },
+    {
+      "id": "occ-28",
+      "dims": [
+        {
+          "type": "province",
+          "value": "川渝地区"
+        },
+        {
+          "type": "occupation",
+          "value": "修理及制作服务人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 39200.0,
+        "p25": 50000.0,
+        "p50": 63000.0,
+        "p75": 84575.0,
+        "p90": 107082.0
+      },
+      "caliber": "official-payroll",
+      "period": "2025",
+      "sourceId": "cqsc-2025-report"
+    },
+    {
+      "id": "occ-29",
+      "dims": [
+        {
+          "type": "province",
+          "value": "川渝地区"
+        },
+        {
+          "type": "occupation",
+          "value": "文化和教育服务人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 35060.0,
+        "p25": 43104.0,
+        "p50": 55800.0,
+        "p75": 77880.0,
+        "p90": 96574.0
+      },
+      "caliber": "official-payroll",
+      "period": "2025",
+      "sourceId": "cqsc-2025-report"
+    },
+    {
+      "id": "occ-30",
+      "dims": [
+        {
+          "type": "province",
+          "value": "川渝地区"
+        },
+        {
+          "type": "occupation",
+          "value": "健康、体育和休闲服务人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 33000.0,
+        "p25": 39966.0,
+        "p50": 48200.0,
+        "p75": 59160.0,
+        "p90": 78827.0
+      },
+      "caliber": "official-payroll",
+      "period": "2025",
+      "sourceId": "cqsc-2025-report"
+    },
+    {
+      "id": "occ-31",
+      "dims": [
+        {
+          "type": "province",
+          "value": "川渝地区"
+        },
+        {
+          "type": "occupation",
+          "value": "其他社会生产服务和生活服务人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 28368.0,
+        "p25": 36720.0,
+        "p50": 48002.0,
+        "p75": 56604.0,
+        "p90": 81888.0
+      },
+      "caliber": "official-payroll",
+      "period": "2025",
+      "sourceId": "cqsc-2025-report"
+    },
+    {
+      "id": "occ-32",
+      "dims": [
+        {
+          "type": "province",
+          "value": "川渝地区"
+        },
+        {
+          "type": "occupation",
+          "value": "农业生产人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 30216.0,
+        "p25": 33120.0,
+        "p50": 38706.0,
+        "p75": 48000.0,
+        "p90": 56898.0
+      },
+      "caliber": "official-payroll",
+      "period": "2025",
+      "sourceId": "cqsc-2025-report"
+    },
+    {
+      "id": "occ-33",
+      "dims": [
+        {
+          "type": "province",
+          "value": "川渝地区"
+        },
+        {
+          "type": "occupation",
+          "value": "林业生产人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 33800.0,
+        "p25": 42733.0,
+        "p50": 69463.0,
+        "p75": 100386.0,
+        "p90": 114588.0
+      },
+      "caliber": "official-payroll",
+      "period": "2025",
+      "sourceId": "cqsc-2025-report"
+    },
+    {
+      "id": "occ-34",
+      "dims": [
+        {
+          "type": "province",
+          "value": "川渝地区"
+        },
+        {
+          "type": "occupation",
+          "value": "畜牧业生产人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 34851.0,
+        "p25": 45479.0,
+        "p50": 57600.0,
+        "p75": 79524.0,
+        "p90": 100800.0
+      },
+      "caliber": "official-payroll",
+      "period": "2025",
+      "sourceId": "cqsc-2025-report"
+    },
+    {
+      "id": "occ-35",
+      "dims": [
+        {
+          "type": "province",
+          "value": "川渝地区"
+        },
+        {
+          "type": "occupation",
+          "value": "渔业生产人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 35893.0,
+        "p25": 39133.0,
+        "p50": 49200.0,
+        "p75": 67200.0,
+        "p90": 81671.0
+      },
+      "caliber": "official-payroll",
+      "period": "2025",
+      "sourceId": "cqsc-2025-report"
+    },
+    {
+      "id": "occ-36",
+      "dims": [
+        {
+          "type": "province",
+          "value": "川渝地区"
+        },
+        {
+          "type": "occupation",
+          "value": "农、林、牧、渔业生产辅助人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 29520.0,
+        "p25": 37418.0,
+        "p50": 59200.0,
+        "p75": 117666.0,
+        "p90": 142205.0
+      },
+      "caliber": "official-payroll",
+      "period": "2025",
+      "sourceId": "cqsc-2025-report"
+    },
+    {
+      "id": "occ-37",
+      "dims": [
+        {
+          "type": "province",
+          "value": "川渝地区"
+        },
+        {
+          "type": "occupation",
+          "value": "其他农、林、牧、渔业生产及辅助人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 29141.0,
+        "p25": 32165.0,
+        "p50": 42600.0,
+        "p75": 57600.0,
+        "p90": 64800.0
+      },
+      "caliber": "official-payroll",
+      "period": "2025",
+      "sourceId": "cqsc-2025-report"
+    },
+    {
+      "id": "occ-38",
+      "dims": [
+        {
+          "type": "province",
+          "value": "川渝地区"
+        },
+        {
+          "type": "occupation",
+          "value": "农副产品加工人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 33343.0,
+        "p25": 39734.0,
+        "p50": 50550.0,
+        "p75": 62088.0,
+        "p90": 79232.0
+      },
+      "caliber": "official-payroll",
+      "period": "2025",
+      "sourceId": "cqsc-2025-report"
+    },
+    {
+      "id": "occ-39",
+      "dims": [
+        {
+          "type": "province",
+          "value": "川渝地区"
+        },
+        {
+          "type": "occupation",
+          "value": "食品、饮料生产加工人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 35274.0,
+        "p25": 43200.0,
+        "p50": 57082.0,
+        "p75": 76380.0,
+        "p90": 115159.0
+      },
+      "caliber": "official-payroll",
+      "period": "2025",
+      "sourceId": "cqsc-2025-report"
+    },
+    {
+      "id": "occ-40",
+      "dims": [
+        {
+          "type": "province",
+          "value": "川渝地区"
+        },
+        {
+          "type": "occupation",
+          "value": "纺织、针织、印染人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 36000.0,
+        "p25": 42000.0,
+        "p50": 48751.0,
+        "p75": 58500.0,
+        "p90": 71992.0
+      },
+      "caliber": "official-payroll",
+      "period": "2025",
+      "sourceId": "cqsc-2025-report"
+    },
+    {
+      "id": "occ-41",
+      "dims": [
+        {
+          "type": "province",
+          "value": "川渝地区"
+        },
+        {
+          "type": "occupation",
+          "value": "纺织品、服装和皮革、毛皮制品加工制作人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 33486.0,
+        "p25": 37910.0,
+        "p50": 45800.0,
+        "p75": 55244.0,
+        "p90": 69757.0
+      },
+      "caliber": "official-payroll",
+      "period": "2025",
+      "sourceId": "cqsc-2025-report"
+    },
+    {
+      "id": "occ-42",
+      "dims": [
+        {
+          "type": "province",
+          "value": "川渝地区"
+        },
+        {
+          "type": "occupation",
+          "value": "木材加工、家具与木制品制作人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 34378.0,
+        "p25": 41436.0,
+        "p50": 51662.0,
+        "p75": 63619.0,
+        "p90": 81272.0
+      },
+      "caliber": "official-payroll",
+      "period": "2025",
+      "sourceId": "cqsc-2025-report"
+    },
+    {
+      "id": "occ-43",
+      "dims": [
+        {
+          "type": "province",
+          "value": "川渝地区"
+        },
+        {
+          "type": "occupation",
+          "value": "纸及纸制品生产加工人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 34862.0,
+        "p25": 44745.0,
+        "p50": 56644.0,
+        "p75": 70596.0,
+        "p90": 87519.0
+      },
+      "caliber": "official-payroll",
+      "period": "2025",
+      "sourceId": "cqsc-2025-report"
+    },
+    {
+      "id": "occ-44",
+      "dims": [
+        {
+          "type": "province",
+          "value": "川渝地区"
+        },
+        {
+          "type": "occupation",
+          "value": "印刷和记录媒介复制人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 36113.0,
+        "p25": 42388.0,
+        "p50": 53408.0,
+        "p75": 72841.0,
+        "p90": 98716.0
+      },
+      "caliber": "official-payroll",
+      "period": "2025",
+      "sourceId": "cqsc-2025-report"
+    },
+    {
+      "id": "occ-45",
+      "dims": [
+        {
+          "type": "province",
+          "value": "川渝地区"
+        },
+        {
+          "type": "occupation",
+          "value": "文教、工美、体育和娱乐用品制造人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 29640.0,
+        "p25": 31200.0,
+        "p50": 32400.0,
+        "p75": 46400.0,
+        "p90": 92160.0
+      },
+      "caliber": "official-payroll",
+      "period": "2025",
+      "sourceId": "cqsc-2025-report"
+    },
+    {
+      "id": "occ-46",
+      "dims": [
+        {
+          "type": "province",
+          "value": "川渝地区"
+        },
+        {
+          "type": "occupation",
+          "value": "石油加工和炼焦、煤化工生产人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 59427.0,
+        "p25": 78123.0,
+        "p50": 122108.0,
+        "p75": 197354.0,
+        "p90": 292736.0
+      },
+      "caliber": "official-payroll",
+      "period": "2025",
+      "sourceId": "cqsc-2025-report"
+    },
+    {
+      "id": "occ-47",
+      "dims": [
+        {
+          "type": "province",
+          "value": "川渝地区"
+        },
+        {
+          "type": "occupation",
+          "value": "化学原料和化学制品制造人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 43011.0,
+        "p25": 52362.0,
+        "p50": 63857.0,
+        "p75": 90678.0,
+        "p90": 117149.0
+      },
+      "caliber": "official-payroll",
+      "period": "2025",
+      "sourceId": "cqsc-2025-report"
+    },
+    {
+      "id": "occ-48",
+      "dims": [
+        {
+          "type": "province",
+          "value": "川渝地区"
+        },
+        {
+          "type": "occupation",
+          "value": "医药制造人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 34680.0,
+        "p25": 46716.0,
+        "p50": 57342.0,
+        "p75": 70232.0,
+        "p90": 91701.0
+      },
+      "caliber": "official-payroll",
+      "period": "2025",
+      "sourceId": "cqsc-2025-report"
+    },
+    {
+      "id": "occ-49",
+      "dims": [
+        {
+          "type": "province",
+          "value": "川渝地区"
+        },
+        {
+          "type": "occupation",
+          "value": "化学纤维制造人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 46800.0,
+        "p25": 51292.0,
+        "p50": 55443.0,
+        "p75": 69572.0,
+        "p90": 99603.0
+      },
+      "caliber": "official-payroll",
+      "period": "2025",
+      "sourceId": "cqsc-2025-report"
+    },
+    {
+      "id": "occ-50",
+      "dims": [
+        {
+          "type": "province",
+          "value": "川渝地区"
+        },
+        {
+          "type": "occupation",
+          "value": "橡胶和塑料制品制造人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 38772.0,
+        "p25": 45682.0,
+        "p50": 58560.0,
+        "p75": 71822.0,
+        "p90": 91135.0
+      },
+      "caliber": "official-payroll",
+      "period": "2025",
+      "sourceId": "cqsc-2025-report"
+    },
+    {
+      "id": "occ-51",
+      "dims": [
+        {
+          "type": "province",
+          "value": "川渝地区"
+        },
+        {
+          "type": "occupation",
+          "value": "非金属矿物制品制造人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 35143.0,
+        "p25": 42783.0,
+        "p50": 53120.0,
+        "p75": 69490.0,
+        "p90": 90430.0
+      },
+      "caliber": "official-payroll",
+      "period": "2025",
+      "sourceId": "cqsc-2025-report"
+    },
+    {
+      "id": "occ-52",
+      "dims": [
+        {
+          "type": "province",
+          "value": "川渝地区"
+        },
+        {
+          "type": "occupation",
+          "value": "采矿人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 42000.0,
+        "p25": 53540.0,
+        "p50": 70228.0,
+        "p75": 98521.0,
+        "p90": 136901.0
+      },
+      "caliber": "official-payroll",
+      "period": "2025",
+      "sourceId": "cqsc-2025-report"
+    },
+    {
+      "id": "occ-53",
+      "dims": [
+        {
+          "type": "province",
+          "value": "川渝地区"
+        },
+        {
+          "type": "occupation",
+          "value": "金属冶炼和压延加工人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 44921.0,
+        "p25": 54132.0,
+        "p50": 71374.0,
+        "p75": 93812.0,
+        "p90": 119138.0
+      },
+      "caliber": "official-payroll",
+      "period": "2025",
+      "sourceId": "cqsc-2025-report"
+    },
+    {
+      "id": "occ-54",
+      "dims": [
+        {
+          "type": "province",
+          "value": "川渝地区"
+        },
+        {
+          "type": "occupation",
+          "value": "机械制造基础加工人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 42000.0,
+        "p25": 51837.0,
+        "p50": 67600.0,
+        "p75": 87734.0,
+        "p90": 130607.0
+      },
+      "caliber": "official-payroll",
+      "period": "2025",
+      "sourceId": "cqsc-2025-report"
+    },
+    {
+      "id": "occ-55",
+      "dims": [
+        {
+          "type": "province",
+          "value": "川渝地区"
+        },
+        {
+          "type": "occupation",
+          "value": "金属制品制造人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 40628.0,
+        "p25": 48000.0,
+        "p50": 58013.0,
+        "p75": 77046.0,
+        "p90": 90685.0
+      },
+      "caliber": "official-payroll",
+      "period": "2025",
+      "sourceId": "cqsc-2025-report"
+    },
+    {
+      "id": "occ-56",
+      "dims": [
+        {
+          "type": "province",
+          "value": "川渝地区"
+        },
+        {
+          "type": "occupation",
+          "value": "通用设备制造人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 39779.0,
+        "p25": 48936.0,
+        "p50": 62925.0,
+        "p75": 85652.0,
+        "p90": 110596.0
+      },
+      "caliber": "official-payroll",
+      "period": "2025",
+      "sourceId": "cqsc-2025-report"
+    },
+    {
+      "id": "occ-57",
+      "dims": [
+        {
+          "type": "province",
+          "value": "川渝地区"
+        },
+        {
+          "type": "occupation",
+          "value": "专用设备制造人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 44350.0,
+        "p25": 53917.0,
+        "p50": 65933.0,
+        "p75": 83979.0,
+        "p90": 103530.0
+      },
+      "caliber": "official-payroll",
+      "period": "2025",
+      "sourceId": "cqsc-2025-report"
+    },
+    {
+      "id": "occ-58",
+      "dims": [
+        {
+          "type": "province",
+          "value": "川渝地区"
+        },
+        {
+          "type": "occupation",
+          "value": "汽车制造人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 40500.0,
+        "p25": 52795.0,
+        "p50": 69467.0,
+        "p75": 87361.0,
+        "p90": 113338.0
+      },
+      "caliber": "official-payroll",
+      "period": "2025",
+      "sourceId": "cqsc-2025-report"
+    },
+    {
+      "id": "occ-59",
+      "dims": [
+        {
+          "type": "province",
+          "value": "川渝地区"
+        },
+        {
+          "type": "occupation",
+          "value": "铁路、船舶、航空设备制造人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 33656.0,
+        "p25": 38801.0,
+        "p50": 56656.0,
+        "p75": 79200.0,
+        "p90": 90571.0
+      },
+      "caliber": "official-payroll",
+      "period": "2025",
+      "sourceId": "cqsc-2025-report"
+    },
+    {
+      "id": "occ-60",
+      "dims": [
+        {
+          "type": "province",
+          "value": "川渝地区"
+        },
+        {
+          "type": "occupation",
+          "value": "电气机械和器材制造人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 38600.0,
+        "p25": 47285.0,
+        "p50": 59087.0,
+        "p75": 78645.0,
+        "p90": 93361.0
+      },
+      "caliber": "official-payroll",
+      "period": "2025",
+      "sourceId": "cqsc-2025-report"
+    },
+    {
+      "id": "occ-61",
+      "dims": [
+        {
+          "type": "province",
+          "value": "川渝地区"
+        },
+        {
+          "type": "occupation",
+          "value": "计算机、通信和其他电子设备制造人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 40055.0,
+        "p25": 48572.0,
+        "p50": 60638.0,
+        "p75": 78800.0,
+        "p90": 122003.0
+      },
+      "caliber": "official-payroll",
+      "period": "2025",
+      "sourceId": "cqsc-2025-report"
+    },
+    {
+      "id": "occ-62",
+      "dims": [
+        {
+          "type": "province",
+          "value": "川渝地区"
+        },
+        {
+          "type": "occupation",
+          "value": "仪器仪表制造人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 37774.0,
+        "p25": 47700.0,
+        "p50": 58000.0,
+        "p75": 77428.0,
+        "p90": 98598.0
+      },
+      "caliber": "official-payroll",
+      "period": "2025",
+      "sourceId": "cqsc-2025-report"
+    },
+    {
+      "id": "occ-63",
+      "dims": [
+        {
+          "type": "province",
+          "value": "川渝地区"
+        },
+        {
+          "type": "occupation",
+          "value": "再生资源综合利用人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 34705.0,
+        "p25": 41646.0,
+        "p50": 61253.0,
+        "p75": 78128.0,
+        "p90": 87128.0
+      },
+      "caliber": "official-payroll",
+      "period": "2025",
+      "sourceId": "cqsc-2025-report"
+    },
+    {
+      "id": "occ-64",
+      "dims": [
+        {
+          "type": "province",
+          "value": "川渝地区"
+        },
+        {
+          "type": "occupation",
+          "value": "电力、热力、气体、水生产和输配人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 45000.0,
+        "p25": 52848.0,
+        "p50": 73000.0,
+        "p75": 116580.0,
+        "p90": 164758.0
+      },
+      "caliber": "official-payroll",
+      "period": "2025",
+      "sourceId": "cqsc-2025-report"
+    },
+    {
+      "id": "occ-65",
+      "dims": [
+        {
+          "type": "province",
+          "value": "川渝地区"
+        },
+        {
+          "type": "occupation",
+          "value": "建筑施工人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 40200.0,
+        "p25": 48000.0,
+        "p50": 59900.0,
+        "p75": 80000.0,
+        "p90": 108000.0
+      },
+      "caliber": "official-payroll",
+      "period": "2025",
+      "sourceId": "cqsc-2025-report"
+    },
+    {
+      "id": "occ-66",
+      "dims": [
+        {
+          "type": "province",
+          "value": "川渝地区"
+        },
+        {
+          "type": "occupation",
+          "value": "运输设备和通用工程机械操作人员及有关人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 41760.0,
+        "p25": 50332.0,
+        "p50": 62200.0,
+        "p75": 80679.0,
+        "p90": 103968.0
+      },
+      "caliber": "official-payroll",
+      "period": "2025",
+      "sourceId": "cqsc-2025-report"
+    },
+    {
+      "id": "occ-67",
+      "dims": [
+        {
+          "type": "province",
+          "value": "川渝地区"
+        },
+        {
+          "type": "occupation",
+          "value": "生产辅助人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 36260.0,
+        "p25": 44900.0,
+        "p50": 65880.0,
+        "p75": 95906.0,
+        "p90": 134448.0
+      },
+      "caliber": "official-payroll",
+      "period": "2025",
+      "sourceId": "cqsc-2025-report"
+    },
+    {
+      "id": "occ-68",
+      "dims": [
+        {
+          "type": "province",
+          "value": "川渝地区"
+        },
+        {
+          "type": "occupation",
+          "value": "其他生产制造及有关人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 37819.0,
+        "p25": 45958.0,
+        "p50": 65880.0,
+        "p75": 95906.0,
+        "p90": 134448.0
+      },
+      "caliber": "official-payroll",
+      "period": "2025",
+      "sourceId": "cqsc-2025-report"
+    }
+  ]
+}

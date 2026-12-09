@@ -1,0 +1,453 @@
+{
+  "source": {
+    "id": "cq-2024-report",
+    "label": "重庆市人力资源市场工资价位(2024)",
+    "publisher": "重庆市人力资源和社会保障局",
+    "url": "http://rlsbj.cq.gov.cn/zwxx_182/tzgg/202508/t20250801_14865923.html",
+    "published": "2025-08-01",
+    "period": "2024",
+    "caliber": "official-payroll",
+    "unit": "CNY/year",
+    "sample": "18 个行业门类、5731 户企业、60.37 万名职工(2024 年度调查)。",
+    "limits": "2024 年工资。企业口径含加班工资;人工成本表未导入;单元格样本量未披露。经 zai web-reader 渲染存档(直链对当前网络不可达)。"
+  },
+  "records": [
+    {
+      "id": "cq-ind-1",
+      "dims": [
+        {
+          "type": "city",
+          "value": "重庆"
+        },
+        {
+          "type": "industry",
+          "value": "全行业"
+        }
+      ],
+      "quantiles": {
+        "p10": 40742.0,
+        "p25": 48579.0,
+        "p50": 62308.0,
+        "p75": 88168.0,
+        "p90": 131637.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "cq-2024-report"
+    },
+    {
+      "id": "cq-ind-2",
+      "dims": [
+        {
+          "type": "city",
+          "value": "重庆"
+        },
+        {
+          "type": "industry",
+          "value": "农、林、牧、渔业"
+        }
+      ],
+      "quantiles": {
+        "p10": 37034.0,
+        "p25": 43066.0,
+        "p50": 52300.0,
+        "p75": 66000.0,
+        "p90": 90639.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "cq-2024-report"
+    },
+    {
+      "id": "cq-ind-3",
+      "dims": [
+        {
+          "type": "city",
+          "value": "重庆"
+        },
+        {
+          "type": "industry",
+          "value": "采矿业"
+        }
+      ],
+      "quantiles": {
+        "p10": 42000.0,
+        "p25": 49148.0,
+        "p50": 65800.0,
+        "p75": 95290.0,
+        "p90": 146594.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "cq-2024-report"
+    },
+    {
+      "id": "cq-ind-4",
+      "dims": [
+        {
+          "type": "city",
+          "value": "重庆"
+        },
+        {
+          "type": "industry",
+          "value": "制造业"
+        }
+      ],
+      "quantiles": {
+        "p10": 40827.0,
+        "p25": 49200.0,
+        "p50": 63146.0,
+        "p75": 88018.0,
+        "p90": 127237.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "cq-2024-report"
+    },
+    {
+      "id": "cq-ind-5",
+      "dims": [
+        {
+          "type": "city",
+          "value": "重庆"
+        },
+        {
+          "type": "industry",
+          "value": "电力、热力、燃气及水生产和供应业"
+        }
+      ],
+      "quantiles": {
+        "p10": 46701.0,
+        "p25": 61760.0,
+        "p50": 92925.0,
+        "p75": 133458.0,
+        "p90": 180105.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "cq-2024-report"
+    },
+    {
+      "id": "cq-ind-6",
+      "dims": [
+        {
+          "type": "city",
+          "value": "重庆"
+        },
+        {
+          "type": "industry",
+          "value": "建筑业"
+        }
+      ],
+      "quantiles": {
+        "p10": 42637.0,
+        "p25": 50800.0,
+        "p50": 64476.0,
+        "p75": 89604.0,
+        "p90": 127273.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "cq-2024-report"
+    },
+    {
+      "id": "cq-ind-7",
+      "dims": [
+        {
+          "type": "city",
+          "value": "重庆"
+        },
+        {
+          "type": "industry",
+          "value": "批发和零售业"
+        }
+      ],
+      "quantiles": {
+        "p10": 40671.0,
+        "p25": 48000.0,
+        "p50": 61400.0,
+        "p75": 85676.0,
+        "p90": 133400.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "cq-2024-report"
+    },
+    {
+      "id": "cq-ind-8",
+      "dims": [
+        {
+          "type": "city",
+          "value": "重庆"
+        },
+        {
+          "type": "industry",
+          "value": "交通运输、仓储和邮政业"
+        }
+      ],
+      "quantiles": {
+        "p10": 43140.0,
+        "p25": 52412.0,
+        "p50": 67440.0,
+        "p75": 92107.0,
+        "p90": 126670.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "cq-2024-report"
+    },
+    {
+      "id": "cq-ind-9",
+      "dims": [
+        {
+          "type": "city",
+          "value": "重庆"
+        },
+        {
+          "type": "industry",
+          "value": "住宿和餐饮业"
+        }
+      ],
+      "quantiles": {
+        "p10": 37752.0,
+        "p25": 42370.0,
+        "p50": 51600.0,
+        "p75": 67533.0,
+        "p90": 93600.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "cq-2024-report"
+    },
+    {
+      "id": "cq-ind-10",
+      "dims": [
+        {
+          "type": "city",
+          "value": "重庆"
+        },
+        {
+          "type": "industry",
+          "value": "信息传输、软件和信息技术服务业"
+        }
+      ],
+      "quantiles": {
+        "p10": 43698.0,
+        "p25": 52400.0,
+        "p50": 67400.0,
+        "p75": 94430.0,
+        "p90": 142513.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "cq-2024-report"
+    },
+    {
+      "id": "cq-ind-11",
+      "dims": [
+        {
+          "type": "city",
+          "value": "重庆"
+        },
+        {
+          "type": "industry",
+          "value": "金融业"
+        }
+      ],
+      "quantiles": {
+        "p10": 64150.0,
+        "p25": 92204.0,
+        "p50": 136465.0,
+        "p75": 194318.0,
+        "p90": 279876.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "cq-2024-report"
+    },
+    {
+      "id": "cq-ind-12",
+      "dims": [
+        {
+          "type": "city",
+          "value": "重庆"
+        },
+        {
+          "type": "industry",
+          "value": "房地产业"
+        }
+      ],
+      "quantiles": {
+        "p10": 37400.0,
+        "p25": 43544.0,
+        "p50": 56077.0,
+        "p75": 80508.0,
+        "p90": 123000.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "cq-2024-report"
+    },
+    {
+      "id": "cq-ind-13",
+      "dims": [
+        {
+          "type": "city",
+          "value": "重庆"
+        },
+        {
+          "type": "industry",
+          "value": "租赁和商务服务业"
+        }
+      ],
+      "quantiles": {
+        "p10": 40236.0,
+        "p25": 48000.0,
+        "p50": 60458.0,
+        "p75": 84000.0,
+        "p90": 120876.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "cq-2024-report"
+    },
+    {
+      "id": "cq-ind-14",
+      "dims": [
+        {
+          "type": "city",
+          "value": "重庆"
+        },
+        {
+          "type": "industry",
+          "value": "科学研究和技术服务业"
+        }
+      ],
+      "quantiles": {
+        "p10": 44577.0,
+        "p25": 53000.0,
+        "p50": 70252.0,
+        "p75": 102915.0,
+        "p90": 157600.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "cq-2024-report"
+    },
+    {
+      "id": "cq-ind-15",
+      "dims": [
+        {
+          "type": "city",
+          "value": "重庆"
+        },
+        {
+          "type": "industry",
+          "value": "水利环境和公共设施管理业"
+        }
+      ],
+      "quantiles": {
+        "p10": 40470.0,
+        "p25": 49435.0,
+        "p50": 64898.0,
+        "p75": 94786.0,
+        "p90": 142000.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "cq-2024-report"
+    },
+    {
+      "id": "cq-ind-16",
+      "dims": [
+        {
+          "type": "city",
+          "value": "重庆"
+        },
+        {
+          "type": "industry",
+          "value": "居民服务、修理和其他服务业"
+        }
+      ],
+      "quantiles": {
+        "p10": 36830.0,
+        "p25": 42200.0,
+        "p50": 52659.0,
+        "p75": 67139.0,
+        "p90": 90020.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "cq-2024-report"
+    },
+    {
+      "id": "cq-ind-17",
+      "dims": [
+        {
+          "type": "city",
+          "value": "重庆"
+        },
+        {
+          "type": "industry",
+          "value": "教育"
+        }
+      ],
+      "quantiles": {
+        "p10": 39600.0,
+        "p25": 46061.0,
+        "p50": 56501.0,
+        "p75": 77507.0,
+        "p90": 118600.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "cq-2024-report"
+    },
+    {
+      "id": "cq-ind-18",
+      "dims": [
+        {
+          "type": "city",
+          "value": "重庆"
+        },
+        {
+          "type": "industry",
+          "value": "卫生和社会工作"
+        }
+      ],
+      "quantiles": {
+        "p10": 41658.0,
+        "p25": 49329.0,
+        "p50": 64281.0,
+        "p75": 93000.0,
+        "p90": 141519.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "cq-2024-report"
+    },
+    {
+      "id": "cq-ind-19",
+      "dims": [
+        {
+          "type": "city",
+          "value": "重庆"
+        },
+        {
+          "type": "industry",
+          "value": "文化、体育和娱乐业"
+        }
+      ],
+      "quantiles": {
+        "p10": 39892.0,
+        "p25": 47000.0,
+        "p50": 58734.0,
+        "p75": 74657.0,
+        "p90": 101250.0
+      },
+      "caliber": "official-payroll",
+      "period": "2024",
+      "sourceId": "cq-2024-report"
+    }
+  ]
+}

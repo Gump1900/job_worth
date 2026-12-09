@@ -1,0 +1,132 @@
+{
+  "source": {
+    "id": "hz-2023-report",
+    "label": "杭州市企业从业人员工资价位(2022)",
+    "publisher": "杭州市人力资源和社会保障局",
+    "url": "https://rsj.hangzhou.gov.cn/",
+    "attachment": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3095/site/attach/0/cdc97ab7d30243db95368bb1c34b4cf3.pdf",
+    "published": "2023-08",
+    "period": "2022",
+    "caliber": "official-payroll",
+    "unit": "CNY/year",
+    "sample": "杭州市企业薪酬调查(2022 年度)。",
+    "limits": "2022 年工资(2023-08 发布)。企业口径含加班工资,不含机关事业单位与自雇;本文档为 Exa 文本提取(直链对当前网络不可达),二进制指纹待网络恢复后补。"
+  },
+  "records": [
+    {
+      "id": "hz-edu-1",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "education",
+          "value": "研究生（含博士、硕士）"
+        }
+      ],
+      "quantiles": {
+        "p10": 105401.0,
+        "p25": 169714.0,
+        "p50": 260006.0,
+        "p75": 397800.0,
+        "p90": 635017.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-edu-2",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "education",
+          "value": "大学本科"
+        }
+      ],
+      "quantiles": {
+        "p10": 64199.0,
+        "p25": 97715.0,
+        "p50": 162899.0,
+        "p75": 264000.0,
+        "p90": 408604.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-edu-3",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "education",
+          "value": "大学专科"
+        }
+      ],
+      "quantiles": {
+        "p10": 48189.0,
+        "p25": 63700.0,
+        "p50": 89508.0,
+        "p75": 131121.0,
+        "p90": 202980.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-edu-4",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "education",
+          "value": "高中、中专或技校"
+        }
+      ],
+      "quantiles": {
+        "p10": 45000.0,
+        "p25": 57639.0,
+        "p50": 76608.0,
+        "p75": 101852.0,
+        "p90": 130066.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-edu-5",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "education",
+          "value": "初中及以下"
+        }
+      ],
+      "quantiles": {
+        "p10": 39240.0,
+        "p25": 51489.0,
+        "p50": 68338.0,
+        "p75": 87895.0,
+        "p90": 111028.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    }
+  ]
+}

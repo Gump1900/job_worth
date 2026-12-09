@@ -1,0 +1,17 @@
+{
+  "city": "national",
+  "role": "pm",
+  "sources": [
+    {
+      "id": "prior-national-fallback",
+      "layer": "L0",
+      "caliber": "placeholder",
+      "sampled": "2026-10",
+      "p50": 200000,
+      "p90": 360000,
+      "note": "全国兜底,仅防崩,正式数据待编制(spec §11.4 一次性人工阶段)",
+      "url": "docs/superpowers/specs/2026-10-25-job-worth-design.md#11.4"
+    }
+  ],
+  "exp_multipliers": { "0-3y": 0.8, "3-5y": 0.9, "5-10y": 1.0, "10y+": 1.1 }
+}

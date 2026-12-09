@@ -1,0 +1,154 @@
+{
+  "source": {
+    "id": "cqsc-2025-report",
+    "label": "川渝地区人力资源市场工资价位(2025)",
+    "publisher": "重庆市人力资源和社会保障局(川渝联合发布)",
+    "url": "http://rlsbj.cq.gov.cn/zwxx_182/tzgg/202608/t20260828_15992326.html",
+    "published": "2026-08-28",
+    "period": "2025",
+    "caliber": "official-payroll",
+    "unit": "CNY/year",
+    "sample": "川渝地区 18 个行业门类、14247 户企业、173.69 万名职工(2025 年度调查)。",
+    "limits": "2025 年工资。**川渝联合区域口径,非四川或重庆单城分布**,用于区域内参照时需注明;企业口径含加班工资;人工成本表未导入。经 zai web-reader 渲染存档。"
+  },
+  "records": [
+    {
+      "id": "edu-1",
+      "dims": [
+        {
+          "type": "province",
+          "value": "川渝地区"
+        },
+        {
+          "type": "education",
+          "value": "博士研究生及以上"
+        }
+      ],
+      "quantiles": {
+        "p10": 99322.0,
+        "p25": 121935.0,
+        "p50": 162000.0,
+        "p75": 253229.0,
+        "p90": 335680.0
+      },
+      "caliber": "official-payroll",
+      "period": "2025",
+      "sourceId": "cqsc-2025-report"
+    },
+    {
+      "id": "edu-2",
+      "dims": [
+        {
+          "type": "province",
+          "value": "川渝地区"
+        },
+        {
+          "type": "education",
+          "value": "硕士研究生"
+        }
+      ],
+      "quantiles": {
+        "p10": 60300.0,
+        "p25": 81664.0,
+        "p50": 130696.0,
+        "p75": 212424.0,
+        "p90": 339181.0
+      },
+      "caliber": "official-payroll",
+      "period": "2025",
+      "sourceId": "cqsc-2025-report"
+    },
+    {
+      "id": "edu-3",
+      "dims": [
+        {
+          "type": "province",
+          "value": "川渝地区"
+        },
+        {
+          "type": "education",
+          "value": "大学本科"
+        }
+      ],
+      "quantiles": {
+        "p10": 49000.0,
+        "p25": 63246.0,
+        "p50": 90952.0,
+        "p75": 137159.0,
+        "p90": 206783.0
+      },
+      "caliber": "official-payroll",
+      "period": "2025",
+      "sourceId": "cqsc-2025-report"
+    },
+    {
+      "id": "edu-4",
+      "dims": [
+        {
+          "type": "province",
+          "value": "川渝地区"
+        },
+        {
+          "type": "education",
+          "value": "大学专科（高职、大专、高技）"
+        }
+      ],
+      "quantiles": {
+        "p10": 41100.0,
+        "p25": 50254.0,
+        "p50": 66819.0,
+        "p75": 94780.0,
+        "p90": 134333.0
+      },
+      "caliber": "official-payroll",
+      "period": "2025",
+      "sourceId": "cqsc-2025-report"
+    },
+    {
+      "id": "edu-5",
+      "dims": [
+        {
+          "type": "province",
+          "value": "川渝地区"
+        },
+        {
+          "type": "education",
+          "value": "高中、中专或技校"
+        }
+      ],
+      "quantiles": {
+        "p10": 36173.0,
+        "p25": 44704.0,
+        "p50": 56979.0,
+        "p75": 75600.0,
+        "p90": 101705.0
+      },
+      "caliber": "official-payroll",
+      "period": "2025",
+      "sourceId": "cqsc-2025-report"
+    },
+    {
+      "id": "edu-6",
+      "dims": [
+        {
+          "type": "province",
+          "value": "川渝地区"
+        },
+        {
+          "type": "education",
+          "value": "初中及以下"
+        }
+      ],
+      "quantiles": {
+        "p10": 33552.0,
+        "p25": 39285.0,
+        "p50": 50144.0,
+        "p75": 65284.0,
+        "p90": 86688.0
+      },
+      "caliber": "official-payroll",
+      "period": "2025",
+      "sourceId": "cqsc-2025-report"
+    }
+  ]
+}

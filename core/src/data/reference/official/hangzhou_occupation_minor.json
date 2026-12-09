@@ -1,0 +1,6871 @@
+{
+  "source": {
+    "id": "hz-2023-report",
+    "label": "杭州市企业从业人员工资价位(2022)",
+    "publisher": "杭州市人力资源和社会保障局",
+    "url": "https://rsj.hangzhou.gov.cn/",
+    "attachment": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3095/site/attach/0/cdc97ab7d30243db95368bb1c34b4cf3.pdf",
+    "published": "2023-08",
+    "period": "2022",
+    "caliber": "official-payroll",
+    "unit": "CNY/year",
+    "sample": "杭州市企业薪酬调查(2022 年度)。",
+    "limits": "2022 年工资(2023-08 发布)。企业口径含加班工资,不含机关事业单位与自雇;本文档为 Exa 文本提取(直链对当前网络不可达),二进制指纹待网络恢复后补。"
+  },
+  "records": [
+    {
+      "id": "hz-min-1",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "农业科学研究人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 74271.0,
+        "p25": 83478.0,
+        "p50": 100234.0,
+        "p75": 146445.0,
+        "p90": 190048.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-2",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "医学研究人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 82124.0,
+        "p25": 112524.0,
+        "p50": 146162.0,
+        "p75": 225287.0,
+        "p90": 276492.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-3",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "管理学研究人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 54400.0,
+        "p25": 90000.0,
+        "p50": 118075.0,
+        "p75": 179693.0,
+        "p90": 286396.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-4",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "地质勘探工程技术人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 45054.0,
+        "p25": 51721.0,
+        "p50": 67836.0,
+        "p75": 114846.0,
+        "p90": 159656.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-5",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "测绘和地理信息工程技术人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 49440.0,
+        "p25": 70906.0,
+        "p50": 93130.0,
+        "p75": 121940.0,
+        "p90": 174643.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-6",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "冶金工程技术人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 58923.0,
+        "p25": 86881.0,
+        "p50": 101851.0,
+        "p75": 135190.0,
+        "p90": 168720.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-7",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "化工工程技术人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 76385.0,
+        "p25": 104326.0,
+        "p50": 147674.0,
+        "p75": 196190.0,
+        "p90": 280464.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-8",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "机械工程技术人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 72102.0,
+        "p25": 98744.0,
+        "p50": 140258.0,
+        "p75": 200751.0,
+        "p90": 271560.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-9",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "航空工程技术人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 68934.0,
+        "p25": 78597.0,
+        "p50": 93358.0,
+        "p75": 167935.0,
+        "p90": 219648.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-10",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "电子工程技术人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 56141.0,
+        "p25": 69096.0,
+        "p50": 96640.0,
+        "p75": 154437.0,
+        "p90": 232215.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-11",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "信息和通信工程技术人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 64883.0,
+        "p25": 120478.0,
+        "p50": 198930.0,
+        "p75": 257899.0,
+        "p90": 334932.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-12",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "电气工程技术人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 47484.0,
+        "p25": 57625.0,
+        "p50": 86546.0,
+        "p75": 110964.0,
+        "p90": 161736.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-13",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "电力工程技术人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 58944.0,
+        "p25": 78030.0,
+        "p50": 112213.0,
+        "p75": 167324.0,
+        "p90": 417354.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-14",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "广播电影电视及演艺设备工程技术人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 81519.0,
+        "p25": 94859.0,
+        "p50": 124781.0,
+        "p75": 206534.0,
+        "p90": 221069.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-15",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "道路和水上运输工程技术人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 57422.0,
+        "p25": 82600.0,
+        "p50": 96000.0,
+        "p75": 117700.0,
+        "p90": 144268.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-16",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "建筑工程技术人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 48600.0,
+        "p25": 59609.0,
+        "p50": 68653.0,
+        "p75": 110000.0,
+        "p90": 203958.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-17",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "建材工程技术人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 59220.0,
+        "p25": 72057.0,
+        "p50": 79290.0,
+        "p75": 102736.0,
+        "p90": 147876.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-18",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "林草工程技术人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 45600.0,
+        "p25": 53664.0,
+        "p50": 73425.0,
+        "p75": 114795.0,
+        "p90": 162098.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-19",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "水利工程技术人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 77350.0,
+        "p25": 82377.0,
+        "p50": 126732.0,
+        "p75": 184316.0,
+        "p90": 206663.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-20",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "纺织服装工程技术人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 45130.0,
+        "p25": 56856.0,
+        "p50": 68832.0,
+        "p75": 95791.0,
+        "p90": 134292.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-21",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "食品工程技术人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 58986.0,
+        "p25": 67310.0,
+        "p50": 101115.0,
+        "p75": 125488.0,
+        "p90": 163393.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-22",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "环境保护工程技术人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 44425.0,
+        "p25": 49450.0,
+        "p50": 97741.0,
+        "p75": 145310.0,
+        "p90": 246562.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-23",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "安全工程技术人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 48595.0,
+        "p25": 62650.0,
+        "p50": 92200.0,
+        "p75": 136636.0,
+        "p90": 193887.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-24",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "标准化、计量、质量和认证认可工程技术人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 67200.0,
+        "p25": 84976.0,
+        "p50": 113280.0,
+        "p75": 152800.0,
+        "p90": 197298.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-25",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "管理（工业）工程技术人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 48800.0,
+        "p25": 67973.0,
+        "p50": 91859.0,
+        "p75": 133812.0,
+        "p90": 203600.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-26",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "检验检疫工程技术人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 59036.0,
+        "p25": 74914.0,
+        "p50": 96879.0,
+        "p75": 130165.0,
+        "p90": 186923.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-27",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "制药工程技术人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 45600.0,
+        "p25": 75408.0,
+        "p50": 111682.0,
+        "p75": 149178.0,
+        "p90": 194440.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-28",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "印刷复制工程技术人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 59107.0,
+        "p25": 69942.0,
+        "p50": 85616.0,
+        "p75": 95812.0,
+        "p90": 116247.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-29",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "工业（产品）设计工程技术人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 74744.0,
+        "p25": 101523.0,
+        "p50": 145440.0,
+        "p75": 213669.0,
+        "p90": 280881.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-30",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "轻工工程技术人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 50413.0,
+        "p25": 68440.0,
+        "p50": 118261.0,
+        "p75": 159725.0,
+        "p90": 197320.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-31",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "国土空间规划与生态修复工程技术人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 62265.0,
+        "p25": 88500.0,
+        "p50": 126800.0,
+        "p75": 189100.0,
+        "p90": 252800.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-32",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "数字技术工程技术人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 47484.0,
+        "p25": 49383.0,
+        "p50": 67200.0,
+        "p75": 162000.0,
+        "p90": 242721.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-33",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "其他工程技术人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 73670.0,
+        "p25": 97736.0,
+        "p50": 151150.0,
+        "p75": 263484.0,
+        "p90": 361680.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-34",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "农业技术指导人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 71176.0,
+        "p25": 94511.0,
+        "p50": 112456.0,
+        "p75": 128252.0,
+        "p90": 137543.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-35",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "园艺技术人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 49123.0,
+        "p25": 55080.0,
+        "p50": 72000.0,
+        "p75": 86710.0,
+        "p90": 95606.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-36",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "作物遗传育种栽培技术人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 59100.0,
+        "p25": 66625.0,
+        "p50": 85100.0,
+        "p75": 96150.0,
+        "p90": 108550.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-37",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "兽医兽药技术人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 48946.0,
+        "p25": 61359.0,
+        "p50": 104607.0,
+        "p75": 127781.0,
+        "p90": 178749.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-38",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "水产技术人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 61751.0,
+        "p25": 67650.0,
+        "p50": 107712.0,
+        "p75": 114175.0,
+        "p90": 128630.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-39",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "农业工程技术人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 79082.0,
+        "p25": 111877.0,
+        "p50": 144545.0,
+        "p75": 164086.0,
+        "p90": 180650.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-40",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "临床和口腔医师"
+        }
+      ],
+      "quantiles": {
+        "p10": 67542.0,
+        "p25": 115200.0,
+        "p50": 179637.0,
+        "p75": 283378.0,
+        "p90": 438325.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-41",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "中医医师"
+        }
+      ],
+      "quantiles": {
+        "p10": 52512.0,
+        "p25": 66000.0,
+        "p50": 82258.0,
+        "p75": 144000.0,
+        "p90": 215937.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-42",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "中西医结合医师"
+        }
+      ],
+      "quantiles": {
+        "p10": 74513.0,
+        "p25": 95234.0,
+        "p50": 132343.0,
+        "p75": 171377.0,
+        "p90": 207638.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-43",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "公共卫生与健康医师"
+        }
+      ],
+      "quantiles": {
+        "p10": 31082.0,
+        "p25": 39097.0,
+        "p50": 54607.0,
+        "p75": 83520.0,
+        "p90": 110400.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-44",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "药学技术人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 55290.0,
+        "p25": 67247.0,
+        "p50": 80000.0,
+        "p75": 95386.0,
+        "p90": 114246.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-45",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "医疗卫生技术人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 47313.0,
+        "p25": 71998.0,
+        "p50": 96349.0,
+        "p75": 126932.0,
+        "p90": 162553.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-46",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "护理人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 49800.0,
+        "p25": 71442.0,
+        "p50": 105292.0,
+        "p75": 149774.0,
+        "p90": 182805.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-47",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "其他卫生专业技术人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 47484.0,
+        "p25": 60000.0,
+        "p50": 82626.0,
+        "p75": 110234.0,
+        "p90": 159991.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-48",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "经济专业人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 63101.0,
+        "p25": 80988.0,
+        "p50": 109824.0,
+        "p75": 149668.0,
+        "p90": 198225.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-49",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "统计专业人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 49273.0,
+        "p25": 57600.0,
+        "p50": 69878.0,
+        "p75": 90034.0,
+        "p90": 125755.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-50",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "会计专业人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 52810.0,
+        "p25": 69120.0,
+        "p50": 95000.0,
+        "p75": 138496.0,
+        "p90": 213481.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-51",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "审计专业人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 72030.0,
+        "p25": 125831.0,
+        "p50": 169320.0,
+        "p75": 271200.0,
+        "p90": 391689.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-52",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "税务专业人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 62475.0,
+        "p25": 88073.0,
+        "p50": 130247.0,
+        "p75": 188640.0,
+        "p90": 232891.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-53",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "资产和资源评估专业人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 83390.0,
+        "p25": 114411.0,
+        "p50": 157718.0,
+        "p75": 193141.0,
+        "p90": 232659.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-54",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "商务专业人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 49104.0,
+        "p25": 71071.0,
+        "p50": 131864.0,
+        "p75": 238419.0,
+        "p90": 320235.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-55",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "人力资源专业人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 59665.0,
+        "p25": 78050.0,
+        "p50": 113346.0,
+        "p75": 169117.0,
+        "p90": 240000.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-56",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "银行专业人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 135397.0,
+        "p25": 161283.0,
+        "p50": 203283.0,
+        "p75": 253107.0,
+        "p90": 325748.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-57",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "保险专业人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 70241.0,
+        "p25": 83982.0,
+        "p50": 109734.0,
+        "p75": 186202.0,
+        "p90": 306054.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-58",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "证劵期货基金专业人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 83673.0,
+        "p25": 134875.0,
+        "p50": 210928.0,
+        "p75": 305558.0,
+        "p90": 456507.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-59",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "知识产权专业人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 79559.0,
+        "p25": 108113.0,
+        "p50": 145528.0,
+        "p75": 205981.0,
+        "p90": 282671.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-60",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "其他经济和金融专业人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 63475.0,
+        "p25": 85821.0,
+        "p50": 139051.0,
+        "p75": 251167.0,
+        "p90": 405393.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-61",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "律师"
+        }
+      ],
+      "quantiles": {
+        "p10": 55975.0,
+        "p25": 99392.0,
+        "p50": 120960.0,
+        "p75": 190089.0,
+        "p90": 218380.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-62",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "法律顾问"
+        }
+      ],
+      "quantiles": {
+        "p10": 66256.0,
+        "p25": 93696.0,
+        "p50": 162238.0,
+        "p75": 230304.0,
+        "p90": 315200.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-63",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "社会工作专业人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 47484.0,
+        "p25": 52950.0,
+        "p50": 66690.0,
+        "p75": 97672.0,
+        "p90": 135653.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-64",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "其他监察、法律、社会和宗教专业人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 75577.0,
+        "p25": 102684.0,
+        "p50": 136597.0,
+        "p75": 223512.0,
+        "p90": 338729.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-65",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "高等学校教师"
+        }
+      ],
+      "quantiles": {
+        "p10": 66600.0,
+        "p25": 81600.0,
+        "p50": 135434.0,
+        "p75": 182404.0,
+        "p90": 207878.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-66",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "中小学教师"
+        }
+      ],
+      "quantiles": {
+        "p10": 73910.0,
+        "p25": 103573.0,
+        "p50": 187811.0,
+        "p75": 256413.0,
+        "p90": 328389.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-67",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "幼儿园教师"
+        }
+      ],
+      "quantiles": {
+        "p10": 47484.0,
+        "p25": 49858.0,
+        "p50": 62797.0,
+        "p75": 94320.0,
+        "p90": 118092.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-68",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "其他教学人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 37260.0,
+        "p25": 57973.0,
+        "p50": 96638.0,
+        "p75": 133221.0,
+        "p90": 196347.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-69",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "文艺创作与编导人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 115225.0,
+        "p25": 136899.0,
+        "p50": 161971.0,
+        "p75": 209417.0,
+        "p90": 237531.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-70",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "音乐指挥与演员"
+        }
+      ],
+      "quantiles": {
+        "p10": 69404.0,
+        "p25": 91705.0,
+        "p50": 110185.0,
+        "p75": 149600.0,
+        "p90": 172352.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-71",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "电影电视制作专业人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 79933.0,
+        "p25": 92168.0,
+        "p50": 112320.0,
+        "p75": 128578.0,
+        "p90": 183860.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-72",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "舞台专业人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 50772.0,
+        "p25": 58473.0,
+        "p50": 92590.0,
+        "p75": 120982.0,
+        "p90": 139811.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-73",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "美术专业人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 69592.0,
+        "p25": 82600.0,
+        "p50": 112815.0,
+        "p75": 147500.0,
+        "p90": 161135.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-74",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "工艺美术与创意设计专业人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 54317.0,
+        "p25": 77880.0,
+        "p50": 135016.0,
+        "p75": 313353.0,
+        "p90": 408269.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-75",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "体育专业人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 45120.0,
+        "p25": 55320.0,
+        "p50": 109023.0,
+        "p75": 135470.0,
+        "p90": 302075.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-76",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "记者"
+        }
+      ],
+      "quantiles": {
+        "p10": 99492.0,
+        "p25": 130932.0,
+        "p50": 148445.0,
+        "p75": 201176.0,
+        "p90": 263676.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-77",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "编辑"
+        }
+      ],
+      "quantiles": {
+        "p10": 55614.0,
+        "p25": 71400.0,
+        "p50": 95026.0,
+        "p75": 154966.0,
+        "p90": 207716.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-78",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "校对员"
+        }
+      ],
+      "quantiles": {
+        "p10": 61444.0,
+        "p25": 96295.0,
+        "p50": 115074.0,
+        "p75": 134174.0,
+        "p90": 142967.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-79",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "播音员及节目主持人"
+        }
+      ],
+      "quantiles": {
+        "p10": 73248.0,
+        "p25": 82504.0,
+        "p50": 136605.0,
+        "p75": 200443.0,
+        "p90": 216451.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-80",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "翻译人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 78256.0,
+        "p25": 86935.0,
+        "p50": 118910.0,
+        "p75": 157828.0,
+        "p90": 228157.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-81",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "档案专业人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 36000.0,
+        "p25": 50000.0,
+        "p50": 66744.0,
+        "p75": 102462.0,
+        "p90": 147126.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-82",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "其他新闻出版、文化专业人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 62187.0,
+        "p25": 92056.0,
+        "p50": 129931.0,
+        "p75": 160080.0,
+        "p90": 266475.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-83",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "行政业务办理人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 51061.0,
+        "p25": 67905.0,
+        "p50": 98000.0,
+        "p75": 149661.0,
+        "p90": 223519.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-84",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "行政事务处理人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 47484.0,
+        "p25": 60000.0,
+        "p50": 78603.0,
+        "p75": 115652.0,
+        "p90": 168829.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-85",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "社区和村镇工作人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 40800.0,
+        "p25": 42024.0,
+        "p50": 44545.0,
+        "p75": 50400.0,
+        "p90": 55920.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-86",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "其他行政办事及辅助人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 51000.0,
+        "p25": 66000.0,
+        "p50": 91726.0,
+        "p75": 129968.0,
+        "p90": 197558.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-87",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "保卫和警务辅助人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 41869.0,
+        "p25": 54648.0,
+        "p50": 77610.0,
+        "p75": 97293.0,
+        "p90": 120300.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-88",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "消防和应急救援人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 50204.0,
+        "p25": 71426.0,
+        "p50": 95976.0,
+        "p75": 144348.0,
+        "p90": 201265.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-89",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "其他安全和消防及辅助人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 42274.0,
+        "p25": 57539.0,
+        "p50": 70016.0,
+        "p75": 92523.0,
+        "p90": 120877.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-90",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "采购员"
+        }
+      ],
+      "quantiles": {
+        "p10": 48009.0,
+        "p25": 64660.0,
+        "p50": 89816.0,
+        "p75": 127561.0,
+        "p90": 186927.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-91",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "销售人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 40195.0,
+        "p25": 52713.0,
+        "p50": 93292.0,
+        "p75": 152390.0,
+        "p90": 225734.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-92",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "贸易经纪代理人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 59826.0,
+        "p25": 87748.0,
+        "p50": 99908.0,
+        "p75": 128228.0,
+        "p90": 169320.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-93",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "再生物资回收人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 58759.0,
+        "p25": 63602.0,
+        "p50": 69693.0,
+        "p75": 77225.0,
+        "p90": 83985.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-94",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "特殊商品购销人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 36665.0,
+        "p25": 58823.0,
+        "p50": 82000.0,
+        "p75": 123395.0,
+        "p90": 171180.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-95",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "其他批发与零售服务人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 39543.0,
+        "p25": 48708.0,
+        "p50": 76320.0,
+        "p75": 114322.0,
+        "p90": 172004.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-96",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "轨道交通运输服务人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 56682.0,
+        "p25": 59970.0,
+        "p50": 72055.0,
+        "p75": 104492.0,
+        "p90": 125403.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-97",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "道路运输服务人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 68687.0,
+        "p25": 92724.0,
+        "p50": 108972.0,
+        "p75": 120179.0,
+        "p90": 130718.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-98",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "水上运输服务人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 28398.0,
+        "p25": 31628.0,
+        "p50": 38328.0,
+        "p75": 44464.0,
+        "p90": 59077.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-99",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "航空运输服务人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 70990.0,
+        "p25": 100210.0,
+        "p50": 135087.0,
+        "p75": 185132.0,
+        "p90": 244972.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-100",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "装卸搬运和运输代理服务人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 47484.0,
+        "p25": 48909.0,
+        "p50": 63834.0,
+        "p75": 86361.0,
+        "p90": 104398.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-101",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "仓储物流服务人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 42033.0,
+        "p25": 53013.0,
+        "p50": 68557.0,
+        "p75": 88885.0,
+        "p90": 117792.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-102",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "邮政和快递服务人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 37243.0,
+        "p25": 46860.0,
+        "p50": 59288.0,
+        "p75": 109601.0,
+        "p90": 145433.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-103",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "其他交通运输、仓储物流和邮政业服务人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 57414.0,
+        "p25": 77319.0,
+        "p50": 100938.0,
+        "p75": 128001.0,
+        "p90": 170847.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-104",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "住宿服务人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 38400.0,
+        "p25": 44870.0,
+        "p50": 53049.0,
+        "p75": 67014.0,
+        "p90": 83257.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-105",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "餐饮服务人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 41600.0,
+        "p25": 47819.0,
+        "p50": 57471.0,
+        "p75": 71798.0,
+        "p90": 89750.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-106",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "其他住宿和餐饮服务人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 37768.0,
+        "p25": 45200.0,
+        "p50": 56353.0,
+        "p75": 72021.0,
+        "p90": 96171.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-107",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "信息通信业务人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 55710.0,
+        "p25": 80797.0,
+        "p50": 99947.0,
+        "p75": 137544.0,
+        "p90": 176551.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-108",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "信息通信网络维护人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 59131.0,
+        "p25": 75515.0,
+        "p50": 82253.0,
+        "p75": 98295.0,
+        "p90": 116915.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-109",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "广播电视传输服务人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 120292.0,
+        "p25": 158806.0,
+        "p50": 187747.0,
+        "p75": 199012.0,
+        "p90": 214982.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-110",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "信息通信网络运行管理人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 62455.0,
+        "p25": 81200.0,
+        "p50": 110907.0,
+        "p75": 186759.0,
+        "p90": 215118.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-111",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "软件和信息技术服务人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 50465.0,
+        "p25": 70832.0,
+        "p50": 178243.0,
+        "p75": 326479.0,
+        "p90": 462212.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-112",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "其他信息传输、软件和信息技术服务人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 55736.0,
+        "p25": 78842.0,
+        "p50": 109200.0,
+        "p75": 153932.0,
+        "p90": 233784.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-113",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "银行服务人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 123958.0,
+        "p25": 159972.0,
+        "p50": 227292.0,
+        "p75": 294121.0,
+        "p90": 410185.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-114",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "证劵期货服务人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 76399.0,
+        "p25": 132507.0,
+        "p50": 227300.0,
+        "p75": 342834.0,
+        "p90": 515344.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-115",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "保险服务人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 43681.0,
+        "p25": 57000.0,
+        "p50": 98242.0,
+        "p75": 135070.0,
+        "p90": 236209.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-116",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "信托和资产管理服务人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 115885.0,
+        "p25": 129331.0,
+        "p50": 137512.0,
+        "p75": 145763.0,
+        "p90": 166212.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-117",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "其他金融服务人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 63479.0,
+        "p25": 130840.0,
+        "p50": 204550.0,
+        "p75": 454471.0,
+        "p90": 844829.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-118",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "物业管理服务人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 38679.0,
+        "p25": 47484.0,
+        "p50": 60332.0,
+        "p75": 76958.0,
+        "p90": 100247.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-119",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "房地产开发与交易服务人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 40146.0,
+        "p25": 50842.0,
+        "p50": 73380.0,
+        "p75": 128015.0,
+        "p90": 196546.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-120",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "其他房地产服务人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 51600.0,
+        "p25": 56673.0,
+        "p50": 75129.0,
+        "p75": 102914.0,
+        "p90": 140401.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-121",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "租赁和拍卖业务人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 57996.0,
+        "p25": 59736.0,
+        "p50": 136558.0,
+        "p75": 210327.0,
+        "p90": 249678.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-122",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "商务咨询服务人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 49948.0,
+        "p25": 57458.0,
+        "p50": 67971.0,
+        "p75": 86559.0,
+        "p90": 139328.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-123",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "人力资源服务人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 48000.0,
+        "p25": 65254.0,
+        "p50": 83050.0,
+        "p75": 139688.0,
+        "p90": 210390.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-124",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "旅游及公共游览场所服务人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 33060.0,
+        "p25": 42900.0,
+        "p50": 50737.0,
+        "p75": 71846.0,
+        "p90": 88000.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-125",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "安全保护服务人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 36000.0,
+        "p25": 42053.0,
+        "p50": 56400.0,
+        "p75": 74760.0,
+        "p90": 99829.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-126",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "市场管理服务人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 36480.0,
+        "p25": 41400.0,
+        "p50": 59996.0,
+        "p75": 82024.0,
+        "p90": 125000.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-127",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "会议及展览服务人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 35405.0,
+        "p25": 39360.0,
+        "p50": 56962.0,
+        "p75": 83863.0,
+        "p90": 114557.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-128",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "其他租赁和商务服务人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 61580.0,
+        "p25": 70816.0,
+        "p50": 86589.0,
+        "p75": 102138.0,
+        "p90": 148629.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-129",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "测绘服务人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 50080.0,
+        "p25": 68045.0,
+        "p50": 80000.0,
+        "p75": 104160.0,
+        "p90": 132818.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-130",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "检验、检测和计量服务人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 53007.0,
+        "p25": 64956.0,
+        "p50": 82380.0,
+        "p75": 101057.0,
+        "p90": 129210.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-131",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "环境监测员"
+        }
+      ],
+      "quantiles": {
+        "p10": 62000.0,
+        "p25": 65750.0,
+        "p50": 69038.0,
+        "p75": 74400.0,
+        "p90": 79800.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-132",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "专业化设计服务人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 37490.0,
+        "p25": 54607.0,
+        "p50": 77282.0,
+        "p75": 98116.0,
+        "p90": 131996.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-133",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "摄影扩印服务人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 42547.0,
+        "p25": 55556.0,
+        "p50": 77469.0,
+        "p75": 91846.0,
+        "p90": 110026.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-134",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "生产现场技术工艺人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 77399.0,
+        "p25": 89121.0,
+        "p50": 102930.0,
+        "p75": 121821.0,
+        "p90": 150838.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-135",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "其他技术辅助服务人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 49448.0,
+        "p25": 60291.0,
+        "p50": 79231.0,
+        "p75": 121344.0,
+        "p90": 170813.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-136",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "水利设施管理养护人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 52620.0,
+        "p25": 55251.0,
+        "p50": 58014.0,
+        "p75": 61800.0,
+        "p90": 68100.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-137",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "环境治理服务人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 61915.0,
+        "p25": 69748.0,
+        "p50": 85376.0,
+        "p75": 122334.0,
+        "p90": 147672.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-138",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "环境卫生服务人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 30510.0,
+        "p25": 34388.0,
+        "p50": 41270.0,
+        "p75": 53676.0,
+        "p90": 70264.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-139",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "绿化与园艺服务人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 38883.0,
+        "p25": 48396.0,
+        "p50": 63131.0,
+        "p75": 78419.0,
+        "p90": 91750.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-140",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "其他水利、环境和公共设施管理服务人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 66688.0,
+        "p25": 76476.0,
+        "p50": 80510.0,
+        "p75": 90539.0,
+        "p90": 171167.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-141",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "生活照料服务人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 31320.0,
+        "p25": 41265.0,
+        "p50": 48800.0,
+        "p75": 61929.0,
+        "p90": 72890.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-142",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "服装裁剪和洗染织补人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 45198.0,
+        "p25": 53006.0,
+        "p50": 63022.0,
+        "p75": 77910.0,
+        "p90": 87657.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-143",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "美容美发和浴池服务人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 36000.0,
+        "p25": 41457.0,
+        "p50": 45600.0,
+        "p75": 57527.0,
+        "p90": 97494.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-144",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "保健服务人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 46800.0,
+        "p25": 49140.0,
+        "p50": 52580.0,
+        "p75": 56786.0,
+        "p90": 76964.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-145",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "婚姻服务人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 78615.0,
+        "p25": 98317.0,
+        "p50": 112800.0,
+        "p75": 121824.0,
+        "p90": 135479.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-146",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "宠物服务人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 59783.0,
+        "p25": 70618.0,
+        "p50": 76284.0,
+        "p75": 88861.0,
+        "p90": 102490.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-147",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "社区生活服务人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 55172.0,
+        "p25": 63132.0,
+        "p50": 70052.0,
+        "p75": 75756.0,
+        "p90": 94021.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-148",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "其他居民服务人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 32680.0,
+        "p25": 37440.0,
+        "p50": 51317.0,
+        "p75": 67344.0,
+        "p90": 78368.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-149",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "电力供应服务人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 103803.0,
+        "p25": 144528.0,
+        "p50": 205754.0,
+        "p75": 237542.0,
+        "p90": 254968.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-150",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "水供应服务人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 57453.0,
+        "p25": 86374.0,
+        "p50": 101133.0,
+        "p75": 170893.0,
+        "p90": 206626.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-151",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "其他电力、燃气及水供应服务人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 69522.0,
+        "p25": 71608.0,
+        "p50": 76620.0,
+        "p75": 81984.0,
+        "p90": 121486.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-152",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "汽车摩托车修理技术服务人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 75403.0,
+        "p25": 84523.0,
+        "p50": 90142.0,
+        "p75": 101958.0,
+        "p90": 124850.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-153",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "计算机和办公设备维修人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 31000.0,
+        "p25": 36842.0,
+        "p50": 54405.0,
+        "p75": 66905.0,
+        "p90": 101246.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-154",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "家用电子电器产品维修人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 44210.0,
+        "p25": 49799.0,
+        "p50": 67517.0,
+        "p75": 81875.0,
+        "p90": 144539.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-155",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "日用产品修理服务人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 60916.0,
+        "p25": 64546.0,
+        "p50": 68418.0,
+        "p75": 72677.0,
+        "p90": 83097.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-156",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "其他修理及制作服务人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 53100.0,
+        "p25": 72742.0,
+        "p50": 88940.0,
+        "p75": 117910.0,
+        "p90": 163495.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-157",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "社会文化活动服务人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 57458.0,
+        "p25": 76344.0,
+        "p50": 90000.0,
+        "p75": 188042.0,
+        "p90": 246528.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-158",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "广播、电视、电影和影视录音制作人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 51427.0,
+        "p25": 57051.0,
+        "p50": 97499.0,
+        "p75": 159798.0,
+        "p90": 197922.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-159",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "教育服务人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 47484.0,
+        "p25": 54000.0,
+        "p50": 65243.0,
+        "p75": 96435.0,
+        "p90": 110467.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-160",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "其他文化和教育服务人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 47484.0,
+        "p25": 49383.0,
+        "p50": 66000.0,
+        "p75": 125000.0,
+        "p90": 167000.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-161",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "医疗辅助服务人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 39627.0,
+        "p25": 76557.0,
+        "p50": 91992.0,
+        "p75": 210824.0,
+        "p90": 285254.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-162",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "健康咨询服务人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 53077.0,
+        "p25": 67217.0,
+        "p50": 73458.0,
+        "p75": 110578.0,
+        "p90": 194189.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-163",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "康复矫正服务人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 44621.0,
+        "p25": 50339.0,
+        "p50": 99370.0,
+        "p75": 227868.0,
+        "p90": 293708.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-164",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "公共卫生辅助服务人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 42260.0,
+        "p25": 61104.0,
+        "p50": 64400.0,
+        "p75": 95818.0,
+        "p90": 125920.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-165",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "体育健身和娱乐场所服务人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 46800.0,
+        "p25": 48672.0,
+        "p50": 51106.0,
+        "p75": 54578.0,
+        "p90": 65239.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-166",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "其他健康、体育和休闲服务服务人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 43212.0,
+        "p25": 49503.0,
+        "p50": 54955.0,
+        "p75": 71532.0,
+        "p90": 130800.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-167",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "农作物生产人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 39450.0,
+        "p25": 44750.0,
+        "p50": 48800.0,
+        "p75": 53948.0,
+        "p90": 63961.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-168",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "其他农业生产人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 41040.0,
+        "p25": 43200.0,
+        "p50": 45360.0,
+        "p75": 48535.0,
+        "p90": 59962.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-169",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "特种经济动物饲养人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 50863.0,
+        "p25": 63609.0,
+        "p50": 67712.0,
+        "p75": 88908.0,
+        "p90": 96788.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-170",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "其他畜牧业生产人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 85528.0,
+        "p25": 90597.0,
+        "p50": 99574.0,
+        "p75": 108949.0,
+        "p90": 116483.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-171",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "水产养殖人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 46080.0,
+        "p25": 49148.0,
+        "p50": 53580.0,
+        "p75": 83672.0,
+        "p90": 102777.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-172",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "农业生产服务人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 49600.0,
+        "p25": 54400.0,
+        "p50": 90000.0,
+        "p75": 108000.0,
+        "p90": 153000.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-173",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "农副林特产品初加工人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 34960.0,
+        "p25": 39876.0,
+        "p50": 51979.0,
+        "p75": 63577.0,
+        "p90": 70414.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-174",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "粮油加工人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 43922.0,
+        "p25": 51765.0,
+        "p50": 55369.0,
+        "p75": 65221.0,
+        "p90": 72120.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-175",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "饲料加工工"
+        }
+      ],
+      "quantiles": {
+        "p10": 40000.0,
+        "p25": 41200.0,
+        "p50": 45000.0,
+        "p75": 48600.0,
+        "p90": 57955.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-176",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "畜禽制品加工人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 41067.0,
+        "p25": 47731.0,
+        "p50": 59652.0,
+        "p75": 69227.0,
+        "p90": 88107.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-177",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "果蔬坚果加工工"
+        }
+      ],
+      "quantiles": {
+        "p10": 36000.0,
+        "p25": 42000.0,
+        "p50": 51600.0,
+        "p75": 66000.0,
+        "p90": 74630.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-178",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "其他农副产品加工人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 41719.0,
+        "p25": 43847.0,
+        "p50": 46100.0,
+        "p75": 49195.0,
+        "p90": 53000.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-179",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "焙烤食品制造人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 46495.0,
+        "p25": 56357.0,
+        "p50": 63456.0,
+        "p75": 74756.0,
+        "p90": 88991.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-180",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "糖制品加工人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 55000.0,
+        "p25": 60000.0,
+        "p50": 70000.0,
+        "p75": 77751.0,
+        "p90": 82901.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-181",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "方便食品和罐头食品加工人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 34800.0,
+        "p25": 37534.0,
+        "p50": 42864.0,
+        "p75": 60517.0,
+        "p90": 71321.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-182",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "乳制品加工人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 55154.0,
+        "p25": 67709.0,
+        "p50": 77894.0,
+        "p75": 90490.0,
+        "p90": 103242.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-183",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "酒、饮料及精制茶制造人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 61525.0,
+        "p25": 72362.0,
+        "p50": 87269.0,
+        "p75": 118098.0,
+        "p90": 152326.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-184",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "其他食品、饮料生产加工人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 59559.0,
+        "p25": 80550.0,
+        "p50": 90733.0,
+        "p75": 107309.0,
+        "p90": 130975.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-185",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "其他烟草及其制品加工人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 52841.0,
+        "p25": 58367.0,
+        "p50": 62340.0,
+        "p75": 117558.0,
+        "p90": 127500.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-186",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "纤维预处理人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 45800.0,
+        "p25": 52413.0,
+        "p50": 58978.0,
+        "p75": 65539.0,
+        "p90": 89450.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-187",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "纺纱人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 38262.0,
+        "p25": 45384.0,
+        "p50": 56236.0,
+        "p75": 69172.0,
+        "p90": 79701.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-188",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "织造人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 47071.0,
+        "p25": 55800.0,
+        "p50": 69780.0,
+        "p75": 84048.0,
+        "p90": 95087.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-189",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "针织人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 35018.0,
+        "p25": 43857.0,
+        "p50": 50000.0,
+        "p75": 62851.0,
+        "p90": 84392.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-190",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "非织造布制造工"
+        }
+      ],
+      "quantiles": {
+        "p10": 45721.0,
+        "p25": 49608.0,
+        "p50": 56801.0,
+        "p75": 64835.0,
+        "p90": 74605.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-191",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "印染人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 55065.0,
+        "p25": 67263.0,
+        "p50": 79000.0,
+        "p75": 93012.0,
+        "p90": 110746.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-192",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "其他纺织、针织、印染人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 42657.0,
+        "p25": 49310.0,
+        "p50": 66427.0,
+        "p75": 79067.0,
+        "p90": 94089.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-193",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "纺织品和服装剪裁缝纫人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 46190.0,
+        "p25": 53006.0,
+        "p50": 61434.0,
+        "p75": 74496.0,
+        "p90": 90318.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-194",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "皮革、毛皮及其制品加工人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 38186.0,
+        "p25": 47484.0,
+        "p50": 67977.0,
+        "p75": 91741.0,
+        "p90": 117441.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-195",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "羽绒加工及制品充填工"
+        }
+      ],
+      "quantiles": {
+        "p10": 36342.0,
+        "p25": 40110.0,
+        "p50": 86640.0,
+        "p75": 104888.0,
+        "p90": 112155.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-196",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "鞋帽制作人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 48043.0,
+        "p25": 51299.0,
+        "p50": 57540.0,
+        "p75": 69391.0,
+        "p90": 81161.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-197",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "木材加工人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 59900.0,
+        "p25": 63111.0,
+        "p50": 69553.0,
+        "p75": 77744.0,
+        "p90": 89340.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-198",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "人造板制造人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 45802.0,
+        "p25": 52043.0,
+        "p50": 58878.0,
+        "p75": 69692.0,
+        "p90": 75491.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-199",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "木制品制造人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 44097.0,
+        "p25": 48229.0,
+        "p50": 51123.0,
+        "p75": 78238.0,
+        "p90": 105800.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-200",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "家具制作工"
+        }
+      ],
+      "quantiles": {
+        "p10": 50600.0,
+        "p25": 62200.0,
+        "p50": 70944.0,
+        "p75": 85010.0,
+        "p90": 100990.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-201",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "其他木材加工、家具与木制品制作人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 56042.0,
+        "p25": 66871.0,
+        "p50": 79281.0,
+        "p75": 91460.0,
+        "p90": 114951.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-202",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "制浆造纸人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 48504.0,
+        "p25": 51615.0,
+        "p50": 65039.0,
+        "p75": 77690.0,
+        "p90": 83455.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-203",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "纸箱纸盒制作工"
+        }
+      ],
+      "quantiles": {
+        "p10": 42237.0,
+        "p25": 49199.0,
+        "p50": 71719.0,
+        "p75": 94355.0,
+        "p90": 120439.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-204",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "其他纸及纸制品生产加工人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 34800.0,
+        "p25": 43200.0,
+        "p50": 58162.0,
+        "p75": 74851.0,
+        "p90": 97746.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-205",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "印刷人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 45000.0,
+        "p25": 53939.0,
+        "p50": 65000.0,
+        "p75": 96655.0,
+        "p90": 125222.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-206",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "其他印刷和记录媒介复制人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 56578.0,
+        "p25": 68868.0,
+        "p50": 81773.0,
+        "p75": 92261.0,
+        "p90": 104879.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-207",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "文教用品制作人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 37709.0,
+        "p25": 39905.0,
+        "p50": 44409.0,
+        "p75": 51720.0,
+        "p90": 55272.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-208",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "乐器制作人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 68499.0,
+        "p25": 77557.0,
+        "p50": 85156.0,
+        "p75": 94180.0,
+        "p90": 113897.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-209",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "工艺美术品制造人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 46000.0,
+        "p25": 48300.0,
+        "p50": 61225.0,
+        "p75": 76148.0,
+        "p90": 92751.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-210",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "体育用品制作人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 37670.0,
+        "p25": 49054.0,
+        "p50": 59942.0,
+        "p75": 72636.0,
+        "p90": 93090.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-211",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "其他文教、工美、体育和娱乐用品制造人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 42962.0,
+        "p25": 47614.0,
+        "p50": 59499.0,
+        "p75": 74340.0,
+        "p90": 85643.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-212",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "化工产品生产通用工艺人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 66854.0,
+        "p25": 77833.0,
+        "p50": 90997.0,
+        "p75": 100164.0,
+        "p90": 111329.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-213",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "基础化学原料制造人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 48309.0,
+        "p25": 63252.0,
+        "p50": 66290.0,
+        "p75": 80840.0,
+        "p90": 86190.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-214",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "农药生产工"
+        }
+      ],
+      "quantiles": {
+        "p10": 51080.0,
+        "p25": 57262.0,
+        "p50": 61396.0,
+        "p75": 82112.0,
+        "p90": 106307.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-215",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "涂料、油墨、颜料及类似产品制造人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 64065.0,
+        "p25": 81092.0,
+        "p50": 103580.0,
+        "p75": 139878.0,
+        "p90": 160432.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-216",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "专用化学产品生产人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 60894.0,
+        "p25": 72438.0,
+        "p50": 83414.0,
+        "p75": 96849.0,
+        "p90": 115518.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-217",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "日用化学品生产人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 35438.0,
+        "p25": 58968.0,
+        "p50": 72407.0,
+        "p75": 95905.0,
+        "p90": 118538.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-218",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "其他化学原料和化学制品制造人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 90316.0,
+        "p25": 100081.0,
+        "p50": 109161.0,
+        "p75": 117647.0,
+        "p90": 137486.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-219",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "化学合成制药工"
+        }
+      ],
+      "quantiles": {
+        "p10": 75028.0,
+        "p25": 77748.0,
+        "p50": 85473.0,
+        "p75": 96047.0,
+        "p90": 126678.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-220",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "中药炮制工"
+        }
+      ],
+      "quantiles": {
+        "p10": 63000.0,
+        "p25": 66150.0,
+        "p50": 92000.0,
+        "p75": 99000.0,
+        "p90": 105000.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-221",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "药物制剂工"
+        }
+      ],
+      "quantiles": {
+        "p10": 60891.0,
+        "p25": 67788.0,
+        "p50": 89910.0,
+        "p75": 114642.0,
+        "p90": 136457.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-222",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "生物药品制造人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 55676.0,
+        "p25": 63440.0,
+        "p50": 69419.0,
+        "p75": 71036.0,
+        "p90": 84475.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-223",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "其他医药制造人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 60070.0,
+        "p25": 77748.0,
+        "p50": 92653.0,
+        "p75": 104304.0,
+        "p90": 120321.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-224",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "化学纤维原料制造人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 66425.0,
+        "p25": 71877.0,
+        "p50": 81754.0,
+        "p75": 88922.0,
+        "p90": 106581.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-225",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "化学纤维纺丝及后处理人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 68520.0,
+        "p25": 78713.0,
+        "p50": 87716.0,
+        "p75": 95658.0,
+        "p90": 103725.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-226",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "其他化学纤维制造人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 62130.0,
+        "p25": 70943.0,
+        "p50": 86113.0,
+        "p75": 96757.0,
+        "p90": 117599.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-227",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "橡胶制品生产人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 59070.0,
+        "p25": 75108.0,
+        "p50": 87159.0,
+        "p75": 101262.0,
+        "p90": 116087.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-228",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "塑料制品成型制作工"
+        }
+      ],
+      "quantiles": {
+        "p10": 34040.0,
+        "p25": 57864.0,
+        "p50": 71108.0,
+        "p75": 88316.0,
+        "p90": 101625.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-229",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "其他橡胶和塑料制品制造人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 41980.0,
+        "p25": 61398.0,
+        "p50": 82030.0,
+        "p75": 96051.0,
+        "p90": 115795.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-230",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "水泥、石灰、石膏及其制品制造人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 43684.0,
+        "p25": 54810.0,
+        "p50": 61401.0,
+        "p75": 75001.0,
+        "p90": 89446.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-231",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "砖瓦石材等建筑材料制造人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 52306.0,
+        "p25": 62302.0,
+        "p50": 68351.0,
+        "p75": 87188.0,
+        "p90": 109440.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-232",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "玻璃及玻璃制品生产加工人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 42266.0,
+        "p25": 51601.0,
+        "p50": 62813.0,
+        "p75": 74369.0,
+        "p90": 89606.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-233",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "其他非金属矿物制品制造人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 52592.0,
+        "p25": 60623.0,
+        "p50": 65497.0,
+        "p75": 71140.0,
+        "p90": 84981.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-234",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "矿物采选人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 63000.0,
+        "p25": 64890.0,
+        "p50": 69432.0,
+        "p75": 74293.0,
+        "p90": 87000.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-235",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "炼铁人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 77614.0,
+        "p25": 80852.0,
+        "p50": 90527.0,
+        "p75": 107933.0,
+        "p90": 123330.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-236",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "炼钢人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 53573.0,
+        "p25": 78022.0,
+        "p50": 82195.0,
+        "p75": 98038.0,
+        "p90": 105703.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-237",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "铸铁管人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 63026.0,
+        "p25": 64917.0,
+        "p50": 68162.0,
+        "p75": 90413.0,
+        "p90": 102589.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-238",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "金属轧制人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 49371.0,
+        "p25": 57587.0,
+        "p50": 69366.0,
+        "p75": 84720.0,
+        "p90": 102060.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-239",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "机械冷加工人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 56000.0,
+        "p25": 68650.0,
+        "p50": 83209.0,
+        "p75": 100661.0,
+        "p90": 120946.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-240",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "机械热加工人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 65989.0,
+        "p25": 75837.0,
+        "p50": 89498.0,
+        "p75": 108788.0,
+        "p90": 126058.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-241",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "机械表面处理加工人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 56790.0,
+        "p25": 70545.0,
+        "p50": 84329.0,
+        "p75": 96610.0,
+        "p90": 117512.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-242",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "工装工具制造加工人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 42536.0,
+        "p25": 67707.0,
+        "p50": 83820.0,
+        "p75": 110050.0,
+        "p90": 140526.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-243",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "其他机械制造基础加工人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 43019.0,
+        "p25": 56728.0,
+        "p50": 69613.0,
+        "p75": 85038.0,
+        "p90": 106541.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-244",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "五金制品制作装配人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 50005.0,
+        "p25": 60119.0,
+        "p50": 70661.0,
+        "p75": 83313.0,
+        "p90": 93248.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-245",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "其他金属制品制造人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 47184.0,
+        "p25": 54693.0,
+        "p50": 68717.0,
+        "p75": 88905.0,
+        "p90": 108560.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-246",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "通用基础件装配制造人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 60401.0,
+        "p25": 70256.0,
+        "p50": 88480.0,
+        "p75": 112130.0,
+        "p90": 158388.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-247",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "锅炉及原动设备制造人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 77179.0,
+        "p25": 82133.0,
+        "p50": 88311.0,
+        "p75": 100974.0,
+        "p90": 123546.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-248",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "金属加工机械制造人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 58874.0,
+        "p25": 76999.0,
+        "p50": 86601.0,
+        "p75": 97379.0,
+        "p90": 111605.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-249",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "电梯装配调试工"
+        }
+      ],
+      "quantiles": {
+        "p10": 62664.0,
+        "p25": 79461.0,
+        "p50": 88416.0,
+        "p75": 98034.0,
+        "p90": 120975.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-250",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "泵、阀门、压缩机及类似机械制造人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 54080.0,
+        "p25": 62093.0,
+        "p50": 75380.0,
+        "p75": 89400.0,
+        "p90": 107984.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-251",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "烘炉、衡器、水处理等设备制造人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 81904.0,
+        "p25": 93675.0,
+        "p50": 113528.0,
+        "p75": 135005.0,
+        "p90": 149096.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-252",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "文化办公机械制造人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 36564.0,
+        "p25": 44865.0,
+        "p50": 51232.0,
+        "p75": 64460.0,
+        "p90": 83037.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-253",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "其他通用设备制造人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 53191.0,
+        "p25": 67289.0,
+        "p50": 83490.0,
+        "p75": 98484.0,
+        "p90": 116726.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-254",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "采矿、建筑专用设备制造人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 47124.0,
+        "p25": 74383.0,
+        "p50": 88308.0,
+        "p75": 105301.0,
+        "p90": 112315.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-255",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "印刷设备装配调试工"
+        }
+      ],
+      "quantiles": {
+        "p10": 38492.0,
+        "p25": 46546.0,
+        "p50": 64037.0,
+        "p75": 113505.0,
+        "p90": 123720.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-256",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "缝制机械装配调试工"
+        }
+      ],
+      "quantiles": {
+        "p10": 50340.0,
+        "p25": 65950.0,
+        "p50": 72627.0,
+        "p75": 103500.0,
+        "p90": 138840.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-257",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "电子专用设备装配调试人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 69804.0,
+        "p25": 84029.0,
+        "p50": 97304.0,
+        "p75": 115298.0,
+        "p90": 138613.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-258",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "医疗器械制品和康复辅具生产人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 48048.0,
+        "p25": 56298.0,
+        "p50": 69572.0,
+        "p75": 87069.0,
+        "p90": 93756.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-259",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "其他专用设备制造人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 64755.0,
+        "p25": 76534.0,
+        "p50": 93164.0,
+        "p75": 110612.0,
+        "p90": 128213.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-260",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "汽车零部件、饰件生产加工人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 58829.0,
+        "p25": 74627.0,
+        "p50": 84724.0,
+        "p75": 94720.0,
+        "p90": 111376.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-261",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "汽车整车制造人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 67438.0,
+        "p25": 76980.0,
+        "p50": 83940.0,
+        "p75": 103788.0,
+        "p90": 123585.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-262",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "其他汽车制造人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 75630.0,
+        "p25": 110464.0,
+        "p50": 127070.0,
+        "p75": 169656.0,
+        "p90": 207704.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-263",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "船舶制造人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 57400.0,
+        "p25": 69770.0,
+        "p50": 82756.0,
+        "p75": 92400.0,
+        "p90": 138560.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-264",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "电机制造工"
+        }
+      ],
+      "quantiles": {
+        "p10": 55357.0,
+        "p25": 66120.0,
+        "p50": 80873.0,
+        "p75": 93489.0,
+        "p90": 111988.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-265",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "输配电及控制设备制造人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 35400.0,
+        "p25": 38268.0,
+        "p50": 63370.0,
+        "p75": 83071.0,
+        "p90": 109339.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-266",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "电线电缆、光纤光缆及电工器材制造人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 39796.0,
+        "p25": 57343.0,
+        "p50": 79297.0,
+        "p75": 100334.0,
+        "p90": 117170.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-267",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "电池制造工"
+        }
+      ],
+      "quantiles": {
+        "p10": 58798.0,
+        "p25": 63940.0,
+        "p50": 68016.0,
+        "p75": 76534.0,
+        "p90": 83771.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-268",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "家用电力器具制造人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 60479.0,
+        "p25": 71008.0,
+        "p50": 88811.0,
+        "p75": 119800.0,
+        "p90": 161045.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-269",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "燃气具制造工"
+        }
+      ],
+      "quantiles": {
+        "p10": 47865.0,
+        "p25": 50259.0,
+        "p50": 52772.0,
+        "p75": 56466.0,
+        "p90": 65268.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-270",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "照明器具制造人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 43890.0,
+        "p25": 49477.0,
+        "p50": 52446.0,
+        "p75": 75958.0,
+        "p90": 81714.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-271",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "其他电气机械和器材制造人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 46284.0,
+        "p25": 57228.0,
+        "p50": 71077.0,
+        "p75": 96013.0,
+        "p90": 118331.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-272",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "电子元件制造人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 50412.0,
+        "p25": 61528.0,
+        "p50": 77121.0,
+        "p75": 87368.0,
+        "p90": 98215.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-273",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "电子器件制造人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 52000.0,
+        "p25": 57766.0,
+        "p50": 98726.0,
+        "p75": 112845.0,
+        "p90": 127707.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-274",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "计算机及外部设备装配调试员"
+        }
+      ],
+      "quantiles": {
+        "p10": 49635.0,
+        "p25": 56208.0,
+        "p50": 60321.0,
+        "p75": 69792.0,
+        "p90": 80469.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-275",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "电子设备装配调试人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 49985.0,
+        "p25": 57581.0,
+        "p50": 69936.0,
+        "p75": 82094.0,
+        "p90": 113035.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-276",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "其他计算机、通信和其他电子设备制造人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 55018.0,
+        "p25": 65095.0,
+        "p50": 85582.0,
+        "p75": 108187.0,
+        "p90": 166024.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-277",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "仪器仪表装配人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 45000.0,
+        "p25": 56950.0,
+        "p50": 66906.0,
+        "p75": 82150.0,
+        "p90": 103023.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-278",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "其他仪器仪表制造人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 43560.0,
+        "p25": 57747.0,
+        "p50": 72378.0,
+        "p75": 98804.0,
+        "p90": 106483.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-279",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "电力、热力生产和供应人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 52858.0,
+        "p25": 68941.0,
+        "p50": 90069.0,
+        "p75": 145833.0,
+        "p90": 208074.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-280",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "气体生产、处理和输送人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 50840.0,
+        "p25": 61600.0,
+        "p50": 66600.0,
+        "p75": 72400.0,
+        "p90": 87460.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-281",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "水生产、输排和水处理人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 60695.0,
+        "p25": 80829.0,
+        "p50": 122230.0,
+        "p75": 156802.0,
+        "p90": 175090.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-282",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "其他电力、热力、气体、水生产和输配人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 59987.0,
+        "p25": 69069.0,
+        "p50": 99612.0,
+        "p75": 137523.0,
+        "p90": 174588.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-283",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "房屋建筑施工人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 45053.0,
+        "p25": 47374.0,
+        "p50": 67948.0,
+        "p75": 91000.0,
+        "p90": 101000.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-284",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "土木工程建筑施工人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 44650.0,
+        "p25": 53894.0,
+        "p50": 63668.0,
+        "p75": 78400.0,
+        "p90": 99596.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-285",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "建筑安装施工人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 51500.0,
+        "p25": 61215.0,
+        "p50": 77725.0,
+        "p75": 106000.0,
+        "p90": 129780.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-286",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "建筑装饰人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 49692.0,
+        "p25": 56519.0,
+        "p50": 63723.0,
+        "p75": 70264.0,
+        "p90": 96600.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-287",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "古建筑工"
+        }
+      ],
+      "quantiles": {
+        "p10": 27360.0,
+        "p25": 28728.0,
+        "p50": 30452.0,
+        "p75": 33192.0,
+        "p90": 36852.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-288",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "其他建筑施工人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 53631.0,
+        "p25": 59289.0,
+        "p50": 75213.0,
+        "p75": 100025.0,
+        "p90": 109055.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-289",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "专用车辆驾驶员"
+        }
+      ],
+      "quantiles": {
+        "p10": 59353.0,
+        "p25": 70008.0,
+        "p50": 86197.0,
+        "p75": 124681.0,
+        "p90": 202792.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-290",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "轨道交通运输机械设备操作人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 68992.0,
+        "p25": 88899.0,
+        "p50": 97209.0,
+        "p75": 114834.0,
+        "p90": 125556.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-291",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "通用工程机械操作人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 57795.0,
+        "p25": 64694.0,
+        "p50": 76786.0,
+        "p75": 103003.0,
+        "p90": 125600.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-292",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "机械设备修理人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 55900.0,
+        "p25": 70224.0,
+        "p50": 89092.0,
+        "p75": 111690.0,
+        "p90": 143294.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-293",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "检验试验人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 52302.0,
+        "p25": 62520.0,
+        "p50": 76167.0,
+        "p75": 93271.0,
+        "p90": 118891.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-294",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "称重计量工"
+        }
+      ],
+      "quantiles": {
+        "p10": 43200.0,
+        "p25": 48100.0,
+        "p50": 60168.0,
+        "p75": 83279.0,
+        "p90": 99514.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-295",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "包装工"
+        }
+      ],
+      "quantiles": {
+        "p10": 43933.0,
+        "p25": 55156.0,
+        "p50": 67103.0,
+        "p75": 81422.0,
+        "p90": 99905.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-296",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "安全员"
+        }
+      ],
+      "quantiles": {
+        "p10": 43364.0,
+        "p25": 54720.0,
+        "p50": 80995.0,
+        "p75": 108325.0,
+        "p90": 139167.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-297",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "工业机器人操作运维人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 62281.0,
+        "p25": 75920.0,
+        "p50": 87598.0,
+        "p75": 104775.0,
+        "p90": 131778.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    },
+    {
+      "id": "hz-min-298",
+      "dims": [
+        {
+          "type": "city",
+          "value": "杭州"
+        },
+        {
+          "type": "occupation",
+          "value": "其他生产辅助人员"
+        }
+      ],
+      "quantiles": {
+        "p10": 46041.0,
+        "p25": 56835.0,
+        "p50": 75492.0,
+        "p75": 100892.0,
+        "p90": 133851.0
+      },
+      "caliber": "official-payroll",
+      "period": "2022",
+      "sourceId": "hz-2023-report"
+    }
+  ]
+}

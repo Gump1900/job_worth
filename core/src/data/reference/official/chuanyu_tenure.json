@@ -1,0 +1,131 @@
+{
+  "source": {
+    "id": "cqsc-2025-report",
+    "label": "川渝地区人力资源市场工资价位(2025)",
+    "publisher": "重庆市人力资源和社会保障局(川渝联合发布)",
+    "url": "http://rlsbj.cq.gov.cn/zwxx_182/tzgg/202608/t20260828_15992326.html",
+    "published": "2026-08-28",
+    "period": "2025",
+    "caliber": "official-payroll",
+    "unit": "CNY/year",
+    "sample": "川渝地区 18 个行业门类、14247 户企业、173.69 万名职工(2025 年度调查)。",
+    "limits": "2025 年工资。**川渝联合区域口径,非四川或重庆单城分布**,用于区域内参照时需注明;企业口径含加班工资;人工成本表未导入。经 zai web-reader 渲染存档。"
+  },
+  "records": [
+    {
+      "id": "ten-1",
+      "dims": [
+        {
+          "type": "province",
+          "value": "川渝地区"
+        },
+        {
+          "type": "tenure",
+          "value": "0~3年"
+        }
+      ],
+      "quantiles": {
+        "p10": 36000.0,
+        "p25": 44000.0,
+        "p50": 57600.0,
+        "p75": 78595.0,
+        "p90": 114492.0
+      },
+      "caliber": "official-payroll",
+      "period": "2025",
+      "sourceId": "cqsc-2025-report"
+    },
+    {
+      "id": "ten-2",
+      "dims": [
+        {
+          "type": "province",
+          "value": "川渝地区"
+        },
+        {
+          "type": "tenure",
+          "value": "4~5年"
+        }
+      ],
+      "quantiles": {
+        "p10": 37200.0,
+        "p25": 46939.0,
+        "p50": 61349.0,
+        "p75": 85639.0,
+        "p90": 120000.0
+      },
+      "caliber": "official-payroll",
+      "period": "2025",
+      "sourceId": "cqsc-2025-report"
+    },
+    {
+      "id": "ten-3",
+      "dims": [
+        {
+          "type": "province",
+          "value": "川渝地区"
+        },
+        {
+          "type": "tenure",
+          "value": "6~10年"
+        }
+      ],
+      "quantiles": {
+        "p10": 38400.0,
+        "p25": 48000.0,
+        "p50": 63440.0,
+        "p75": 90000.0,
+        "p90": 128804.0
+      },
+      "caliber": "official-payroll",
+      "period": "2025",
+      "sourceId": "cqsc-2025-report"
+    },
+    {
+      "id": "ten-4",
+      "dims": [
+        {
+          "type": "province",
+          "value": "川渝地区"
+        },
+        {
+          "type": "tenure",
+          "value": "11~20年"
+        }
+      ],
+      "quantiles": {
+        "p10": 40646.0,
+        "p25": 51115.0,
+        "p50": 69855.0,
+        "p75": 101389.0,
+        "p90": 152607.0
+      },
+      "caliber": "official-payroll",
+      "period": "2025",
+      "sourceId": "cqsc-2025-report"
+    },
+    {
+      "id": "ten-5",
+      "dims": [
+        {
+          "type": "province",
+          "value": "川渝地区"
+        },
+        {
+          "type": "tenure",
+          "value": "20年以上"
+        }
+      ],
+      "quantiles": {
+        "p10": 36009.0,
+        "p25": 45615.0,
+        "p50": 60116.0,
+        "p75": 89997.0,
+        "p90": 141069.0
+      },
+      "caliber": "official-payroll",
+      "period": "2025",
+      "sourceId": "cqsc-2025-report"
+    }
+  ]
+}
